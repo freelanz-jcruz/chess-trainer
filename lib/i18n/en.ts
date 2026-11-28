@@ -206,7 +206,7 @@ export const en: Messages = {
     curriculum: 'Course',
     review: 'Review',
     puzzles: 'Puzzles',
-    progress: 'Progress',
+    progress: 'Settings',
     pending: (n: number) => `${n} pending`,
   },
 
@@ -293,7 +293,7 @@ export const en: Messages = {
   pages: {
     home: { title: 'Course', intro: 'Learn at your own pace: follow the blocks in order or jump to whatever interests you.' },
     notFound: { title: 'Page not found' },
-    progress: { metaTitle: 'Progress', title: 'Progress and settings' },
+    progress: { metaTitle: 'Settings', title: 'Settings and progress' },
     review: { title: 'Review' },
     lesson: { fallback: 'Lesson', block: (block: number, summary: string) => `Block ${block} · ${summary}` },
     opening: {

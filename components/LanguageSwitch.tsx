@@ -91,6 +91,36 @@ export function LanguageSelect({ id }: { id?: string }) {
   );
 }
 
+/**
+ * Selector de la cabecera: siempre a la vista para que se sepa que la app tiene otros idiomas.
+ * Muestra el código del idioma actual (ES, EN) y abre la lista con cada nombre en su idioma.
+ */
+export function LanguageMenu() {
+  const locale = useLocale();
+  const alternate = useAlternateHref();
+  const t = useT().language;
+  return (
+    <Select value={locale} onValueChange={(v) => v !== locale && switchTo(v as Locale, alternate(v as Locale))}>
+      <SelectTrigger
+        aria-label={t.setting}
+        title={t.setting}
+        // Mismo aspecto que el botón del tema (ThemeToggle), que va al lado.
+        className="h-9 gap-1.5 rounded-full border-input bg-transparent px-3 font-medium shadow-none hover:border-primary hover:text-primary"
+      >
+        <Languages aria-hidden className="size-[18px]" strokeWidth={1.8} />
+        <SelectValue>{locale.toUpperCase()}</SelectValue>
+      </SelectTrigger>
+      <SelectContent align="end">
+        {LOCALES.map((l) => (
+          <SelectItem key={l} value={l} lang={l}>
+            {t.names[l]}
+          </SelectItem>
+        ))}
+      </SelectContent>
+    </Select>
+  );
+}
+
 /** Primer idioma de la app que aparece en las preferencias del navegador. */
 function browserLocale(): Locale | null {
   const prefs = navigator.languages?.length ? navigator.languages : [navigator.language];

@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { Inter } from 'next/font/google';
 import Link from 'next/link';
-import { LanguageLink, LanguageSuggest } from '@/components/LanguageSwitch';
+import { LanguageLink, LanguageMenu, LanguageSuggest } from '@/components/LanguageSwitch';
 import ServiceWorker from '@/components/ServiceWorker';
 import { DesktopNav, MobileTabBar } from '@/components/SiteNav';
 import { ThemeToggle } from '@/components/Theme';
@@ -79,7 +79,8 @@ export default function RootLayout({ locale, children }: { locale: Locale; child
                 {t.appName}
               </Link>
               <DesktopNav />
-              <div className="ml-auto">
+              <div className="ml-auto flex items-center gap-2">
+                <LanguageMenu />
                 <ThemeToggle />
               </div>
             </div>

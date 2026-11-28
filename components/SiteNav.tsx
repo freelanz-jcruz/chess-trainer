@@ -1,5 +1,5 @@
 'use client';
-import { BookOpen, ChartColumn, History, Puzzle, type LucideIcon } from 'lucide-react';
+import { BookOpen, History, Puzzle, Settings, type LucideIcon } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
@@ -16,7 +16,7 @@ const NAV: NavItem[] = [
   { section: 'home', route: { name: 'home' }, label: 'curriculum', icon: BookOpen },
   { section: 'review', route: { name: 'review' }, label: 'review', icon: History },
   { section: 'puzzles', route: { name: 'puzzles', id: 'todos' }, label: 'puzzles', icon: Puzzle },
-  { section: 'progress', route: { name: 'progress' }, label: 'progress', icon: ChartColumn },
+  { section: 'progress', route: { name: 'progress' }, label: 'progress', icon: Settings },
 ];
 
 /** Sección de la página actual (en cualquier idioma). */

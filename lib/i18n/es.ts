@@ -218,7 +218,7 @@ export const es = {
     curriculum: 'Temario',
     review: 'Repaso',
     puzzles: 'Ejercicios',
-    progress: 'Progreso',
+    progress: 'Ajustes',
     pending: (n: number) => `${n} pendientes`,
   },
 
@@ -306,7 +306,7 @@ export const es = {
   pages: {
     home: { title: 'Temario', intro: 'Aprende a tu ritmo: sigue los bloques en orden o salta a lo que te interese.' },
     notFound: { title: 'Página no encontrada' },
-    progress: { metaTitle: 'Progreso', title: 'Progreso y ajustes' },
+    progress: { metaTitle: 'Ajustes', title: 'Ajustes y progreso' },
     review: { title: 'Repaso' },
     lesson: { fallback: 'Lección', block: (block: number, summary: string) => `Bloque ${block} · ${summary}` },
     opening: {
