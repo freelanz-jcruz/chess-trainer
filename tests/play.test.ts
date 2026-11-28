@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { Analysis, AnalyzeOptions, Engine } from '@/lib/engine/engine';
 import { fenAt, gameEnd, normalizeGame, replay, toPgn, type SavedGame } from '@/lib/play/game';
 import { chooseMove, clampLevel } from '@/lib/play/levels';
+import { countVerdicts, positions, reviewGame } from '@/lib/play/review';
 
 const game = (moves: string[], extra: Partial<SavedGame> = {}): SavedGame => ({ color: 'white', level: 1, moves, date: '2026-11-28', ...extra });
 const NAMES = { you: 'Tú', engine: 'Stockfish (nivel 1)', event: 'Partida libre', site: 'ajedreztutor.com' };
@@ -95,5 +96,54 @@ describe('elección de jugada del rival', () => {
     const { engine, calls } = fakeEngine(LINES);
     expect(await chooseMove(engine, '', 6, () => 0.99)).toBe('a');
     expect(calls[0]).toMatchObject({ elo: 1700 });
+  });
+});
+
+describe('revisión de la partida', () => {
+  const cp = (value: number) => ({ type: 'cp', value }) as const;
+  // Motor falso: puntuación y mejor jugada según la posición (las que no aparecen valen 0).
+  function engineFor(table: Record<string, { score: Analysis['score']; best: string }>) {
+    return {
+      analyze: async (fen: string): Promise<Analysis> => {
+        const row = table[fen] ?? { score: cp(0), best: null };
+        return { bestMove: row.best, score: row.score, pv: [], depth: 1 };
+      },
+    } as unknown as Engine;
+  }
+
+  it('valora solo las jugadas propias: la de Stockfish es correcta y el resto según lo que pierde', async () => {
+    const moves = ['e2e4', 'e7e5', 'd1h5', 'b8c6', 'h5f7'];
+    const fens = positions(moves);
+    const engine = engineFor({
+      [fens[0]]: { score: cp(30), best: 'e2e4' },
+      [fens[2]]: { score: cp(40), best: 'g1f3' }, // Dh5 en lugar de Cf3
+      [fens[3]]: { score: cp(-20), best: 'g8f6' }, // tras Dh5 (punto de vista de las negras): +0,2 para blancas
+      [fens[4]]: { score: cp(50), best: 'f1c4' }, // Dxf7+ en lugar de Ac4
+      [fens[5]]: { score: cp(500), best: 'e8f7' }, // tras Dxf7+: −5 para blancas
+    });
+    const progress: number[] = [];
+    const review = await reviewGame(engine, game(moves), { onProgress: (done) => progress.push(done) });
+    expect(review?.map((r) => [r.ply, r.verdict])).toEqual([
+      [0, 'correct'],
+      [2, 'good'],
+      [4, 'blunder'],
+    ]);
+    expect(review?.[2].best).toBe('f1c4');
+    expect(progress).toEqual([1, 2, 3, 4, 5, 6]);
+    expect(countVerdicts(review!)).toMatchObject({ correct: 1, good: 1, blunder: 1 });
+  });
+
+  it('con negras, sus jugadas son las impares', async () => {
+    const review = await reviewGame(engineFor({}), game(['e2e4', 'e7e5', 'g1f3'], { color: 'black' }));
+    expect(review?.map((r) => r.ply)).toEqual([1]);
+  });
+
+  it('se puede cancelar', async () => {
+    expect(await reviewGame(engineFor({}), game(['e2e4']), { cancelled: () => true })).toBeNull();
+  });
+
+  it('la revisión guardada se valida', () => {
+    expect(normalizeGame(game([], { review: [{ ply: 0, verdict: 'good', loss: 0.1, best: 'e2e4' }] }))?.review).toHaveLength(1);
+    expect(normalizeGame({ ...game([]), review: [{ ply: 0, verdict: 'meh' }] })?.review).toBeUndefined();
   });
 });

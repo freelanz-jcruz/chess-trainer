@@ -216,6 +216,7 @@ export const en: Messages = {
     yourTurnCheck: 'Your move: you are in check.',
     thinking: 'Stockfish is thinking…',
     viewing: (move: string) => `You are viewing the position after ${move}.`,
+    startPosition: 'You are viewing the starting position.',
     backToGame: 'Back to the game',
     resign: 'Resign',
     resignTitle: 'Resign the game?',
@@ -241,6 +242,19 @@ export const en: Messages = {
     copyFailed: 'Could not copy; use “Download PGN”.',
     pgnFileName: (date: string) => `game-${date}.pgn`,
     pgnNames: { you: 'You', engine: (level: number) => `Stockfish (level ${level})`, event: 'Free game · Ajedrez Tutor' },
+    review: {
+      title: 'Game review',
+      intro: 'Stockfish assesses each of your moves and points out the mistakes. On a phone it can take about a minute.',
+      start: 'Analyse the game',
+      progress: (pct: number) => `Analysing the game… ${pct}%`,
+      cancel: 'Cancel',
+      summary: 'Your moves',
+      errors: 'Mistakes to review',
+      noErrors: 'No inaccuracies or mistakes! All your moves were good.',
+      bestWas: (move: string) => `The best move was ${move} (green arrow).`,
+      wasBest: 'It is the move Stockfish chooses.',
+      legend: 'Red arrow: your move · green: the best one.',
+    },
   },
 
   nav: {

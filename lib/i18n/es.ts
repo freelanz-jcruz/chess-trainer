@@ -230,6 +230,7 @@ export const es = {
     thinking: 'Stockfish está pensando…',
     /** `move`: la jugada con su número, p. ej. «1...e5». */
     viewing: (move: string) => `Estás viendo la posición tras ${move}.`,
+    startPosition: 'Estás viendo la posición inicial.',
     backToGame: 'Volver a la partida',
     resign: 'Abandonar',
     resignTitle: '¿Abandonar la partida?',
@@ -255,6 +256,19 @@ export const es = {
     copyFailed: 'No se ha podido copiar; usa «Descargar PGN».',
     pgnFileName: (date: string) => `partida-${date}.pgn`,
     pgnNames: { you: 'Tú', engine: (level: number) => `Stockfish (nivel ${level})`, event: 'Partida libre · Ajedrez Tutor' },
+    review: {
+      title: 'Revisión de la partida',
+      intro: 'Stockfish valora cada una de tus jugadas y te señala los errores. En el móvil puede tardar un minuto.',
+      start: 'Analizar la partida',
+      progress: (pct: number) => `Analizando la partida… ${pct} %`,
+      cancel: 'Cancelar',
+      summary: 'Tus jugadas',
+      errors: 'Errores para repasar',
+      noErrors: '¡Ni imprecisiones ni errores! Todas tus jugadas fueron buenas.',
+      bestWas: (move: string) => `Lo mejor era ${move} (flecha verde).`,
+      wasBest: 'Es la jugada que elige Stockfish.',
+      legend: 'Flecha roja: tu jugada · verde: la mejor.',
+    },
   },
 
   nav: {

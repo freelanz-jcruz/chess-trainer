@@ -1,5 +1,6 @@
 import { Chess } from 'chess.js';
 import type { Color } from '@/lib/chess/game';
+import { normalizeReview, type MoveReview } from './review';
 
 /** Cómo termina una partida. */
 export type EndReason = 'checkmate' | 'stalemate' | 'repetition' | 'fiftyMoves' | 'insufficient' | 'resign';
@@ -17,6 +18,8 @@ export type SavedGame = {
   date: string;
   /** Solo si terminó por abandono: el resto de finales se deducen de las jugadas. */
   resigned?: boolean;
+  /** Valoración de las jugadas propias, una vez analizada la partida terminada (ver review.ts). */
+  review?: MoveReview[];
 };
 
 export type GameEnd = { result: GameResult; reason: EndReason; winner: Color | null };
@@ -83,5 +86,6 @@ export function normalizeGame(data: unknown): SavedGame | null {
     moves: g.moves,
     date: typeof g.date === 'string' ? g.date : '',
     ...(g.resigned && { resigned: true }),
+    ...(normalizeReview(g.review) && { review: normalizeReview(g.review) }),
   };
 }
