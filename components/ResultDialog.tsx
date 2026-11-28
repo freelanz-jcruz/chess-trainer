@@ -1,5 +1,5 @@
 'use client';
-import { CircleCheck, CircleX } from 'lucide-react';
+import { CircleCheck, CircleX, Handshake } from 'lucide-react';
 import { useEffect, useId, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { Button } from '@/components/ui/button';
@@ -23,7 +23,8 @@ export default function ResultDialog({
   secondary,
   onDismiss,
 }: {
-  tone: 'correct' | 'mistake';
+  /** `draw`: ni acierto ni fallo (tablas en la partida libre). */
+  tone: 'correct' | 'mistake' | 'draw';
   title: string;
   children?: React.ReactNode;
   primary: Action;
@@ -47,7 +48,8 @@ export default function ResultDialog({
     };
   }, [onDismiss]);
   const right = tone === 'correct';
-  const Icon = right ? CircleCheck : CircleX;
+  const Icon = right ? CircleCheck : tone === 'draw' ? Handshake : CircleX;
+  const color = right ? 'text-ok' : tone === 'draw' ? 'text-muted-foreground' : 'text-mistake';
   return createPortal(
     <div
       className="fixed inset-0 z-50 grid place-items-center bg-black/70 p-[max(1rem,env(safe-area-inset-left))] backdrop-blur-sm animate-in fade-in trainer:hidden"
@@ -59,11 +61,11 @@ export default function ResultDialog({
         aria-labelledby={titleId}
         className={cn(
           'grid max-h-[85dvh] w-full max-w-sm gap-4 overflow-y-auto rounded-xl border border-t-4 border-border bg-card p-5 text-card-foreground shadow-2xl dark:bg-secondary animate-in zoom-in-95',
-          right ? 'border-t-ok' : 'border-t-mistake',
+          right ? 'border-t-ok' : tone === 'draw' ? 'border-t-border' : 'border-t-mistake',
         )}
       >
         <h2 id={titleId} className="m-0 flex items-center gap-2 text-lg">
-          <Icon aria-hidden className={right ? 'text-ok' : 'text-mistake'} />
+          <Icon aria-hidden className={color} />
           {title}
         </h2>
         {children && <div className="m-0">{children}</div>}

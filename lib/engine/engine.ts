@@ -15,9 +15,27 @@ export type Analysis = {
   score: Score;
   pv: string[];
   depth: number;
+  /** Las mejores líneas, de mejor a peor (solo con `multiPv` > 1; la primera es la de arriba). */
+  lines?: Line[];
 };
 
-export type AnalyzeOptions = { movetime?: number; depth?: number };
+export type Line = { move: string; score: Score; pv: string[] };
+
+/**
+ * Opciones de un análisis. `multiPv` y `elo` cambian la configuración del motor solo para ese análisis:
+ * el siguiente vuelve a la de siempre (una línea y toda su fuerza), que es la que usa la valoración de jugadas.
+ */
+export type AnalyzeOptions = {
+  movetime?: number;
+  depth?: number;
+  /** Número de líneas que se calculan (para elegir entre varias candidatas). */
+  multiPv?: number;
+  /** Fuerza limitada (UCI_Elo, de 1320 a 3190). */
+  elo?: number;
+};
+
+type EngineConfig = { multiPv: number; elo: number | null };
+const DEFAULT_CONFIG: EngineConfig = { multiPv: 1, elo: null };
 
 type Job = {
   fen: string;
@@ -36,6 +54,8 @@ export class Engine {
   private queue: Job[] = [];
   private current: Job | null = null;
   private last: { score: Score; pv: string[]; depth: number } | null = null;
+  private lines = new Map<number, Line>();
+  private config: EngineConfig = { ...DEFAULT_CONFIG };
   private listeners: ((line: string) => void)[] = [];
 
   constructor(private transport: UciTransport) {
@@ -63,17 +83,21 @@ export class Engine {
     const job = this.current;
     if (!job) return;
     const info = parseInfo(line);
-    if (info && info.multipv === 1 && info.pv.length > 0) {
-      this.last = { score: info.score, pv: info.pv, depth: info.depth };
+    if (info && info.pv.length > 0) {
+      if (info.multipv === 1) this.last = { score: info.score, pv: info.pv, depth: info.depth };
+      // Cada profundidad sustituye a la anterior: al final quedan las líneas de la última completada.
+      this.lines.set(info.multipv, { move: info.pv[0], score: info.score, pv: info.pv });
       return;
     }
     if (line.startsWith('bestmove')) {
       const best = parseBestMove(line);
       const last = this.last;
+      const lines = [...this.lines.entries()].sort(([a], [b]) => a - b).map(([, l]) => l);
       this.current = null;
       this.last = null;
+      this.lines.clear();
       if (!job.cancelled) {
-        if (last) job.resolve({ bestMove: best ?? last.pv[0] ?? null, ...last });
+        if (last) job.resolve({ bestMove: best ?? last.pv[0] ?? null, ...last, ...(lines.length > 1 && { lines }) });
         else job.reject(new Error('El motor no devolvió evaluación'));
       }
       this.next();
@@ -86,12 +110,27 @@ export class Engine {
     if (!job) return;
     this.current = job;
     this.last = null;
+    this.lines.clear();
+    this.configure({ multiPv: job.opts.multiPv ?? 1, elo: job.opts.elo ?? null });
     this.transport.send(`position fen ${job.fen}`);
     const parts = ['go'];
     if (job.opts.depth) parts.push(`depth ${job.opts.depth}`);
     if (job.opts.movetime) parts.push(`movetime ${job.opts.movetime}`);
     if (parts.length === 1) parts.push('depth 12');
     this.transport.send(parts.join(' '));
+  }
+
+  /** Envía solo las opciones que cambian (entre dos análisis, como pide UCI). */
+  private configure(next: EngineConfig) {
+    if (next.multiPv !== this.config.multiPv) this.transport.send(`setoption name MultiPV value ${next.multiPv}`);
+    if (next.elo !== this.config.elo) {
+      if (next.elo === null) this.transport.send('setoption name UCI_LimitStrength value false');
+      else {
+        this.transport.send('setoption name UCI_LimitStrength value true');
+        this.transport.send(`setoption name UCI_Elo value ${Math.max(1320, Math.min(3190, Math.round(next.elo)))}`);
+      }
+    }
+    this.config = next;
   }
 
   /** Analiza una posición. Si `fen` es mate o ahogado, responde al instante. */

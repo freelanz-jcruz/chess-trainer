@@ -1,5 +1,5 @@
 'use client';
-import { BookOpen, History, Puzzle, Settings, type LucideIcon } from 'lucide-react';
+import { BookOpen, ChessKnight, History, Puzzle, Settings, type LucideIcon } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
@@ -8,7 +8,7 @@ import { navSection, parseRoute, type Route } from '@/lib/i18n/routes';
 import type { Messages } from '@/lib/i18n';
 import { useDueCount } from './ReviewPage';
 
-type Section = 'home' | 'review' | 'puzzles' | 'progress';
+type Section = 'home' | 'review' | 'puzzles' | 'play' | 'progress';
 type NavItem = { section: Section; route: Route; label: keyof Omit<Messages['nav'], 'label' | 'pending'>; icon: LucideIcon };
 
 // Las lecciones y aperturas cuentan como «Temario»: se abren desde él (ver navSection).
@@ -16,6 +16,7 @@ const NAV: NavItem[] = [
   { section: 'home', route: { name: 'home' }, label: 'curriculum', icon: BookOpen },
   { section: 'review', route: { name: 'review' }, label: 'review', icon: History },
   { section: 'puzzles', route: { name: 'puzzles', id: 'todos' }, label: 'puzzles', icon: Puzzle },
+  { section: 'play', route: { name: 'play' }, label: 'play', icon: ChessKnight },
   { section: 'progress', route: { name: 'progress' }, label: 'progress', icon: Settings },
 ];
 
@@ -82,7 +83,7 @@ export function MobileTabBar() {
       aria-label={tn.label}
       className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-card/95 px-[env(safe-area-inset-left)] pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden"
     >
-      <ul className="m-0 grid h-14 list-none grid-cols-4 p-0">
+      <ul className="m-0 grid h-14 list-none grid-cols-5 p-0">
         {NAV.map(({ section, route, label, icon: Icon }) => {
           const active = current === section;
           const href = toHref(route);

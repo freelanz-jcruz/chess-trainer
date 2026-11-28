@@ -2,6 +2,8 @@
 import { useCallback, useSyncExternalStore } from 'react';
 import { LEVELS, type Level } from '@/lib/content/schemas';
 import { DEFAULT_THEME, THEMES, type Theme } from '@/lib/theme';
+import { normalizeGame, type SavedGame } from '@/lib/play/game';
+import { clampLevel, DEFAULT_PLAY_LEVEL } from '@/lib/play/levels';
 import { applySchedule, localDay, type ReviewKind, type Reviews } from './review';
 
 import { KEY } from './key';
@@ -25,8 +27,15 @@ export type PuzzleProgress = {
 export type LessonProgress = { completed: boolean; lastPage: number };
 
 export type { Theme } from '@/lib/theme';
-/** `level`: el temario, las variantes y los ejercicios muestran ese nivel y los anteriores (ver lib/content/levels.ts). */
-export type Settings = { engineTimeMs: number; showCoordinates: boolean; theme: Theme; level: Level };
+/** Color elegido para la partida libre (`random`: se sortea en cada partida). */
+export type PlayColor = 'white' | 'black' | 'random';
+export const PLAY_COLORS: readonly PlayColor[] = ['white', 'black', 'random'];
+
+/**
+ * `level`: el temario, las variantes y los ejercicios muestran ese nivel y los anteriores (ver lib/content/levels.ts).
+ * `playLevel` y `playColor`: lo último elegido para la partida libre (ver lib/play/levels.ts).
+ */
+export type Settings = { engineTimeMs: number; showCoordinates: boolean; theme: Theme; level: Level; playLevel: number; playColor: PlayColor };
 
 export type Progress = {
   version: 1;
@@ -35,10 +44,12 @@ export type Progress = {
   lessons: Record<string, LessonProgress>;
   /** Repaso espaciado: `opening:<id>` / `puzzle:<id>` -> caja y fecha (ver review.ts). */
   reviews: Reviews;
+  /** Partida libre contra Stockfish: la última, en curso o terminada (ver lib/play/game.ts). */
+  game?: SavedGame;
   settings: Settings;
 };
 
-export const DEFAULT_SETTINGS: Settings = { engineTimeMs: 1000, showCoordinates: true, theme: DEFAULT_THEME, level: 'principiante' };
+export const DEFAULT_SETTINGS: Settings = { engineTimeMs: 1000, showCoordinates: true, theme: DEFAULT_THEME, level: 'principiante', playLevel: DEFAULT_PLAY_LEVEL, playColor: 'white' };
 
 function empty(): Progress {
   return { version: 1, openings: {}, puzzles: {}, lessons: {}, reviews: {}, settings: { ...DEFAULT_SETTINGS } };
@@ -50,12 +61,14 @@ const isRecord = (v: unknown): v is Record<string, unknown> => typeof v === 'obj
 export function normalizeProgress(data: unknown): Progress | null {
   if (!isRecord(data) || data.version !== 1) return null;
   const rec = <T,>(v: unknown) => (isRecord(v) ? (v as Record<string, T>) : {});
+  const game = normalizeGame(data.game);
   return {
     version: 1,
     openings: rec<OpeningProgress>(data.openings),
     puzzles: rec<PuzzleProgress>(data.puzzles),
     lessons: rec<LessonProgress>(data.lessons),
     reviews: rec(data.reviews) as Reviews,
+    ...(game && { game }),
     settings: normalizeSettings(data.settings),
   };
 }
@@ -65,6 +78,8 @@ function normalizeSettings(data: unknown): Settings {
   // Un tema desconocido (p. ej. de una versión futura) vuelve al de defecto.
   if (!THEMES.includes(s.theme)) s.theme = DEFAULT_SETTINGS.theme;
   if (!LEVELS.includes(s.level)) s.level = DEFAULT_SETTINGS.level;
+  s.playLevel = clampLevel(s.playLevel);
+  if (!PLAY_COLORS.includes(s.playColor)) s.playColor = DEFAULT_SETTINGS.playColor;
   return s;
 }
 
