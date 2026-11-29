@@ -6,6 +6,8 @@ import { NetworkFirst, Serwist, type PrecacheEntry } from 'serwist';
 declare const self: ServiceWorkerGlobalScope & { __SW_MANIFEST: (PrecacheEntry | string)[] };
 
 const BASE = process.env.BASE_PATH ?? '';
+// Serwist sustituye self.__SW_MANIFEST por la lista al compilar: debe aparecer una sola vez.
+const MANIFEST = self.__SW_MANIFEST;
 
 /**
  * Idioma con el que se registró (/sw.js?lang=en, ver components/ServiceWorker.tsx). Solo se precachean las
@@ -25,7 +27,7 @@ function keep(entry: PrecacheEntry | string): boolean {
 }
 
 const serwist = new Serwist({
-  precacheEntries: self.__SW_MANIFEST.filter(keep),
+  precacheEntries: MANIFEST.filter(keep),
   precacheOptions: {
     cleanupOutdatedCaches: true,
     // Las navegaciones de Next piden los .txt de RSC con ?_rsc=…; se sirven desde el precache igualmente.
@@ -51,8 +53,22 @@ const serwist = new Serwist({
   },
 });
 
+/**
+ * Huella de la versión: la misma lista de precache (URLs y revisiones) da la misma huella, sea cual sea el idioma.
+ * Sirve para distinguir una versión nueva de una reinstalación de la misma (al cambiar de idioma y volver).
+ */
+const BUILD = (() => {
+  let h = 2166136261; // FNV-1a de 32 bits
+  for (const e of MANIFEST) {
+    const s = typeof e === 'string' ? e : `${e.url}#${e.revision ?? ''}`;
+    for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
+  }
+  return (h >>> 0).toString(36);
+})();
+
 self.addEventListener('message', (event) => {
   if (event.data?.type === 'SKIP_WAITING') self.skipWaiting();
+  if (event.data?.type === 'GET_BUILD') event.ports[0]?.postMessage(BUILD);
 });
 
 serwist.addEventListeners();

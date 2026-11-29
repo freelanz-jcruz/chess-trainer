@@ -29,13 +29,18 @@ export default function ServiceWorker() {
 
     // El service worker precachea solo las páginas del idioma con el que se registra (ver sw/sw.ts).
     // Al cambiar de idioma cambia su dirección y se instala de nuevo: esa «actualización» se activa sola,
-    // sin aviso, porque la página ya se ha recargado en el idioma nuevo.
+    // sin aviso, porque la página ya se ha recargado en el idioma nuevo. Lo mismo si el que espera es la
+    // misma versión que la activa: pasa al volver al idioma anterior antes de que termine de instalarse el
+    // del nuevo (el navegador reinstala el del idioma de la página). Solo se avisa de una versión distinta.
     const langOf = (sw: ServiceWorker | null | undefined) => (sw ? new URL(sw.scriptURL).searchParams.get('lang') ?? 'es' : null);
     const activeLang = langOf(navigator.serviceWorker.controller);
     const languageChange = activeLang !== null && activeLang !== locale;
-    const onWaiting = (sw: ServiceWorker) => {
-      if (languageChange) sw.postMessage({ type: 'SKIP_WAITING' });
-      else setWaiting(sw); // actualización: hay una versión anterior activa
+    const onWaiting = async (sw: ServiceWorker) => {
+      const controller = navigator.serviceWorker.controller;
+      const [mine, active] = await Promise.all([buildOf(sw), buildOf(controller)]);
+      if (languageChange || langOf(sw) !== langOf(controller) || (mine !== null && mine === active)) {
+        sw.postMessage({ type: 'SKIP_WAITING' });
+      } else setWaiting(sw); // actualización: hay una versión anterior activa
     };
 
     navigator.serviceWorker
@@ -106,6 +111,20 @@ export default function ServiceWorker() {
   }, [offlineReady, tn, t.common.understood]);
 
   return null;
+}
+
+/** Huella de la versión de un service worker (ver sw/sw.ts), o null si no contesta (versiones anteriores). */
+function buildOf(sw: ServiceWorker | null): Promise<string | null> {
+  if (!sw) return Promise.resolve(null);
+  return new Promise((resolve) => {
+    const channel = new MessageChannel();
+    const timer = setTimeout(() => resolve(null), 2000);
+    channel.port1.onmessage = (e) => {
+      clearTimeout(timer);
+      resolve(typeof e.data === 'string' ? e.data : null);
+    };
+    sw.postMessage({ type: 'GET_BUILD' }, [channel.port2]);
+  });
 }
 
 /** Avisos de la app: más grandes que un toast normal y con el icono, para que no pasen desapercibidos. */
