@@ -369,6 +369,32 @@ function GameView({ game }: { game: SavedGame }) {
 
   // Lista de jugadas: debajo del tablero en escritorio (así no alarga la columna derecha); en móvil, en una hoja
   // junto con los botones del PGN, que en escritorio van en la columna derecha.
+  // Opciones al ver una posición anterior. En móvil se repiten en la hoja de jugadas, que tapa el panel.
+  const viewControls = view !== null && (
+    <div className="flex flex-wrap items-center gap-2">
+      <Note className="m-0">{view === 0 ? tp.startPosition : tp.viewing(moveLabel(view - 1))}</Note>
+      <Button variant="outline" size="sm" onClick={() => goTo(null)}>
+        <Undo2 /> {tp.backToGame}
+      </Button>
+      <AlertDialog>
+        <AlertDialogTrigger asChild>
+          <Button variant="outline" size="sm">
+            <StepForward /> {tp.continueHere}
+          </Button>
+        </AlertDialogTrigger>
+        <AlertDialogContent>
+          <AlertDialogHeader>
+            <AlertDialogTitle>{tp.continueTitle}</AlertDialogTitle>
+            <AlertDialogDescription>{tp.continueText(Boolean(game.review), end !== null)}</AlertDialogDescription>
+          </AlertDialogHeader>
+          <AlertDialogFooter>
+            <AlertDialogCancel>{tp.continueCancel}</AlertDialogCancel>
+            <AlertDialogAction onClick={() => continueHere(view)}>{tp.continueConfirm}</AlertDialogAction>
+          </AlertDialogFooter>
+        </AlertDialogContent>
+      </AlertDialog>
+    </div>
+  );
   const movesList = (
     <div className="grid gap-1">
       <h2 className="m-0 text-base">{t.common.movesCount(Math.ceil(total / 2))}</h2>
@@ -460,31 +486,7 @@ function GameView({ game }: { game: SavedGame }) {
             </Callout>
           )}
         </Statement>
-        {view !== null && (
-          <div className="flex flex-wrap items-center gap-2">
-            <Note className="m-0">{view === 0 ? tp.startPosition : tp.viewing(moveLabel(view - 1))}</Note>
-            <Button variant="outline" size="sm" onClick={() => goTo(null)}>
-              <Undo2 /> {tp.backToGame}
-            </Button>
-            <AlertDialog>
-              <AlertDialogTrigger asChild>
-                <Button variant="outline" size="sm">
-                  <StepForward /> {tp.continueHere}
-                </Button>
-              </AlertDialogTrigger>
-              <AlertDialogContent>
-                <AlertDialogHeader>
-                  <AlertDialogTitle>{tp.continueTitle}</AlertDialogTitle>
-                  <AlertDialogDescription>{tp.continueText(Boolean(game.review), end !== null)}</AlertDialogDescription>
-                </AlertDialogHeader>
-                <AlertDialogFooter>
-                  <AlertDialogCancel>{tp.continueCancel}</AlertDialogCancel>
-                  <AlertDialogAction onClick={() => continueHere(view)}>{tp.continueConfirm}</AlertDialogAction>
-                </AlertDialogFooter>
-              </AlertDialogContent>
-            </AlertDialog>
-          </div>
-        )}
+        {viewControls}
         <Controls>
           {end ? (
             <Button onClick={newGame}>
@@ -543,6 +545,7 @@ function GameView({ game }: { game: SavedGame }) {
         )}
         {/* En móvil, tras un botón (hoja inferior); en escritorio, la lista va bajo el tablero (ver abajo) y el PGN aquí. */}
         <PanelExtras title={tp.movesTitle} label={tp.movesLabel} desktop={false}>
+          {viewControls}
           {movesList}
           {pgnButtons}
         </PanelExtras>

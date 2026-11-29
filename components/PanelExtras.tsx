@@ -41,7 +41,11 @@ export default function PanelExtras({
             {/* Radix pide una descripción; si no hay, queda oculta para lectores de pantalla. */}
             <DrawerDescription className={description ? undefined : 'sr-only'}>{description ?? title}</DrawerDescription>
           </DrawerHeader>
-          <div className="grid gap-3 overflow-y-auto px-4 pb-6">{children}</div>
+          {/* Sin arrastre en el contenido: en pantallas táctiles, el leve movimiento del dedo al tocar una jugada
+              desplazaba la hoja (parpadeo) y se perdía el toque. Se cierra arrastrando el asa o la cabecera. */}
+          <div data-vaul-no-drag className="grid gap-3 overflow-y-auto px-4 pb-6">
+            {children}
+          </div>
         </DrawerContent>
       </Drawer>
     </>
