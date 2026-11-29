@@ -429,6 +429,7 @@ Todo acceso envuelto en `try/catch` (modo privado o almacenamiento bloqueado →
 - **Motor:** `Engine.analyze` acepta `multiPv` y `elo` por análisis y solo envía las opciones que cambian; el siguiente análisis vuelve a una línea y toda la fuerza, así que la valoración de jugadas no se ve afectada. Sigue habiendo un único worker.
 - **Partida guardada** (`lib/play/game.ts`): `progress.game` con el color, el nivel, la fecha, las jugadas en UCI y si se abandonó; el final (mate, ahogado, triple repetición, 50 jugadas, material insuficiente) se deduce reconstruyendo la partida con chess.js. Se guarda en cada jugada y entra en la exportación del progreso. Lo último elegido (color y nivel) va en los ajustes (`playColor`, `playLevel`).
 - **Durante la partida:** se puede tocar una jugada de la lista para ver esa posición (sin deshacer nada) y volver; «Abandonar» pide confirmación. Al terminar, ventana de resultado en el móvil (las tablas, con un tono neutro) y «Nueva partida».
+- **Lista de jugadas:** en escritorio va bajo el tablero, y en la columna derecha quedan el estado, los botones, la revisión y los del PGN; en móvil, la lista y el PGN van tras «Jugadas y PGN» en una hoja inferior.
 - **PGN:** copiar o descargar, con fecha, nombres («Tú» y «Stockfish (nivel N)»), resultado y abandono (`Termination`).
 
 ### 12.2 Revisión (8b, hecha)
@@ -436,7 +437,16 @@ Todo acceso envuelto en `try/catch` (modo privado o almacenamiento bloqueado →
 - **A petición:** al terminar la partida aparece «Analizar la partida» (no se lanza sola, para no gastar batería). Barra de progreso y botón para cancelar; unos 400 ms por posición (`REVIEW_MS`), así que una partida de 40 jugadas tarda unos 30 s.
 - **Cálculo** (`lib/play/review.ts`): se analiza cada posición una vez y cada jugada propia se valora con la misma tabla que los ejercicios (`assessMove`): la de Stockfish es «Correcta» y el resto, según lo que pierde. Si la partida acabó en tablas, la posición final vale 0 aunque Stockfish no vea la repetición.
 - **Guardado:** el resultado va en la partida (`game.review`), así que se calcula una sola vez y sigue ahí al volver.
-- **Qué se ve:** resumen por valoración, lista de errores (imprecisiones, errores y errores graves) y, al tocar uno, la posición de antes con tu jugada en rojo, la mejor en verde y la valoración con lo perdido. La lista de jugadas marca los errores con ?!, ? y ??.
+- **Qué se ve:** resumen por valoración, lista de errores (imprecisiones, errores y errores graves) y, al tocar uno, la posición de antes con tu jugada en rojo, la mejor en verde y la valoración con lo perdido. La lista de jugadas marca los errores con ?!, ? y ??. Cada total del resumen es un filtro: al tocarlo, la lista muestra solo las jugadas de esa valoración (las buenas, con tu jugada en azul); al tocarlo otra vez, vuelven los errores.
+
+### 12.3 Cargar un PGN (hecho)
+
+- **Dónde:** «Cargar un PGN» en la pantalla de nueva partida de «Jugar»: se pega el texto o se elige un fichero `.pgn`. Solo aparece sin partida guardada, así que no sustituye nada a medias.
+- **Lectura** (`parsePgn` en `lib/play/game.ts`, con chess.js): admite comentarios y variantes (se ignoran) y solo partidas desde la posición inicial. Errores: PGN ilegible, otra posición de partida o sin jugadas.
+- **Tu color:** se deduce si uno de los jugadores se llama como la app se pone en sus PGN («Tú», «You»); si no, se elige (blancas por defecto).
+- **Terminada:** se abre como terminada y se puede analizar (8b). Si el resultado del PGN no se deduce del tablero (abandono, tiempo, tablas acordadas), se respeta como «resultado según el PGN» (`game.imported.result`, final `declared`).
+- **Sin terminar** (`*`): se sigue contra Stockfish con el nivel elegido.
+- Al exportarla de nuevo conserva los nombres de los jugadores (`game.imported`).
 
 **Riesgos:** calibrar niveles que fallen de forma creíble (no regalar piezas al azar a cada jugada); consumo de batería con análisis largos en el móvil (tiempos cortos para el rival y la revisión, a petición); y que la quinta pestaña quepa bien en pantallas estrechas.
 

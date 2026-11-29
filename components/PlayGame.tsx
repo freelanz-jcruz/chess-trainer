@@ -1,5 +1,5 @@
 'use client';
-import { ChartNoAxesColumn, Copy, Download, Flag, Play, RotateCcw, Undo2, X } from 'lucide-react';
+import { ChartNoAxesColumn, Copy, Download, FileUp, Flag, Play, RotateCcw, Undo2, Upload, X } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { toast } from 'sonner';
 import Board, { type Arrow } from '@/components/board/Board';
@@ -27,13 +27,15 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { playUci, toUci, uciToSquares, type Color } from '@/lib/chess/game';
 import { getEngine } from '@/lib/engine/browser';
 import { useSan, useT } from '@/lib/i18n/react';
-import { fenAt, gameEnd, replay, toPgn, type GameEnd, type SavedGame } from '@/lib/play/game';
+import { fenAt, gameEnd, guessColor, parsePgn, replay, toPgn, type GameEnd, type SavedGame } from '@/lib/play/game';
+import { getMessages, LOCALES } from '@/lib/i18n';
 import { chooseMove, LEVEL_COUNT, levelElo } from '@/lib/play/levels';
 import { countVerdicts, isError, reviewGame, type MoveReview } from '@/lib/play/review';
 import type { Verdict } from '@/lib/engine/evaluate';
 import { localDay } from '@/lib/progress/review';
 import { PLAY_COLORS, useProgress, type PlayColor } from '@/lib/progress/store';
 import { SITE_ORIGIN } from '@/lib/site';
+import { cn } from '@/lib/utils';
 
 const START_FEN = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1';
 /** Tiempo mínimo antes de que responda el rival: una respuesta instantánea desconcierta. */
@@ -64,6 +66,7 @@ function Setup() {
   const setSetting = <K extends 'playColor' | 'playLevel'>(key: K, value: (typeof progress.settings)[K]) =>
     update((p) => ({ ...p, settings: { ...p.settings, [key]: value } }));
 
+  const [importing, setImporting] = useState(false);
   const start = () => {
     const color: Color = playColor === 'random' ? (Math.random() < 0.5 ? 'white' : 'black') : playColor;
     update((p) => ({ ...p, game: { color, level: playLevel, moves: [], date: localDay() } }));
@@ -111,7 +114,13 @@ function Setup() {
             <Button onClick={start}>
               <Play /> {tp.start}
             </Button>
+            {!importing && (
+              <Button variant="outline" onClick={() => setImporting(true)}>
+                <Upload /> {tp.import.open}
+              </Button>
+            )}
           </Controls>
+          {importing && <PgnImport onCancel={() => setImporting(false)} />}
         </div>
       </Panel>
     </Trainer>
@@ -126,7 +135,7 @@ function GameView({ game }: { game: SavedGame }) {
   const { san } = useSan();
   const chess = useMemo(() => replay(game.moves), [game.moves]);
   // Memorizado: el efecto que hace jugar al rival depende de él y no debe repetirse en cada render.
-  const end = useMemo(() => gameEnd(chess, { color: game.color, resigned: game.resigned }), [chess, game.color, game.resigned]);
+  const end = useMemo(() => gameEnd(chess, { color: game.color, resigned: game.resigned, imported: game.imported }), [chess, game.color, game.resigned, game.imported]);
   const sans = useMemo(() => chess.history(), [chess]);
   const total = sans.length;
   const myLetter = game.color === 'white' ? 'w' : 'b';
@@ -206,7 +215,7 @@ function GameView({ game }: { game: SavedGame }) {
   const arrows: Arrow[] = focused
     ? [
         ...(focused.best && focused.best !== game.moves[focused.ply] ? [{ ...squares(focused.best), brush: 'green' as const }] : []),
-        { ...squares(game.moves[focused.ply]), brush: focused.verdict === 'correct' ? ('green' as const) : ('red' as const) },
+        { ...squares(game.moves[focused.ply]), brush: focused.verdict === 'correct' ? ('green' as const) : focused.verdict === 'good' ? ('blue' as const) : ('red' as const) },
       ]
     : [];
 
@@ -276,11 +285,37 @@ function GameView({ game }: { game: SavedGame }) {
     URL.revokeObjectURL(url);
   };
 
+  // Lista de jugadas: debajo del tablero en escritorio (así no alarga la columna derecha); en móvil, en una hoja
+  // junto con los botones del PGN, que en escritorio van en la columna derecha.
+  const movesList = (
+    <div className="grid gap-1">
+      <h2 className="m-0 text-base">{t.common.movesCount(Math.ceil(total / 2))}</h2>
+      {total ? (
+        <MoveList sans={sans} current={focused ? focused.ply : shown - 1} marks={marks} onSelect={(i) => goTo(i + 1 === total ? null : i + 1)} />
+      ) : (
+        <Note className="m-0">{tp.noMoves}</Note>
+      )}
+    </div>
+  );
+  const pgnButtons = (
+    <div className="grid gap-2">
+      <Controls>
+        <Button variant="outline" size="sm" onClick={copyPgn} disabled={!total}>
+          <Copy /> {tp.copyPgn}
+        </Button>
+        <Button variant="outline" size="sm" onClick={downloadPgn} disabled={!total}>
+          <Download /> {tp.downloadPgn}
+        </Button>
+      </Controls>
+      <Note className="m-0">{tp.pgnHelp}</Note>
+    </div>
+  );
   const outcome = end && outcomeOf(end, game.color);
-  const endText = end && (end.reason === 'checkmate' ? tp.end.checkmate(end.winner === game.color) : tp.end[end.reason]);
+  const endText =
+    end && (end.reason === 'checkmate' ? tp.end.checkmate(end.winner === game.color) : end.reason === 'declared' ? tp.end.declared(end.result) : tp.end[end.reason]);
 
   return (
-    <Trainer>
+    <Trainer className="trainer:grid-rows-[auto_1fr]">
       {dialog && end && outcome && (
         <ResultDialog
           tone={outcome === 'win' ? 'correct' : outcome === 'loss' ? 'mistake' : 'draw'}
@@ -301,9 +336,11 @@ function GameView({ game }: { game: SavedGame }) {
         coordinates={progress.settings.showCoordinates}
         onMove={onMove}
       />
-      <Panel>
+      <Panel className="trainer:row-span-2">
         <Statement className="grid gap-2">
-          <Note className="m-0">{tp.info(game.color === 'white', game.level, levelName)}</Note>
+          <Note className="m-0">
+            {game.imported ? tp.importedInfo(game.color === 'white', end ? null : game.level) : tp.info(game.color === 'white', game.level, levelName)}
+          </Note>
           {end && outcome ? (
             <Callout ref={resultRef} tone={outcome === 'win' ? 'correct' : outcome === 'loss' ? 'mistake' : 'neutral'} role="status">
               <strong>{tp.resultTitle[outcome]}</strong> {endText}
@@ -373,28 +410,14 @@ function GameView({ game }: { game: SavedGame }) {
             }}
           />
         )}
-        <PanelExtras title={tp.movesTitle} label={tp.movesLabel}>
-          <div className="grid gap-1">
-            <h2 className="m-0 text-base">{t.common.movesCount(Math.ceil(total / 2))}</h2>
-            {total ? (
-              <MoveList sans={sans} current={focused ? focused.ply : shown - 1} marks={marks} onSelect={(i) => goTo(i + 1 === total ? null : i + 1)} />
-            ) : (
-              <Note className="m-0">{tp.noMoves}</Note>
-            )}
-          </div>
-          <div className="grid gap-2">
-            <Controls>
-              <Button variant="outline" size="sm" onClick={copyPgn} disabled={!total}>
-                <Copy /> {tp.copyPgn}
-              </Button>
-              <Button variant="outline" size="sm" onClick={downloadPgn} disabled={!total}>
-                <Download /> {tp.downloadPgn}
-              </Button>
-            </Controls>
-            <Note className="m-0">{tp.pgnHelp}</Note>
-          </div>
+        {/* En móvil, tras un botón (hoja inferior); en escritorio, la lista va bajo el tablero (ver abajo) y el PGN aquí. */}
+        <PanelExtras title={tp.movesTitle} label={tp.movesLabel} desktop={false}>
+          {movesList}
+          {pgnButtons}
         </PanelExtras>
+        <div className="hidden trainer:grid">{pgnButtons}</div>
       </Panel>
+      <div className="hidden content-start trainer:col-start-1 trainer:grid">{movesList}</div>
     </Trainer>
   );
 }
@@ -435,6 +458,7 @@ function GameReview({
 }) {
   const t = useT();
   const tr = t.play.review;
+  const [filter, setFilter] = useState<Verdict | null>(null);
   if (!reviews) {
     return (
       <section className="grid gap-2 rounded-lg border border-border bg-card p-3" aria-labelledby="game-review">
@@ -465,7 +489,8 @@ function GameReview({
     );
   }
   const counts = countVerdicts(reviews);
-  const errors = reviews.filter((r) => isError(r.verdict));
+  // Sin filtro se listan los errores; al tocar un total, solo las jugadas de esa valoración.
+  const listed = reviews.filter((r) => (filter ? r.verdict === filter : isError(r.verdict)));
   return (
     <section className="grid gap-3 rounded-lg border border-border bg-card p-3" aria-labelledby="game-review">
       <h2 id="game-review" className="m-0 text-base">
@@ -473,21 +498,39 @@ function GameReview({
       </h2>
       <div className="grid gap-1">
         <h3 className="m-0 text-sm font-medium text-muted-foreground">{tr.summary}</h3>
-        <ul className="m-0 flex list-none flex-wrap gap-x-4 gap-y-1 p-0 text-sm">
+        <ul className="m-0 flex list-none flex-wrap gap-1.5 p-0 text-sm">
           {SUMMARY.filter((v) => counts[v]).map((v) => (
-            <li key={v} className="flex items-center gap-1.5 tabular-nums">
-              <span aria-hidden className={`size-2.5 rounded-full ${DOT[v]}`} />
-              {t.verdict[v]}: {counts[v]}
+            <li key={v}>
+              <button
+                type="button"
+                aria-pressed={filter === v}
+                title={filter === v ? tr.clearFilter : tr.filterBy(t.verdict[v])}
+                onClick={() => setFilter(filter === v ? null : v)}
+                className={cn(
+                  'flex items-center gap-1.5 rounded-full border px-2.5 py-1 tabular-nums transition-colors',
+                  filter === v ? 'border-primary bg-primary/15 text-foreground' : 'border-border hover:border-primary',
+                )}
+              >
+                <span aria-hidden className={`size-2.5 rounded-full ${DOT[v]}`} />
+                {t.verdict[v]}: {counts[v]}
+              </button>
             </li>
           ))}
         </ul>
       </div>
       <div className="grid gap-1">
-        <h3 className="m-0 text-sm font-medium text-muted-foreground">{tr.errors}</h3>
-        {errors.length ? (
+        <div className="flex flex-wrap items-center gap-2">
+          <h3 className="m-0 text-sm font-medium text-muted-foreground">{filter ? tr.filtered(t.verdict[filter]) : tr.errors}</h3>
+          {filter && (
+            <Button variant="ghost" size="sm" className="h-7 px-2" onClick={() => setFilter(null)}>
+              <X /> {tr.clearFilter}
+            </Button>
+          )}
+        </div>
+        {listed.length ? (
           <>
             <ul className="m-0 flex list-none flex-wrap gap-1.5 p-0">
-              {errors.map((r) => (
+              {listed.map((r) => (
                 <li key={r.ply}>
                   <Button variant={focus === r.ply ? 'default' : 'outline'} size="sm" className="tabular-nums" onClick={() => onFocus(r.ply)}>
                     {moveLabel(r.ply)}
@@ -502,6 +545,96 @@ function GameReview({
           <Note className="m-0">{tr.noErrors}</Note>
         )}
       </div>
+    </section>
+  );
+}
+
+/** Nombres con los que la app se pone a sí misma en sus PGN, en todos los idiomas («Tú», «You»). */
+const YOU_NAMES = LOCALES.map((l) => getMessages(l).play.pgnNames.you);
+
+/** Cargar una partida de un PGN pegado o de un fichero. Sustituye a la partida guardada (aquí no hay ninguna). */
+function PgnImport({ onCancel }: { onCancel: () => void }) {
+  const { update } = useProgress();
+  const ti = useT().play.import;
+  const tp = useT().play;
+  const [text, setText] = useState('');
+  const [chosen, setChosen] = useState<Color | null>(null);
+  const parsed = useMemo(() => (text.trim() ? parsePgn(text) : null), [text]);
+  const guessed = parsed?.ok ? guessColor(parsed.game, YOU_NAMES) : null;
+  const color: Color = chosen ?? guessed ?? 'white';
+
+  const onFile = async (file?: File) => {
+    if (!file) return;
+    setChosen(null);
+    setText(await file.text());
+  };
+  const load = () => {
+    if (!parsed?.ok) return;
+    const { moves, white, black, result, date } = parsed.game;
+    update((p) => ({
+      ...p,
+      game: { color, level: p.settings.playLevel, moves, date: date ?? localDay(), imported: { white, black, ...(result && { result }) } },
+    }));
+  };
+
+  return (
+    <section className="grid gap-3 rounded-lg border border-border bg-card p-3" aria-labelledby="pgn-import">
+      <h2 id="pgn-import" className="m-0 text-base">
+        {ti.open}
+      </h2>
+      <Note className="m-0">{ti.intro}</Note>
+      <Label htmlFor="pgn-text" className="sr-only">
+        {ti.label}
+      </Label>
+      <textarea
+        id="pgn-text"
+        value={text}
+        onChange={(e) => {
+          setChosen(null);
+          setText(e.target.value);
+        }}
+        rows={5}
+        spellCheck={false}
+        placeholder={'[White "…"]\n\n1. e4 e5 2. Nf3 Nc6 …'}
+        className="w-full resize-y rounded-md border border-input bg-background px-3 py-2 font-mono text-sm outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
+      />
+      <div>
+        <Button variant="outline" size="sm" asChild>
+          <label className="cursor-pointer">
+            <FileUp /> {ti.file}
+            <input type="file" accept=".pgn,text/plain,application/x-chess-pgn" className="sr-only" onChange={(e) => onFile(e.target.files?.[0])} />
+          </label>
+        </Button>
+      </div>
+      {parsed && !parsed.ok && (
+        <p role="alert" className="m-0 text-sm text-mistake">
+          {ti.errors[parsed.error]}
+        </p>
+      )}
+      {parsed?.ok && (
+        <>
+          <Note className="m-0">{ti.summary(parsed.game.white, parsed.game.black, Math.ceil(parsed.game.moves.length / 2), parsed.game.result)}</Note>
+          <fieldset className="m-0 grid gap-2 border-0 p-0">
+            <legend className="mb-2 p-0 text-sm font-medium">{ti.youPlayed}</legend>
+            <RadioGroup aria-label={ti.youPlayed} className="flex flex-wrap gap-x-4 gap-y-2" value={color} onValueChange={(v) => setChosen(v as Color)}>
+              {(['white', 'black'] as const).map((c) => (
+                <Label key={c} className="cursor-pointer font-normal">
+                  <RadioGroupItem value={c} />
+                  {tp.colors[c]}
+                </Label>
+              ))}
+            </RadioGroup>
+          </fieldset>
+        </>
+      )}
+      <Controls>
+        <Button onClick={load} disabled={!parsed?.ok}>
+          {ti.load}
+        </Button>
+        <Button variant="ghost" onClick={onCancel}>
+          {ti.cancel}
+        </Button>
+      </Controls>
     </section>
   );
 }

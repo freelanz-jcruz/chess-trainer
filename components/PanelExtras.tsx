@@ -13,6 +13,7 @@ export default function PanelExtras({
   title,
   label,
   description,
+  desktop = true,
   children,
 }: {
   /** Título de la hoja en móvil. */
@@ -20,11 +21,13 @@ export default function PanelExtras({
   /** Texto del botón que la abre. */
   label: string;
   description?: string;
+  /** false: en dos columnas no se muestra aquí (la página lo coloca en otro sitio, p. ej. bajo el tablero). */
+  desktop?: boolean;
   children: React.ReactNode;
 }) {
   return (
     <>
-      <div className="hidden gap-3 trainer:grid">{children}</div>
+      {desktop && <div className="hidden gap-3 trainer:grid">{children}</div>}
       <Drawer>
         <DrawerTrigger asChild>
           <Button variant="outline" size="sm" className="w-fit trainer:hidden">

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Analysis, AnalyzeOptions, Engine } from '@/lib/engine/engine';
-import { fenAt, gameEnd, normalizeGame, replay, toPgn, type SavedGame } from '@/lib/play/game';
+import { fenAt, gameEnd, guessColor, normalizeGame, parsePgn, replay, toPgn, type SavedGame } from '@/lib/play/game';
 import { chooseMove, clampLevel } from '@/lib/play/levels';
 import { countVerdicts, positions, reviewGame } from '@/lib/play/review';
 
@@ -145,5 +145,36 @@ describe('revisión de la partida', () => {
   it('la revisión guardada se valida', () => {
     expect(normalizeGame(game([], { review: [{ ply: 0, verdict: 'good', loss: 0.1, best: 'e2e4' }] }))?.review).toHaveLength(1);
     expect(normalizeGame({ ...game([]), review: [{ ply: 0, verdict: 'meh' }] })?.review).toBeUndefined();
+  });
+});
+
+describe('cargar un PGN', () => {
+  it('lee jugadas, jugadores, fecha y resultado; ignora comentarios y variantes', () => {
+    const r = parsePgn('[White "Ana"]\n[Black "Tú"]\n[Date "2026.11.20"]\n[Result "0-1"]\n\n1. e4 {buena} e5 (1... c5) 2. Nf3 $1 Nc6 0-1');
+    expect(r).toEqual({ ok: true, game: { moves: ['e2e4', 'e7e5', 'g1f3', 'b8c6'], white: 'Ana', black: 'Tú', result: '0-1', date: '2026-11-20' } });
+    if (r.ok) expect(guessColor(r.game, ['Tú', 'You'])).toBe('black');
+  });
+  it('sin terminar y sin nombres', () => {
+    const r = parsePgn('1. d4 d5 *');
+    expect(r.ok && r.game).toMatchObject({ white: '', black: '' });
+    expect(r.ok && r.game.result).toBeUndefined();
+    if (r.ok) expect(guessColor(r.game, ['Tú'])).toBeNull();
+  });
+  it('errores', () => {
+    expect(parsePgn('hola')).toEqual({ ok: false, error: 'invalid' });
+    expect(parsePgn('1. e4 e4')).toEqual({ ok: false, error: 'invalid' });
+    expect(parsePgn('[SetUp "1"]\n[FEN "8/8/8/8/8/8/4K3/k7 w - - 0 1"]\n\n1. Kd2 *')).toEqual({ ok: false, error: 'customStart' });
+    expect(parsePgn('[White "Ana"]\n\n*')).toEqual({ ok: false, error: 'empty' });
+  });
+  it('el resultado del PGN termina la partida si el tablero no lo hace', () => {
+    const moves = ['e2e4', 'e7e5'];
+    const imported = { white: 'Ana', black: 'Tú', result: '1-0' as const };
+    expect(gameEnd(replay(moves), game(moves, { color: 'black', imported }))).toEqual({ result: '1-0', reason: 'declared', winner: 'white' });
+    expect(gameEnd(replay(moves), game(moves, { imported: { white: '', black: '' } }))).toBeNull();
+  });
+  it('al exportarla conserva los jugadores', () => {
+    const pgn = toPgn(game(['e2e4'], { imported: { white: 'Ana', black: '' } }), NAMES);
+    expect(pgn).toContain('[White "Ana"]');
+    expect(pgn).toContain('[Black "Stockfish (nivel 1)"]');
   });
 });

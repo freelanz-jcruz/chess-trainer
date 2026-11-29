@@ -230,6 +230,8 @@ export const es = {
     thinking: 'Stockfish está pensando…',
     /** `move`: la jugada con su número, p. ej. «1...e5». */
     viewing: (move: string) => `Estás viendo la posición tras ${move}.`,
+    importedInfo: (white: boolean, level: number | null) =>
+      `Partida cargada de un PGN · juegas con ${white ? 'blancas' : 'negras'}${level ? ` · sigues contra Stockfish, nivel ${level}` : ''}`,
     startPosition: 'Estás viendo la posición inicial.',
     backToGame: 'Volver a la partida',
     resign: 'Abandonar',
@@ -245,6 +247,7 @@ export const es = {
       repetition: 'Tablas por triple repetición: la misma posición se ha repetido tres veces.',
       fiftyMoves: 'Tablas por la regla de las 50 jugadas: 50 jugadas de cada bando sin capturas ni movimientos de peón.',
       insufficient: 'Tablas por material insuficiente: ningún bando puede dar mate.',
+      declared: (result: string) => `Resultado según el PGN: ${result}.`,
     },
     movesTitle: 'Jugadas de la partida',
     movesLabel: 'Jugadas y PGN',
@@ -256,6 +259,23 @@ export const es = {
     copyFailed: 'No se ha podido copiar; usa «Descargar PGN».',
     pgnFileName: (date: string) => `partida-${date}.pgn`,
     pgnNames: { you: 'Tú', engine: (level: number) => `Stockfish (nivel ${level})`, event: 'Partida libre · Ajedrez Tutor' },
+    import: {
+      open: 'Cargar un PGN',
+      intro: 'Pega el PGN o elige un fichero. Si la partida terminó, podrás analizarla; si no, la sigues contra Stockfish con el nivel elegido.',
+      label: 'PGN de la partida',
+      file: 'Elegir fichero',
+      youPlayed: 'Tú jugabas con',
+      load: 'Cargar partida',
+      cancel: 'Cancelar',
+      errors: {
+        invalid: 'No se ha podido leer el PGN: revisa que esté completo y que las jugadas sean correctas.',
+        customStart: 'Solo se pueden cargar partidas que empiezan desde la posición inicial.',
+        empty: 'El PGN no tiene jugadas.',
+      },
+      /** Resumen de la partida leída: jugadores, número de jugadas y resultado. */
+      summary: (white: string, black: string, moves: number, result?: string) =>
+        `${white || '?'} – ${black || '?'} · ${moves === 1 ? '1 jugada' : `${moves} jugadas`} · ${result ? `resultado ${result}` : 'sin terminar'}`,
+    },
     review: {
       title: 'Revisión de la partida',
       intro: 'Stockfish valora cada una de tus jugadas y te señala los errores. En el móvil puede tardar un minuto.',
@@ -267,7 +287,10 @@ export const es = {
       noErrors: '¡Ni imprecisiones ni errores! Todas tus jugadas fueron buenas.',
       bestWas: (move: string) => `Lo mejor era ${move} (flecha verde).`,
       wasBest: 'Es la jugada que elige Stockfish.',
-      legend: 'Flecha roja: tu jugada · verde: la mejor.',
+      legend: 'Tu jugada: flecha roja (azul si es buena) · la mejor: verde.',
+      filterBy: (label: string) => `Ver solo: ${label}`,
+      filtered: (label: string) => `Jugadas: ${label}`,
+      clearFilter: 'Ver los errores',
     },
   },
 

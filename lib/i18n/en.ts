@@ -216,6 +216,8 @@ export const en: Messages = {
     yourTurnCheck: 'Your move: you are in check.',
     thinking: 'Stockfish is thinking…',
     viewing: (move: string) => `You are viewing the position after ${move}.`,
+    importedInfo: (white: boolean, level: number | null) =>
+      `Game loaded from a PGN · you play ${white ? 'White' : 'Black'}${level ? ` · continuing against Stockfish, level ${level}` : ''}`,
     startPosition: 'You are viewing the starting position.',
     backToGame: 'Back to the game',
     resign: 'Resign',
@@ -231,6 +233,7 @@ export const en: Messages = {
       repetition: 'Draw by threefold repetition: the same position has occurred three times.',
       fiftyMoves: 'Draw by the fifty-move rule: fifty moves by each side with no captures or pawn moves.',
       insufficient: 'Draw by insufficient material: neither side can checkmate.',
+      declared: (result: string) => `Result according to the PGN: ${result}.`,
     },
     movesTitle: 'Moves of the game',
     movesLabel: 'Moves and PGN',
@@ -242,6 +245,22 @@ export const en: Messages = {
     copyFailed: 'Could not copy; use “Download PGN”.',
     pgnFileName: (date: string) => `game-${date}.pgn`,
     pgnNames: { you: 'You', engine: (level: number) => `Stockfish (level ${level})`, event: 'Free game · Ajedrez Tutor' },
+    import: {
+      open: 'Load a PGN',
+      intro: 'Paste the PGN or choose a file. If the game is finished you can analyse it; if not, you carry on against Stockfish at the chosen level.',
+      label: 'Game PGN',
+      file: 'Choose file',
+      youPlayed: 'You played',
+      load: 'Load game',
+      cancel: 'Cancel',
+      errors: {
+        invalid: 'The PGN could not be read: check that it is complete and the moves are correct.',
+        customStart: 'Only games that start from the initial position can be loaded.',
+        empty: 'The PGN has no moves.',
+      },
+      summary: (white: string, black: string, moves: number, result?: string) =>
+        `${white || '?'} – ${black || '?'} · ${moves === 1 ? '1 move' : `${moves} moves`} · ${result ? `result ${result}` : 'unfinished'}`,
+    },
     review: {
       title: 'Game review',
       intro: 'Stockfish assesses each of your moves and points out the mistakes. On a phone it can take about a minute.',
@@ -253,7 +272,10 @@ export const en: Messages = {
       noErrors: 'No inaccuracies or mistakes! All your moves were good.',
       bestWas: (move: string) => `The best move was ${move} (green arrow).`,
       wasBest: 'It is the move Stockfish chooses.',
-      legend: 'Red arrow: your move · green: the best one.',
+      legend: 'Your move: red arrow (blue if it is good) · the best one: green.',
+      filterBy: (label: string) => `Show only: ${label}`,
+      filtered: (label: string) => `Moves: ${label}`,
+      clearFilter: 'Show mistakes',
     },
   },
 
