@@ -234,6 +234,13 @@ export const es = {
       `Partida cargada de un PGN · juegas con ${white ? 'blancas' : 'negras'}${level ? ` · sigues contra Stockfish, nivel ${level}` : ''}`,
     startPosition: 'Estás viendo la posición inicial.',
     backToGame: 'Volver a la partida',
+    continueHere: 'Continuar desde aquí',
+    continueTitle: '¿Continuar desde esta posición?',
+    continueText: (reviewed: boolean, ended: boolean) =>
+      `Se borrarán las jugadas siguientes${reviewed ? ' y la revisión' : ''}${ended ? ', y la partida dejará de estar terminada' : ''}. ` +
+      'Seguirás jugando contra Stockfish con el mismo color.',
+    continueConfirm: 'Continuar',
+    continueCancel: 'Cancelar',
     resign: 'Abandonar',
     resignTitle: '¿Abandonar la partida?',
     resignText: 'Contará como perdida. Podrás ver las jugadas y exportarla igualmente.',

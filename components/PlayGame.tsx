@@ -1,5 +1,5 @@
 'use client';
-import { ChartNoAxesColumn, Copy, Download, FileUp, Flag, Play, RotateCcw, Undo2, Upload, X } from 'lucide-react';
+import { ChartNoAxesColumn, Copy, Download, FileUp, Flag, Play, RotateCcw, StepForward, Undo2, Upload, X } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { toast } from 'sonner';
 import Board, { type Arrow } from '@/components/board/Board';
@@ -27,7 +27,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { playUci, toUci, uciToSquares, type Color } from '@/lib/chess/game';
 import { getEngine } from '@/lib/engine/browser';
 import { useSan, useT } from '@/lib/i18n/react';
-import { fenAt, gameEnd, guessColor, parsePgn, replay, toPgn, type GameEnd, type SavedGame } from '@/lib/play/game';
+import { continueFrom, fenAt, gameEnd, guessColor, parsePgn, replay, toPgn, type GameEnd, type SavedGame } from '@/lib/play/game';
 import { getMessages, LOCALES } from '@/lib/i18n';
 import { chooseMove, LEVEL_COUNT, levelElo } from '@/lib/play/levels';
 import { countVerdicts, isError, reviewGame, type MoveReview } from '@/lib/play/review';
@@ -252,6 +252,15 @@ function GameView({ game }: { game: SavedGame }) {
   const resultRef = useRef<HTMLDivElement>(null);
   useRevealResult(resultRef, end !== null, dialog);
 
+  // Seguir desde la posición que se está viendo: se borran las jugadas posteriores (también sirve para deshacer).
+  // Si en esa posición le toca a Stockfish, el efecto de arriba lo hace jugar.
+  const continueHere = (n: number) => {
+    stopReview();
+    setDialog(false);
+    update((p) => (p.game ? { ...p, game: continueFrom(p.game, n) } : p));
+    goTo(null);
+  };
+
   const resign = () => {
     getEngine().cancelAll();
     update((p) => (p.game ? { ...p, game: { ...p.game, resigned: true } } : p));
@@ -357,6 +366,23 @@ function GameView({ game }: { game: SavedGame }) {
             <Button variant="outline" size="sm" onClick={() => goTo(null)}>
               <Undo2 /> {tp.backToGame}
             </Button>
+            <AlertDialog>
+              <AlertDialogTrigger asChild>
+                <Button variant="outline" size="sm">
+                  <StepForward /> {tp.continueHere}
+                </Button>
+              </AlertDialogTrigger>
+              <AlertDialogContent>
+                <AlertDialogHeader>
+                  <AlertDialogTitle>{tp.continueTitle}</AlertDialogTitle>
+                  <AlertDialogDescription>{tp.continueText(Boolean(game.review), end !== null)}</AlertDialogDescription>
+                </AlertDialogHeader>
+                <AlertDialogFooter>
+                  <AlertDialogCancel>{tp.continueCancel}</AlertDialogCancel>
+                  <AlertDialogAction onClick={() => continueHere(view)}>{tp.continueConfirm}</AlertDialogAction>
+                </AlertDialogFooter>
+              </AlertDialogContent>
+            </AlertDialog>
           </div>
         )}
         <Controls>

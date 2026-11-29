@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Analysis, AnalyzeOptions, Engine } from '@/lib/engine/engine';
-import { fenAt, gameEnd, guessColor, normalizeGame, parsePgn, replay, toPgn, type SavedGame } from '@/lib/play/game';
+import { continueFrom, fenAt, gameEnd, guessColor, normalizeGame, parsePgn, replay, toPgn, type SavedGame } from '@/lib/play/game';
 import { chooseMove, clampLevel } from '@/lib/play/levels';
 import { countVerdicts, positions, reviewGame } from '@/lib/play/review';
 
@@ -176,5 +176,22 @@ describe('cargar un PGN', () => {
     const pgn = toPgn(game(['e2e4'], { imported: { white: 'Ana', black: '' } }), NAMES);
     expect(pgn).toContain('[White "Ana"]');
     expect(pgn).toContain('[Black "Stockfish (nivel 1)"]');
+  });
+});
+
+describe('continuar desde una posición', () => {
+  it('recorta las jugadas y quita el final, la revisión y el resultado del PGN', () => {
+    const moves = ['f2f3', 'e7e5', 'g2g4', 'd8h4'];
+    const finished = game(moves, {
+      resigned: true,
+      review: [{ ply: 0, verdict: 'mistake', loss: 1, best: 'e2e4' }],
+      imported: { white: 'Tú', black: 'Ana', result: '0-1' },
+    });
+    const next = continueFrom(finished, 2);
+    expect(next).toEqual({ color: 'white', level: 1, moves: ['f2f3', 'e7e5'], date: '2026-11-28', imported: { white: 'Tú', black: 'Ana' } });
+    expect(gameEnd(replay(next.moves), next)).toBeNull();
+  });
+  it('desde la posición inicial', () => {
+    expect(continueFrom(game(['e2e4']), 0).moves).toEqual([]);
   });
 });

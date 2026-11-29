@@ -430,6 +430,7 @@ Todo acceso envuelto en `try/catch` (modo privado o almacenamiento bloqueado →
 - **Partida guardada** (`lib/play/game.ts`): `progress.game` con el color, el nivel, la fecha, las jugadas en UCI y si se abandonó; el final (mate, ahogado, triple repetición, 50 jugadas, material insuficiente) se deduce reconstruyendo la partida con chess.js. Se guarda en cada jugada y entra en la exportación del progreso. Lo último elegido (color y nivel) va en los ajustes (`playColor`, `playLevel`).
 - **Durante la partida:** se puede tocar una jugada de la lista para ver esa posición (sin deshacer nada) y volver; «Abandonar» pide confirmación. Al terminar, ventana de resultado en el móvil (las tablas, con un tono neutro) y «Nueva partida».
 - **Lista de jugadas:** en escritorio va bajo el tablero, y en la columna derecha quedan el estado, los botones, la revisión y los del PGN; en móvil, la lista y el PGN van tras «Jugadas y PGN» en una hoja inferior.
+- **Continuar desde una jugada:** al ver una posición anterior (lista de jugadas o revisión), «Continuar desde aquí» borra las jugadas siguientes, el final y la revisión (`continueFrom`) y se sigue contra Stockfish con el mismo color, tras confirmar. Sirve también para deshacer a mitad de partida y para practicar desde una posición de un PGN cargado.
 - **PGN:** copiar o descargar, con fecha, nombres («Tú» y «Stockfish (nivel N)»), resultado y abandono (`Termination`).
 
 ### 12.2 Revisión (8b, hecha)

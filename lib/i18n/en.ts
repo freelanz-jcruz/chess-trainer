@@ -220,6 +220,13 @@ export const en: Messages = {
       `Game loaded from a PGN · you play ${white ? 'White' : 'Black'}${level ? ` · continuing against Stockfish, level ${level}` : ''}`,
     startPosition: 'You are viewing the starting position.',
     backToGame: 'Back to the game',
+    continueHere: 'Continue from here',
+    continueTitle: 'Continue from this position?',
+    continueText: (reviewed: boolean, ended: boolean) =>
+      `The following moves${reviewed ? ' and the review' : ''} will be deleted${ended ? ' and the game will no longer be finished' : ''}. ` +
+      'You will carry on against Stockfish with the same colour.',
+    continueConfirm: 'Continue',
+    continueCancel: 'Cancel',
     resign: 'Resign',
     resignTitle: 'Resign the game?',
     resignText: 'It will count as a loss. You can still view the moves and export it.',

@@ -133,6 +133,21 @@ export function toPgn(game: SavedGame, names: { you: string; engine: string; eve
   return chess.pgn();
 }
 
+/**
+ * La partida tal como estaba tras sus `n` primeras jugadas, para seguir jugando desde ahí contra Stockfish.
+ * Se pierden las jugadas posteriores, el final (abandono o resultado del PGN) y la revisión, que ya no cuadran;
+ * una partida cargada conserva los nombres de sus jugadores para el PGN.
+ */
+export function continueFrom(game: SavedGame, n: number): SavedGame {
+  return {
+    color: game.color,
+    level: game.level,
+    moves: game.moves.slice(0, Math.max(0, n)),
+    date: game.date,
+    ...(game.imported && { imported: { white: game.imported.white, black: game.imported.black } }),
+  };
+}
+
 /** Valida una partida leída del progreso guardado; null si no tiene el formato esperado. */
 export function normalizeGame(data: unknown): SavedGame | null {
   if (typeof data !== 'object' || data === null) return null;
