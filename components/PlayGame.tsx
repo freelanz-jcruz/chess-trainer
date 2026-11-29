@@ -1,5 +1,5 @@
 'use client';
-import { ChartNoAxesColumn, Copy, Download, FileUp, Flag, Play, RotateCcw, StepForward, Undo2, Upload, X } from 'lucide-react';
+import { ChartNoAxesColumn, Copy, Download, FileUp, Flag, Lightbulb, Play, RotateCcw, StepForward, Undo, Undo2, Upload, X } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { toast } from 'sonner';
 import Board, { type Arrow } from '@/components/board/Board';
@@ -24,6 +24,9 @@ import { Button } from '@/components/ui/button';
 import { Label } from '@/components/ui/label';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
+import { Switch } from '@/components/ui/switch';
+import { useMoveEvaluator } from '@/lib/engine/use-engine';
+import type { Assessment } from '@/lib/engine/evaluate';
 import { playUci, toUci, uciToSquares, type Color } from '@/lib/chess/game';
 import { getEngine } from '@/lib/engine/browser';
 import { useSan, useT } from '@/lib/i18n/react';
@@ -62,14 +65,14 @@ function Setup() {
   const { progress, update } = useProgress();
   const t = useT();
   const tp = t.play;
-  const { playColor, playLevel, showCoordinates } = progress.settings;
-  const setSetting = <K extends 'playColor' | 'playLevel'>(key: K, value: (typeof progress.settings)[K]) =>
+  const { playColor, playLevel, playTraining, showCoordinates } = progress.settings;
+  const setSetting = <K extends 'playColor' | 'playLevel' | 'playTraining'>(key: K, value: (typeof progress.settings)[K]) =>
     update((p) => ({ ...p, settings: { ...p.settings, [key]: value } }));
 
   const [importing, setImporting] = useState(false);
   const start = () => {
     const color: Color = playColor === 'random' ? (Math.random() < 0.5 ? 'white' : 'black') : playColor;
-    update((p) => ({ ...p, game: { color, level: playLevel, moves: [], date: localDay() } }));
+    update((p) => ({ ...p, game: { color, level: playLevel, moves: [], date: localDay(), ...(playTraining && { training: true }) } }));
   };
 
   return (
@@ -109,6 +112,15 @@ function Setup() {
               </SelectContent>
             </Select>
             <Note className="m-0">{tp.levelHelp}</Note>
+          </div>
+          <div className="flex items-start gap-3">
+            <Switch id="play-training" checked={playTraining} onCheckedChange={(v) => setSetting('playTraining', v)} className="mt-0.5" />
+            <div className="grid gap-0.5">
+              <Label htmlFor="play-training" className="font-medium">
+                {tp.training.label}
+              </Label>
+              <Note className="m-0">{tp.training.help}</Note>
+            </div>
           </div>
           <Controls>
             <Button onClick={start}>
@@ -186,14 +198,18 @@ function GameView({ game }: { game: SavedGame }) {
     };
   }, [chess, end, myLetter, game.moves.length, game.level, game.date, update]);
 
+  // Evaluador del modo entrenamiento. Detener el motor siempre a través de él (`stopEngine`): si no, conservaría un
+  // análisis cancelado que no termina nunca y la comprobación siguiente de esa posición se quedaría esperando.
+  const { preAnalyze, evaluate, cancel: stopEngine } = useMoveEvaluator(progress.settings.engineTimeMs);
+
   // Revisión de la partida terminada (fase 8b): a petición, porque analiza todas las posiciones.
   const [reviewPct, setReviewPct] = useState<number | null>(null);
   const reviewCancelled = useRef(false);
   const stopReview = useCallback(() => {
     reviewCancelled.current = true;
-    getEngine().cancelAll();
+    stopEngine();
     setReviewPct(null);
-  }, []);
+  }, [stopEngine]);
   const startReview = () => {
     reviewCancelled.current = false;
     setReviewPct(0);
@@ -228,15 +244,70 @@ function GameView({ game }: { game: SavedGame }) {
     [],
   );
 
-  const onMove = useCallback(
-    (from: string, to: string, promotion?: string) => {
-      if (!myTurn || view !== null) return;
-      const uci = toUci(fen, from, to, promotion);
-      if (!playUci(fen, uci)) return;
-      update((p) => (p.game ? { ...p, game: { ...p.game, moves: [...p.game.moves, uci] } } : p));
-    },
-    [myTurn, view, fen, update],
+  // Modo entrenamiento: la jugada propia se comprueba antes de guardarla; si es un error grave, queda en
+  // espera (`tentative`) hasta que se repita o se juegue igualmente. La posición de antes se analiza mientras se piensa.
+  // `best`: la jugada que prefería Stockfish, que se enseña a petición (`showBest`) sobre la posición de antes.
+  type Tentative = { uci: string; fenAfter: string; san: string; assessment?: Assessment; best?: string | null; showBest?: boolean };
+  const [tentative, setTentative] = useState<Tentative | null>(null);
+  const checkingFor = useRef<number | null>(null);
+  useEffect(() => {
+    if (game.training && myTurn && !tentative) preAnalyze(chess.fen());
+  }, [game.training, myTurn, tentative, chess, preAnalyze]);
+
+  const append = useCallback(
+    (uci: string, n: number) => update((p) => (p.game && p.game.moves.length === n ? { ...p, game: { ...p.game, moves: [...p.game.moves, uci] } } : p)),
+    [update],
   );
+
+  const onMove = useCallback(
+    async (from: string, to: string, promotion?: string) => {
+      if (!myTurn || view !== null || tentative) return;
+      const uci = toUci(fen, from, to, promotion);
+      const played = playUci(fen, uci);
+      if (!played) return;
+      const n = game.moves.length;
+      if (!game.training || played.isCheckmate) return append(uci, n);
+      setTentative({ uci, fenAfter: played.fenAfter, san: played.san });
+      checkingFor.current = n;
+      try {
+        const assessment = await evaluate(fen, played.fenAfter);
+        if (checkingFor.current !== n) return; // la partida cambió mientras se comprobaba
+        if (assessment.verdict === 'blunder') setTentative({ uci, fenAfter: played.fenAfter, san: played.san, assessment, best: assessment.best.bestMove });
+        else {
+          setTentative(null);
+          append(uci, n);
+        }
+      } catch {
+        if (checkingFor.current !== n) return;
+        setTentative(null);
+        append(uci, n); // sin motor no se puede comprobar: se juega
+      } finally {
+        if (checkingFor.current === n) checkingFor.current = null;
+      }
+    },
+    [myTurn, view, tentative, fen, game.moves.length, game.training, append, evaluate],
+  );
+  const retry = () => {
+    setTentative(null);
+    preAnalyze(chess.fen());
+  };
+  const showBest = () => setTentative((t) => t && { ...t, showBest: true });
+  const playAnyway = () => {
+    if (!tentative) return;
+    append(tentative.uci, game.moves.length);
+    setTentative(null);
+  };
+
+  // Deshacer la última jugada propia (y la respuesta del rival, si ya la hizo).
+  const myParity = game.color === 'white' ? 0 : 1;
+  const lastMine = total - 1 - ((total - 1 - myParity + 2) % 2);
+  const undo = () => {
+    if (lastMine < 0) return;
+    stopEngine();
+    setTentative(null);
+    update((p) => (p.game ? { ...p, game: continueFrom(p.game, lastMine) } : p));
+    goTo(null);
+  };
 
   // Ventana de resultado en móvil, solo si la partida termina ahora (no al volver a una ya terminada).
   const [dialog, setDialog] = useState(false);
@@ -256,13 +327,15 @@ function GameView({ game }: { game: SavedGame }) {
   // Si en esa posición le toca a Stockfish, el efecto de arriba lo hace jugar.
   const continueHere = (n: number) => {
     stopReview();
+    setTentative(null);
     setDialog(false);
     update((p) => (p.game ? { ...p, game: continueFrom(p.game, n) } : p));
     goTo(null);
   };
 
   const resign = () => {
-    getEngine().cancelAll();
+    stopEngine();
+    setTentative(null);
     update((p) => (p.game ? { ...p, game: { ...p.game, resigned: true } } : p));
   };
   const newGame = () => {
@@ -337,11 +410,11 @@ function GameView({ game }: { game: SavedGame }) {
         </ResultDialog>
       )}
       <Board
-        fen={fen}
+        fen={tentative && !tentative.showBest ? tentative.fenAfter : fen}
         orientation={game.color}
-        movable={myTurn && view === null ? game.color : null}
-        lastMove={focused ? null : lastMove}
-        arrows={arrows}
+        movable={myTurn && view === null && !tentative ? game.color : null}
+        lastMove={tentative?.showBest ? null : tentative ? uciToSquares(tentative.uci) : focused ? null : lastMove}
+        arrows={tentative?.showBest && tentative.best ? [{ ...squares(tentative.best), brush: 'green' }, { ...squares(tentative.uci), brush: 'red' }] : arrows}
         coordinates={progress.settings.showCoordinates}
         onMove={onMove}
       />
@@ -349,14 +422,41 @@ function GameView({ game }: { game: SavedGame }) {
         <Statement className="grid gap-2">
           <Note className="m-0">
             {game.imported ? tp.importedInfo(game.color === 'white', end ? null : game.level) : tp.info(game.color === 'white', game.level, levelName)}
+            {game.training && !end && ` · ${tp.training.on}`}
           </Note>
-          {end && outcome ? (
+          {tentative?.assessment ? (
+            <div className="grid gap-2">
+              <Feedback
+                state={{
+                  kind: 'verdict',
+                  verdict: 'blunder',
+                  san: san(tentative.san),
+                  loss: tentative.assessment.loss,
+                  reason: tentative.assessment.reason,
+                  text: tentative.showBest && tentative.best ? tp.training.bestWas(bestLabel(tentative.best, fen, san)) : tp.training.warning,
+                }}
+              />
+              <Controls>
+                <Button onClick={retry}>
+                  <Undo /> {tp.training.retry}
+                </Button>
+                {tentative.best && !tentative.showBest && (
+                  <Button variant="outline" onClick={showBest}>
+                    <Lightbulb /> {tp.training.showBest}
+                  </Button>
+                )}
+                <Button variant="outline" onClick={playAnyway}>
+                  {tp.training.playAnyway}
+                </Button>
+              </Controls>
+            </div>
+          ) : end && outcome ? (
             <Callout ref={resultRef} tone={outcome === 'win' ? 'correct' : outcome === 'loss' ? 'mistake' : 'neutral'} role="status">
               <strong>{tp.resultTitle[outcome]}</strong> {endText}
             </Callout>
           ) : (
-            <Callout role="status" className={myTurn ? undefined : 'text-muted-foreground'}>
-              {myTurn ? (chess.inCheck() ? tp.yourTurnCheck : tp.yourTurn) : tp.thinking}
+            <Callout role="status" className={myTurn && !tentative ? undefined : 'text-muted-foreground'}>
+              {tentative ? tp.training.checking : myTurn ? (chess.inCheck() ? tp.yourTurnCheck : tp.yourTurn) : tp.thinking}
             </Callout>
           )}
         </Statement>
@@ -391,23 +491,28 @@ function GameView({ game }: { game: SavedGame }) {
               <RotateCcw /> {tp.newGame}
             </Button>
           ) : (
-            <AlertDialog>
-              <AlertDialogTrigger asChild>
-                <Button variant="outline">
-                  <Flag /> {tp.resign}
-                </Button>
-              </AlertDialogTrigger>
-              <AlertDialogContent>
-                <AlertDialogHeader>
-                  <AlertDialogTitle>{tp.resignTitle}</AlertDialogTitle>
-                  <AlertDialogDescription>{tp.resignText}</AlertDialogDescription>
-                </AlertDialogHeader>
-                <AlertDialogFooter>
-                  <AlertDialogCancel>{tp.keepPlaying}</AlertDialogCancel>
-                  <AlertDialogAction onClick={resign}>{tp.resign}</AlertDialogAction>
-                </AlertDialogFooter>
-              </AlertDialogContent>
-            </AlertDialog>
+            <>
+              <Button variant="outline" onClick={undo} disabled={lastMine < 0 || view !== null || !!tentative} title={tp.undoTitle}>
+                <Undo /> {tp.undo}
+              </Button>
+              <AlertDialog>
+                <AlertDialogTrigger asChild>
+                  <Button variant="outline">
+                    <Flag /> {tp.resign}
+                  </Button>
+                </AlertDialogTrigger>
+                <AlertDialogContent>
+                  <AlertDialogHeader>
+                    <AlertDialogTitle>{tp.resignTitle}</AlertDialogTitle>
+                    <AlertDialogDescription>{tp.resignText}</AlertDialogDescription>
+                  </AlertDialogHeader>
+                  <AlertDialogFooter>
+                    <AlertDialogCancel>{tp.keepPlaying}</AlertDialogCancel>
+                    <AlertDialogAction onClick={resign}>{tp.resign}</AlertDialogAction>
+                  </AlertDialogFooter>
+                </AlertDialogContent>
+              </AlertDialog>
+            </>
           )}
         </Controls>
         {focused && (
@@ -599,7 +704,14 @@ function PgnImport({ onCancel }: { onCancel: () => void }) {
     const { moves, white, black, result, date } = parsed.game;
     update((p) => ({
       ...p,
-      game: { color, level: p.settings.playLevel, moves, date: date ?? localDay(), imported: { white, black, ...(result && { result }) } },
+      game: {
+        color,
+        level: p.settings.playLevel,
+        moves,
+        date: date ?? localDay(),
+        ...(p.settings.playTraining && { training: true }),
+        imported: { white, black, ...(result && { result }) },
+      },
     }));
   };
 

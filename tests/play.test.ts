@@ -195,3 +195,11 @@ describe('continuar desde una posición', () => {
     expect(continueFrom(game(['e2e4']), 0).moves).toEqual([]);
   });
 });
+
+describe('modo entrenamiento', () => {
+  it('se guarda con la partida y se conserva al continuar', () => {
+    expect(normalizeGame(game([], { training: true }))?.training).toBe(true);
+    expect(normalizeGame({ ...game([]), training: 'sí' })?.training).toBeUndefined();
+    expect(continueFrom(game(['e2e4', 'e7e5'], { training: true }), 1).training).toBe(true);
+  });
+});

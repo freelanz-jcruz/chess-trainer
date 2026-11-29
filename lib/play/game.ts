@@ -19,6 +19,8 @@ export type SavedGame = {
   date: string;
   /** Solo si terminó por abandono: el resto de finales se deducen de las jugadas. */
   resigned?: boolean;
+  /** Modo entrenamiento: antes de que responda Stockfish, avisa si la jugada propia es un error grave (fase 8c). */
+  training?: boolean;
   /** Valoración de las jugadas propias, una vez analizada la partida terminada (ver review.ts). */
   review?: MoveReview[];
   /** Partida cargada de un PGN (ver parsePgn): sus jugadores y, si lo trae, el resultado. */
@@ -144,6 +146,7 @@ export function continueFrom(game: SavedGame, n: number): SavedGame {
     level: game.level,
     moves: game.moves.slice(0, Math.max(0, n)),
     date: game.date,
+    ...(game.training && { training: true }),
     ...(game.imported && { imported: { white: game.imported.white, black: game.imported.black } }),
   };
 }
@@ -160,6 +163,7 @@ export function normalizeGame(data: unknown): SavedGame | null {
     moves: g.moves,
     date: typeof g.date === 'string' ? g.date : '',
     ...(g.resigned && { resigned: true }),
+    ...(g.training === true && { training: true }),
     ...(normalizeReview(g.review) && { review: normalizeReview(g.review) }),
     ...(g.imported && {
       imported: {

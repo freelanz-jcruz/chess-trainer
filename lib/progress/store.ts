@@ -33,9 +33,9 @@ export const PLAY_COLORS: readonly PlayColor[] = ['white', 'black', 'random'];
 
 /**
  * `level`: el temario, las variantes y los ejercicios muestran ese nivel y los anteriores (ver lib/content/levels.ts).
- * `playLevel` y `playColor`: lo último elegido para la partida libre (ver lib/play/levels.ts).
+ * `playLevel`, `playColor` y `playTraining`: lo último elegido para la partida libre (ver lib/play/levels.ts).
  */
-export type Settings = { engineTimeMs: number; showCoordinates: boolean; theme: Theme; level: Level; playLevel: number; playColor: PlayColor };
+export type Settings = { engineTimeMs: number; showCoordinates: boolean; theme: Theme; level: Level; playLevel: number; playColor: PlayColor; playTraining: boolean };
 
 export type Progress = {
   version: 1;
@@ -49,7 +49,7 @@ export type Progress = {
   settings: Settings;
 };
 
-export const DEFAULT_SETTINGS: Settings = { engineTimeMs: 1000, showCoordinates: true, theme: DEFAULT_THEME, level: 'principiante', playLevel: DEFAULT_PLAY_LEVEL, playColor: 'white' };
+export const DEFAULT_SETTINGS: Settings = { engineTimeMs: 1000, showCoordinates: true, theme: DEFAULT_THEME, level: 'principiante', playLevel: DEFAULT_PLAY_LEVEL, playColor: 'white', playTraining: false };
 
 function empty(): Progress {
   return { version: 1, openings: {}, puzzles: {}, lessons: {}, reviews: {}, settings: { ...DEFAULT_SETTINGS } };
@@ -80,6 +80,7 @@ function normalizeSettings(data: unknown): Settings {
   if (!LEVELS.includes(s.level)) s.level = DEFAULT_SETTINGS.level;
   s.playLevel = clampLevel(s.playLevel);
   if (!PLAY_COLORS.includes(s.playColor)) s.playColor = DEFAULT_SETTINGS.playColor;
+  s.playTraining = s.playTraining === true;
   return s;
 }
 
