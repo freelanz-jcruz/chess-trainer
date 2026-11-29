@@ -50,7 +50,8 @@ function DrawerContent({
         )}
         {...props}
       >
-        {side === 'bottom' && <div aria-hidden className="mx-auto mt-3 h-1.5 w-12 shrink-0 rounded-full bg-muted-foreground/40" />}
+        {/* Asa de verdad (Drawer.Handle): con `handleOnly` en Drawer, es lo único que arrastra la hoja. */}
+        {side === 'bottom' && <DrawerPrimitive.Handle className="mt-3 h-1.5! w-12! shrink-0 rounded-full bg-muted-foreground/40! opacity-100!" />}
         {children}
       </DrawerPrimitive.Content>
     </DrawerPrimitive.Portal>

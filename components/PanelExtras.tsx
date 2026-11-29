@@ -28,7 +28,10 @@ export default function PanelExtras({
   return (
     <>
       {desktop && <div className="hidden gap-3 trainer:grid">{children}</div>}
-      <Drawer>
+      {/* handleOnly: solo el asa arrastra la hoja. En iPhone, vaul trataba cada toque en el contenido como el inicio
+          de un arrastre y, al hacerlo, quitaba y volvía a poner su bloqueo del scroll de Safari (window.scrollTo): la
+          página saltaba (parpadeo) y Safari descartaba el toque, así que no se podía elegir una jugada. */}
+      <Drawer handleOnly>
         <DrawerTrigger asChild>
           <Button variant="outline" size="sm" className="w-fit trainer:hidden">
             <ListOrdered /> {label}
@@ -41,11 +44,7 @@ export default function PanelExtras({
             {/* Radix pide una descripción; si no hay, queda oculta para lectores de pantalla. */}
             <DrawerDescription className={description ? undefined : 'sr-only'}>{description ?? title}</DrawerDescription>
           </DrawerHeader>
-          {/* Sin arrastre en el contenido: en pantallas táctiles, el leve movimiento del dedo al tocar una jugada
-              desplazaba la hoja (parpadeo) y se perdía el toque. Se cierra arrastrando el asa o la cabecera. */}
-          <div data-vaul-no-drag className="grid gap-3 overflow-y-auto px-4 pb-6">
-            {children}
-          </div>
+          <div className="grid gap-3 overflow-y-auto px-4 pb-6">{children}</div>
         </DrawerContent>
       </Drawer>
     </>
