@@ -577,6 +577,7 @@ Partidas históricas para ver jugada a jugada, con una explicación de cada movi
 
 - **Páginas:** `/partidas/` (índice agrupado por jugador) y `/partidas/<id>/` (visor); en inglés, `/en/games/…`. Se entra desde el Temario; la barra de navegación no cambia.
 - **Datos:** `content/games/<id>.json` (jugadas en SAN inglesa, nota por jugada, signo opcional `!`, `?`…, flechas y una variante opcional «¿y si…?»), `content/games/players.json` y las traducciones en `content/i18n/<idioma>/games/`. Para añadir una partida: `npm run games -- --new <id> "1.e4 e5 …"`, escribir el JSON con el informe delante, registrarlo en `content/games/index.ts`, traducirlo y pasar `npm run validate`.
+- **Descarga:** con la app solo se instalan las partidas con `"offline": true` (Morphy y Anderssen). Las demás se guardan al abrirlas, o todas a la vez, con las biografías, desde «Descargar todas» en `/partidas/`. Cada partida pesa unos 105 KB. `lib/offline.ts` guarda el HTML y la foto en la caché «pages» del service worker y los renueva tras actualizar la app.
 - **Textos propios.** Las jugadas de una partida son hechos y se pueden reproducir; los comentarios de libros y webs tienen derechos y no se copian. Las afirmaciones sobre la posición se comprueban con Stockfish.
 - **Análisis precalculado, en una sola pasada** (unos minutos por partida): guarda la valoración de cada posición en `content/games/analysis/<id>.json` y un informe con las dos mejores jugadas en `tools/.cache/games/<id>.md`, para escribir los comentarios. `npm run games` sin más repite solo las partidas cuyas jugadas han cambiado. El visor no carga el motor: funciona al instante y sin conexión.
 - **Validación:** `npm run validate` comprueba que jugadas y variantes son legales, que cada jugada tiene nota (máx. 170 caracteres), que el resultado cuadra y que el análisis corresponde a la partida.
@@ -609,6 +610,6 @@ fotoPie: Pie de foto, con su procedencia y licencia
 ```
 
 - **Enlaces internos:** `[texto](partida:morphy-opera)` y `[texto](articulo:paul-morphy)` llevan a la página en el idioma del artículo. Si el destino no existe, la compilación falla.
-- **Instalación:** solo se descargan con la app los artículos con `sinConexion: true`. Los demás se leen en línea y quedan guardados, con su foto, al visitarlos; sin conexión y sin haberlos visitado, sale la página de aviso. Lo deciden `tools/build-sw.mjs` y `sw/sw.ts`. Las biografías van incluidas mientras sean pocas (unos 100 KB por idioma, más la foto).
+- **Instalación:** solo se descargan con la app los artículos con `sinConexion: true`. Los demás se leen en línea y quedan guardados, con su foto, al visitarlos; sin conexión y sin haberlos visitado, sale la página de aviso. Lo deciden `tools/build-sw.mjs` y `sw/sw.ts`. Con la app se instalan las de Morphy y Anderssen; las demás van a demanda, igual que las partidas (sección 16).
 - **Textos:** propios, a partir de datos contrastados en varias fuentes que se citan al final. No se copian ni se traducen textos de Wikipedia (CC BY-SA).
 - **Fotos:** solo de dominio público o con licencia libre, en WebP de unos 640 px de ancho, con su procedencia en el pie.

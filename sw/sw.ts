@@ -1,6 +1,6 @@
 /// <reference lib="webworker" />
 // Service worker de la PWA. Se compila con esbuild y Serwist le inyecta la lista de precache
-// (todo out/: páginas, JS, CSS, el motor Stockfish y los datos) en tools/build-sw.mjs.
+// (todo out/ menos las partidas y artículos a demanda) en tools/build-sw.mjs.
 import { NetworkFirst, Serwist, type PrecacheEntry } from 'serwist';
 
 declare const self: ServiceWorkerGlobalScope & { __SW_MANIFEST: (PrecacheEntry | string)[] };
@@ -40,8 +40,8 @@ const serwist = new Serwist({
   navigationPreload: false,
   // Páginas que no están en el precache (las del otro idioma, o una URL inexistente): se intenta la red y
   // se guarda una copia para usarla sin conexión; si no hay red ni copia, se muestra la 404 precacheada.
-  // Incluye los .txt de RSC que pide la navegación de Next entre páginas, y los artículos del blog que no se
-  // instalan, con sus fotos.
+  // Incluye los .txt de RSC que pide la navegación de Next entre páginas, y las partidas y los artículos que no se
+  // instalan, con sus fotos. Al visitarlos o con «Descargar todas», lib/offline.ts guarda también aquí su HTML.
   runtimeCaching: [
     {
       matcher: ({ request, url }) =>
@@ -49,7 +49,7 @@ const serwist = new Serwist({
           url.searchParams.has('_rsc') ||
           url.pathname.endsWith('.txt') ||
           url.pathname.startsWith(`${BASE}/blog/`)),
-      handler: new NetworkFirst({ cacheName: 'pages' }),
+      handler: new NetworkFirst({ cacheName: 'pages', matchOptions: { ignoreSearch: true, ignoreVary: true } }),
     },
   ],
   fallbacks: {

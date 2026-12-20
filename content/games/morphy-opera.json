@@ -14,6 +14,7 @@
   "eco": "C41",
   "opening": "Defensa Philidor",
   "summary": "Morphy desarrolla todas sus piezas, entrega la dama y da mate en 17 jugadas. Es una de las mejores lecciones sobre por qué hay que sacar las piezas pronto.",
+  "offline": true,
   "steps": [
     {
       "san": "e4",

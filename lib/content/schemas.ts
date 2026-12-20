@@ -268,6 +268,8 @@ export const famousGameSchema = z.object({
   eco: z.string().regex(/^[A-E]\d\d$/),
   opening: z.string().min(1),
   summary: z.string().min(1),
+  /** Se instala con la app. Las demás se guardan al visitarlas (ver lib/content/on-demand.ts). */
+  offline: z.boolean().default(false),
   steps: z.array(gameStepSchema).min(1),
 });
 export type FamousGame = z.infer<typeof famousGameSchema>;

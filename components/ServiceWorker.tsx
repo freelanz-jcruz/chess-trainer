@@ -4,6 +4,7 @@ import { toast } from 'sonner';
 import { Button } from '@/components/ui/button';
 import { withBase } from '@/lib/base-path';
 import { useLocale, useT } from '@/lib/i18n/react';
+import { refreshSavedPages } from '@/lib/offline';
 // Empieza a escuchar el aviso de instalación desde la primera página (llega antes de abrir Ajustes).
 import '@/lib/install';
 
@@ -26,6 +27,7 @@ export default function ServiceWorker() {
       if (document.visibilityState === 'visible') reg?.update().catch(() => {});
     };
     document.addEventListener('visibilitychange', onVisible);
+    refreshSavedPages().catch(() => {});
 
     // El service worker precachea solo las páginas del idioma con el que se registra (ver sw/sw.ts).
     // Al cambiar de idioma cambia su dirección y se instala de nuevo: esa «actualización» se activa sola,

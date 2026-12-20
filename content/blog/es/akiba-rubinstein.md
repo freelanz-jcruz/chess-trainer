@@ -4,7 +4,6 @@ resumen: El estudiante de rabino que se convirtió en uno de los mejores jugador
 categoria: jugadores
 jugador: rubinstein
 fecha: 2026-12-20
-sinConexion: true
 foto: akiba-rubinstein.webp
 fotoAlt: Akiba Rubinstein, con gafas y traje oscuro, sentado ante un tablero de ajedrez
 fotoPie: Akiba Rubinstein, antes de 1923. Foto de Wilhelm Willinger, de dominio público, Biblioteca Nacional de Austria.

@@ -1,7 +1,9 @@
 import Link from 'next/link';
+import { DownloadAll } from '@/components/SavedPages';
 import { Note } from '@/components/Trainer';
 import { articleForPlayer } from '@/lib/content/blog';
 import { gamesByPlayerIn } from '@/lib/content/load';
+import { onDemandIn } from '@/lib/content/on-demand';
 import { getMessages, type Locale } from '@/lib/i18n';
 import { routeHref } from '@/lib/i18n/routes';
 import { pageMetadata } from '@/lib/site';
@@ -19,6 +21,7 @@ export default function GamesPage({ locale }: { locale: Locale }) {
     <>
       <h1>{t.heading}</h1>
       <p className="my-4 text-muted-foreground">{t.intro}</p>
+      <DownloadAll pages={onDemandIn(locale)} />
       <ul className="my-4 grid gap-6">
         {players.map(({ player, games, bio }) => (
           <li key={player.id} className="rounded-lg border-2 border-border bg-card px-4 py-3.5">
@@ -28,7 +31,10 @@ export default function GamesPage({ locale }: { locale: Locale }) {
             <p className="my-3.5 text-sm text-muted-foreground">{player.summary}</p>
             {bio && (
               <p className="my-3.5 text-sm">
-                <Link href={routeHref(locale, { name: 'article', id: bio.id })}>{getMessages(locale).blog.biography(player.name)}</Link>
+                {/* Sin precarga en lo que no está instalado: al recorrer la lista no debe descargarse nada. */}
+                <Link href={routeHref(locale, { name: 'article', id: bio.id })} prefetch={bio.sinConexion === 'true' ? undefined : false}>
+                  {getMessages(locale).blog.biography(player.name)}
+                </Link>
               </p>
             )}
             <ul className="mt-2">
@@ -37,6 +43,7 @@ export default function GamesPage({ locale }: { locale: Locale }) {
                   <Link
                     className="text-[1.0rem] font-medium no-underline hover:text-(--hover)"
                     href={routeHref(locale, { name: 'game', id: g.id })}
+                    prefetch={g.offline ? undefined : false}
                   >
                     {g.title}
                   </Link>

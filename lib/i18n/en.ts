@@ -156,6 +156,13 @@ export const en: Messages = {
     checkmate: 'Checkmate',
     backToGame: 'Back to the game',
     moves: 'Moves of the game',
+    download: {
+      hint: 'Games and biographies are saved when you open them. You can also download them all to view offline.',
+      button: 'Download all',
+      progress: (done: number, total: number) => `Downloading… ${done} of ${total}`,
+      done: 'All games and biographies are saved on this device.',
+      error: 'Some could not be downloaded. Check your connection and try again.',
+    },
     otherGames: 'See more games',
     seenAll: (result: string) => `End of the game: ${result}.`,
   },
@@ -405,7 +412,7 @@ export const en: Messages = {
     update: 'Update',
     later: 'Later',
     offlineTitle: 'Ready to use offline',
-    offlineText: 'It has been saved on this device: everything works without internet, including the engine.',
+    offlineText: 'It has been saved on this device: lessons, puzzles and the engine work without internet.',
   },
 
   about: {
@@ -534,7 +541,7 @@ export const en: Messages = {
       },
       {
         q: 'Does it work without internet?',
-        a: 'Yes. After the first visit, everything (lessons, puzzles and the Stockfish engine) works offline.',
+        a: 'Yes. After the first visit, lessons, puzzles and the Stockfish engine work offline. Some famous games and blog articles are saved when you open them, or all at once from “Famous games”.',
       },
       {
         q: 'How do I install it on my phone?',

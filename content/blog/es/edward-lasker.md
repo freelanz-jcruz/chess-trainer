@@ -4,7 +4,6 @@ resumen: El ingeniero que jugaba por afición, se midió con los campeones del m
 categoria: jugadores
 jugador: lasker
 fecha: 2026-12-20
-sinConexion: true
 foto: edward-lasker.webp
 fotoAlt: Edward Lasker, con traje oscuro, moviendo una pieza en un tablero de ajedrez
 fotoPie: Edward Lasker en Nueva York, el 12 de abril de 1924. Foto de Bain News Service, de dominio público, Biblioteca del Congreso de EE. UU.

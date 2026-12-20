@@ -22,6 +22,7 @@ export default function BlogPage({ locale }: { locale: Locale }) {
           <li key={a.id}>
             <Link
               href={routeHref(locale, { name: 'article', id: a.id })}
+              prefetch={a.sinConexion === 'true' ? undefined : false}
               className="flex items-center gap-4 rounded-lg border-2 border-border bg-card p-4 text-foreground no-underline hover:border-primary"
             >
               {a.foto && (

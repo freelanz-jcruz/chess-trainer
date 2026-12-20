@@ -1,9 +1,11 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import GameViewer from '@/components/GameViewer';
+import { SaveOnVisit } from '@/components/SavedPages';
 import { Note } from '@/components/Trainer';
 import { articleForPlayer } from '@/lib/content/blog';
 import { famousGameIn, famousGames } from '@/lib/content/load';
+import { gameToSave } from '@/lib/content/on-demand';
 import { getMessages, type Locale } from '@/lib/i18n';
 import { routeHref } from '@/lib/i18n/routes';
 import { pageMetadata } from '@/lib/site';
@@ -34,8 +36,10 @@ export default async function GamePage({ locale, params }: Params & { locale: Lo
   const game = famousGameIn(found.game, locale);
   const t = getMessages(locale).games;
   const bios = [game.white, game.black].flatMap((side) => articleForPlayer(side.player, locale) ?? []);
+  const toSave = gameToSave(game, locale);
   return (
     <>
+      {toSave && <SaveOnVisit {...toSave} />}
       <h1>{game.title}</h1>
       <Note className="my-3.5">
         {t.versus(game.white.name, game.black.name)} · {game.place} · {game.opening} (ECO {game.eco})

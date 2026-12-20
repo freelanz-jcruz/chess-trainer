@@ -1,9 +1,11 @@
 import { ChevronRight } from 'lucide-react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { SaveOnVisit } from '@/components/SavedPages';
 import { Note } from '@/components/Trainer';
 import { articleHtml, articleLocales, articlesIn, getArticle, photoUrl } from '@/lib/content/blog';
 import { gamesByPlayerIn } from '@/lib/content/load';
+import { articleToSave } from '@/lib/content/on-demand';
 import { getMessages, LOCALES, type Locale } from '@/lib/i18n';
 import { routeHref } from '@/lib/i18n/routes';
 import { absoluteUrl, pageMetadata, SITE_ORIGIN } from '@/lib/site';
@@ -36,6 +38,7 @@ export default async function ArticlePage({ locale, params }: Params & { locale:
   const t = getMessages(locale).blog;
   const tg = getMessages(locale).games;
   const photo = photoUrl(a);
+  const toSave = articleToSave(a, locale);
   const games = gamesByPlayerIn(locale).find((p) => p.player.id === a.jugador)?.games ?? [];
   const url = absoluteUrl(routeHref(locale, { name: 'article', id }));
   const jsonLd = {
@@ -51,6 +54,7 @@ export default async function ArticlePage({ locale, params }: Params & { locale:
   };
   return (
     <article className="mx-auto max-w-[680px]">
+      {toSave && <SaveOnVisit {...toSave} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
       <Note className="mt-3">
         <Link href={routeHref(locale, { name: 'blog' })}>{t.heading}</Link> · {t.category[a.categoria]}

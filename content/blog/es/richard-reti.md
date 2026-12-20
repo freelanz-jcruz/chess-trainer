@@ -4,7 +4,6 @@ resumen: El matemático que cambió la forma de jugar las aperturas y compuso un
 categoria: jugadores
 jugador: reti
 fecha: 2026-12-20
-sinConexion: true
 foto: richard-reti.webp
 fotoAlt: Retrato de Richard Réti, con traje y corbata
 fotoPie: Richard Réti, en los años veinte. Foto de dominio público, Biblioteca Nacional de Austria.

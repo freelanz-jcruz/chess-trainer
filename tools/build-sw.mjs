@@ -36,6 +36,14 @@ const onlineOnly = readdirSync(blogDir)
     return [`blog/${id}/**`, `*/blog/${id}/**`, ...(photo ? [`blog/${photo}`] : [])];
   });
 
+/** Partidas que no se instalan: las que no llevan `offline: true`. Ver lib/content/on-demand.ts. */
+const gamesDir = join(root, 'content', 'games');
+for (const f of readdirSync(gamesDir).filter((n) => n.endsWith('.json') && n !== 'players.json')) {
+  const game = JSON.parse(readFileSync(join(gamesDir, f), 'utf8'));
+  // Las carpetas son las de lib/i18n/routes.ts.
+  if (!game.offline) onlineOnly.push(`partidas/${game.id}/**`, `*/games/${game.id}/**`);
+}
+
 const { count, size, warnings } = await injectManifest({
   swSrc: tmp,
   swDest: join(out, 'sw.js'),

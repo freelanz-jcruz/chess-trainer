@@ -165,6 +165,13 @@ export const es = {
     checkmate: 'Jaque mate',
     backToGame: 'Volver a la partida',
     moves: 'Jugadas de la partida',
+    download: {
+      hint: 'Las partidas y biografías se guardan al abrirlas. También puedes descargarlas todas para verlas sin conexión.',
+      button: 'Descargar todas',
+      progress: (done: number, total: number) => `Descargando… ${done} de ${total}`,
+      done: 'Todas las partidas y biografías están guardadas en este dispositivo.',
+      error: 'No se han podido descargar todas. Comprueba la conexión e inténtalo de nuevo.',
+    },
     otherGames: 'Ver más partidas',
     seenAll: (result: string) => `Fin de la partida: ${result}.`,
   },
@@ -424,7 +431,7 @@ export const es = {
     update: 'Actualizar',
     later: 'Más tarde',
     offlineTitle: 'Ya puedes usarla sin conexión',
-    offlineText: 'Se ha guardado en este dispositivo: todo funciona aunque no tengas internet, también el motor.',
+    offlineText: 'Se ha guardado en este dispositivo: las lecciones, los ejercicios y el motor funcionan aunque no tengas internet.',
   },
 
   about: {
@@ -558,7 +565,7 @@ export const es = {
       },
       {
         q: '¿Funciona sin internet?',
-        a: 'Sí. Tras la primera visita, todo (lecciones, ejercicios y el motor Stockfish) funciona sin conexión.',
+        a: 'Sí. Tras la primera visita, las lecciones, los ejercicios y el motor Stockfish funcionan sin conexión. Algunas partidas famosas y artículos del blog se guardan al abrirlos, o todos a la vez desde «Partidas famosas».',
       },
       {
         q: '¿Cómo la instalo en el móvil?',

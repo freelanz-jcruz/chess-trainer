@@ -14,6 +14,7 @@
   "eco": "C52",
   "opening": "Gambito Evans",
   "summary": "Los dos reyes están en peligro y gana quien llega antes: Anderssen entrega la dama para dar mate justo antes de recibirlo.",
+  "offline": true,
   "steps": [
     {
       "san": "e4",

@@ -14,6 +14,7 @@
   "eco": "C33",
   "opening": "Gambito de rey",
   "summary": "Anderssen entrega un alfil, las dos torres y la dama para dar mate con las piezas que le quedan. Es quizá la partida más famosa de la historia.",
+  "offline": true,
   "steps": [
     {
       "san": "e4",
