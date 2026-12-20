@@ -30,6 +30,9 @@ import enOItalianaTranquila from './en/openings/italiana-tranquila.json';
 import enOLegal from './en/openings/legal.json';
 import enGAnderssenInmortal from './en/games/anderssen-inmortal.json';
 import enGAnderssenSiempreviva from './en/games/anderssen-siempreviva.json';
+import enGAlekhineNimzowitsch from './en/games/alekhine-nimzowitsch.json';
+import enGBernsteinCapablanca from './en/games/bernstein-capablanca.json';
+import enGBotvinnikTal from './en/games/botvinnik-tal.json';
 import enGLaskerThomas from './en/games/lasker-thomas.json';
 import enGRetiTartakower from './en/games/reti-tartakower.json';
 import enGRotlewiRubinstein from './en/games/rotlewi-rubinstein.json';
@@ -77,6 +80,9 @@ export const CONTENT_TRANSLATIONS: Partial<Record<Locale, ContentTranslations>> 
     games: {
       'anderssen-inmortal': enGAnderssenInmortal,
       'anderssen-siempreviva': enGAnderssenSiempreviva,
+      'alekhine-nimzowitsch': enGAlekhineNimzowitsch,
+      'bernstein-capablanca': enGBernsteinCapablanca,
+      'botvinnik-tal': enGBotvinnikTal,
       'lasker-thomas': enGLaskerThomas,
       'reti-tartakower': enGRetiTartakower,
       'rotlewi-rubinstein': enGRotlewiRubinstein,

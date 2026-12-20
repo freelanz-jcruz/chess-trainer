@@ -1,0 +1,693 @@
+{
+  "id": "botvinnik-tal",
+  "title": "El caballo de Tal",
+  "white": {
+    "name": "Mijaíl Botvínnik"
+  },
+  "black": {
+    "name": "Mijaíl Tal",
+    "player": "tal"
+  },
+  "place": "Moscú, 1960",
+  "year": 1960,
+  "result": "0-1",
+  "eco": "E69",
+  "opening": "Defensa India de Rey",
+  "summary": "Sexta partida por el título mundial. Tal entrega un caballo que, según Stockfish, no era correcto, pero Botvínnik no encuentra la defensa.",
+  "steps": [
+    {
+      "san": "c4",
+      "note": "Juega el campeón del mundo, Mijaíl Botvínnik. Tal, con 23 años y negras, quiere quitarle el título."
+    },
+    {
+      "san": "Nf6",
+      "note": "Desarrollan el caballo y controlan e4 y d5."
+    },
+    {
+      "san": "Nf3",
+      "note": "Desarrolla el caballo y controla el centro."
+    },
+    {
+      "san": "g6",
+      "note": "Preparan el alfil en g7, en la diagonal más larga."
+    },
+    {
+      "san": "g3",
+      "note": "Botvínnik hace lo mismo con su alfil."
+    },
+    {
+      "san": "Bg7",
+      "note": "El alfil mira toda la diagonal. Será decisivo más adelante.",
+      "arrows": [
+        [
+          "g7",
+          "b2"
+        ]
+      ]
+    },
+    {
+      "san": "Bg2",
+      "note": "El alfil blanco ocupa la otra gran diagonal.",
+      "arrows": [
+        [
+          "g2",
+          "b7"
+        ]
+      ]
+    },
+    {
+      "san": "O-O",
+      "note": "El rey negro, a salvo."
+    },
+    {
+      "san": "d4",
+      "note": "Ahora sí, las blancas ocupan el centro."
+    },
+    {
+      "san": "d6",
+      "note": "Es la Defensa India de Rey: dejan el centro a las blancas para atacarlo después."
+    },
+    {
+      "san": "Nc3",
+      "note": "Desarrolla el otro caballo."
+    },
+    {
+      "san": "Nbd7",
+      "note": "Desarrollan y preparan e5.",
+      "arrows": [
+        [
+          "d7",
+          "e5"
+        ]
+      ]
+    },
+    {
+      "san": "O-O",
+      "note": "Las blancas enrocan."
+    },
+    {
+      "san": "e5",
+      "note": "Llega el ataque al centro.",
+      "arrows": [
+        [
+          "e5",
+          "d4"
+        ]
+      ]
+    },
+    {
+      "san": "e4",
+      "note": "Refuerza el centro con otro peón."
+    },
+    {
+      "san": "c6",
+      "note": "Abren paso a la dama y vigilan d5.",
+      "arrows": [
+        [
+          "c6",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "h3",
+      "note": "Impide que una pieza negra llegue a g4."
+    },
+    {
+      "san": "Qb6",
+      "note": "La dama presiona d4 y b2.",
+      "arrows": [
+        [
+          "b6",
+          "d4"
+        ],
+        [
+          "b6",
+          "b2"
+        ]
+      ]
+    },
+    {
+      "san": "d5",
+      "note": "Cierra el centro. Botvínnik busca una partida tranquila."
+    },
+    {
+      "san": "cxd5",
+      "note": "Cambian un peón y abren la columna c."
+    },
+    {
+      "san": "cxd5",
+      "note": "Recaptura y conserva más espacio."
+    },
+    {
+      "san": "Nc5",
+      "note": "El caballo ataca e4.",
+      "arrows": [
+        [
+          "c5",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "Ne1",
+      "note": "El caballo se retira para ir a d3 y discutir la casilla c5.",
+      "arrows": [
+        [
+          "e1",
+          "d3"
+        ]
+      ]
+    },
+    {
+      "san": "Bd7",
+      "note": "Desarrollan la última pieza menor."
+    },
+    {
+      "san": "Nd3",
+      "note": "Propone cambiar los caballos.",
+      "arrows": [
+        [
+          "d3",
+          "c5"
+        ]
+      ]
+    },
+    {
+      "san": "Nxd3",
+      "note": "Aceptan."
+    },
+    {
+      "san": "Qxd3",
+      "note": "Recaptura con la dama."
+    },
+    {
+      "san": "Rfc8",
+      "note": "La torre ocupa la única columna abierta.",
+      "arrows": [
+        [
+          "c8",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "Rb1",
+      "note": "Defiende b2 para poder mover el alfil de c1.",
+      "arrows": [
+        [
+          "b1",
+          "b2"
+        ]
+      ]
+    },
+    {
+      "san": "Nh5",
+      "note": "El caballo se acerca al rey blanco y deja paso al peón de f."
+    },
+    {
+      "san": "Be3",
+      "note": "Desarrolla y ataca la dama.",
+      "arrows": [
+        [
+          "e3",
+          "b6"
+        ]
+      ]
+    },
+    {
+      "san": "Qb4",
+      "note": "La dama sigue presionando b2.",
+      "arrows": [
+        [
+          "b4",
+          "b2"
+        ]
+      ]
+    },
+    {
+      "san": "Qe2",
+      "note": "Botvínnik juega con mucho cuidado."
+    },
+    {
+      "san": "Rc4",
+      "note": "Hace sitio para doblar las torres en la columna c."
+    },
+    {
+      "san": "Rfc1",
+      "note": "Las blancas disputan la columna."
+    },
+    {
+      "san": "Rac8",
+      "note": "Dos torres apuntan al caballo de c3.",
+      "arrows": [
+        [
+          "c4",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "Kh2",
+      "note": "Protege h3 con el rey."
+    },
+    {
+      "san": "f5",
+      "note": "Tal abre otro frente, cerca del rey.",
+      "arrows": [
+        [
+          "f5",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "exf5",
+      "note": "Cambia peones."
+    },
+    {
+      "san": "Bxf5",
+      "note": "El alfil ataca la torre de b1. Casi todas las piezas negras están ya activas.",
+      "arrows": [
+        [
+          "f5",
+          "b1"
+        ]
+      ]
+    },
+    {
+      "san": "Ra1",
+      "note": "La torre se aparta. Las blancas están un poco mejor y amenazan con ganar espacio. Tal necesita algo especial."
+    },
+    {
+      "san": "Nf4",
+      "mark": "!?",
+      "note": "¡Entrega el caballo! No es correcto del todo, pero abre líneas y plantea problemas difíciles. El público se entusiasmó.",
+      "arrows": [
+        [
+          "f4",
+          "e2"
+        ],
+        [
+          "f4",
+          "g2"
+        ]
+      ]
+    },
+    {
+      "san": "gxf4",
+      "note": "Acepta. Es la mejor respuesta."
+    },
+    {
+      "san": "exf4",
+      "note": "El peón ataca el alfil de e3, y el alfil de g7 despierta: ya ve hasta c3 y b2.",
+      "arrows": [
+        [
+          "f4",
+          "e3"
+        ],
+        [
+          "g7",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "Bd2",
+      "mark": "?!",
+      "note": "Parece natural, pero es pasiva. Stockfish prefería atacar la dama con 23.a3."
+    },
+    {
+      "san": "Qxb2",
+      "mark": "?!",
+      "note": "Tal sigue con el riesgo. Era más fuerte traer antes el alfil con 23...Ae5."
+    },
+    {
+      "san": "Rab1",
+      "note": "La torre ataca la dama. ¿Se ha equivocado Tal?",
+      "arrows": [
+        [
+          "b1",
+          "b2"
+        ]
+      ]
+    },
+    {
+      "san": "f3",
+      "mark": "!?",
+      "note": "En vez de salvar la dama, ataca la de Botvínnik. Con el reloj en marcha, es muy difícil de responder.",
+      "arrows": [
+        [
+          "f3",
+          "e2"
+        ],
+        [
+          "f3",
+          "g2"
+        ]
+      ]
+    },
+    {
+      "san": "Rxb2",
+      "mark": "??",
+      "note": "Botvínnik captura la dama y pierde. Tenía que comerse el peón.",
+      "variation": {
+        "name": "¿Y si 25.Axf3?",
+        "moves": [
+          "Bxf3",
+          "Bxb1",
+          "Rxb1",
+          "Qc2",
+          "Be4"
+        ],
+        "note": "Las blancas salen del lío con ventaja. Se encontró después, con calma y sin reloj."
+      }
+    },
+    {
+      "san": "fxe2",
+      "note": "El peón captura la otra dama y se queda a un paso de coronar.",
+      "arrows": [
+        [
+          "e2",
+          "e1"
+        ]
+      ]
+    },
+    {
+      "san": "Rb3",
+      "note": "Defiende el caballo de c3, atacado por la torre y el alfil.",
+      "arrows": [
+        [
+          "b3",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "Rd4",
+      "note": "Ataca el alfil de d2.",
+      "arrows": [
+        [
+          "d4",
+          "d2"
+        ]
+      ]
+    },
+    {
+      "san": "Be1",
+      "note": "El alfil se aparta y tapa la casilla de coronación."
+    },
+    {
+      "san": "Be5+",
+      "note": "Jaque. El alfil entra en el ataque ganando tiempo.",
+      "arrows": [
+        [
+          "e5",
+          "h2"
+        ]
+      ]
+    },
+    {
+      "san": "Kg1",
+      "note": "El rey se refugia en g1."
+    },
+    {
+      "san": "Bf4",
+      "note": "Ataca la torre de c1. Todavía más fuerte era 28...Txc3.",
+      "arrows": [
+        [
+          "f4",
+          "c1"
+        ]
+      ]
+    },
+    {
+      "san": "Nxe2",
+      "note": "Elimina el peligroso peón y ataca dos piezas.",
+      "arrows": [
+        [
+          "e2",
+          "f4"
+        ],
+        [
+          "e2",
+          "d4"
+        ]
+      ]
+    },
+    {
+      "san": "Rxc1",
+      "note": "Capturan una torre."
+    },
+    {
+      "san": "Nxd4",
+      "note": "Las blancas capturan la otra."
+    },
+    {
+      "san": "Rxe1+",
+      "note": "Recuperan una pieza más, con jaque."
+    },
+    {
+      "san": "Bf1",
+      "note": "Es la única jugada legal. El alfil queda clavado.",
+      "arrows": [
+        [
+          "e1",
+          "g1"
+        ]
+      ]
+    },
+    {
+      "san": "Be4",
+      "note": "Salva el alfil, que estaba atacado, y ya mira a d3 y d5.",
+      "arrows": [
+        [
+          "e4",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "Ne2",
+      "note": "Ataca el alfil de f4.",
+      "arrows": [
+        [
+          "e2",
+          "f4"
+        ]
+      ]
+    },
+    {
+      "san": "Be5",
+      "note": "Se retira a una buena casilla."
+    },
+    {
+      "san": "f4",
+      "note": "Lo vuelve a atacar.",
+      "arrows": [
+        [
+          "f4",
+          "e5"
+        ]
+      ]
+    },
+    {
+      "san": "Bf6",
+      "note": "Los dos alfiles negros dominan el tablero, y las piezas blancas siguen atadas."
+    },
+    {
+      "san": "Rxb7",
+      "note": "Recupera un peón."
+    },
+    {
+      "san": "Bxd5",
+      "note": "Capturan otro y atacan la torre.",
+      "arrows": [
+        [
+          "d5",
+          "b7"
+        ]
+      ]
+    },
+    {
+      "san": "Rc7",
+      "note": "La torre se pone a salvo."
+    },
+    {
+      "san": "Bxa2",
+      "note": "Un peón más para las negras."
+    },
+    {
+      "san": "Rxa7",
+      "note": "Las blancas capturan el de a7 y atacan el alfil.",
+      "arrows": [
+        [
+          "a7",
+          "a2"
+        ]
+      ]
+    },
+    {
+      "san": "Bc4",
+      "note": "Ataca el caballo. El alfil clavado de f1 no puede defenderlo de verdad.",
+      "arrows": [
+        [
+          "c4",
+          "e2"
+        ],
+        [
+          "e1",
+          "g1"
+        ]
+      ]
+    },
+    {
+      "san": "Ra8+",
+      "note": "Jaque para ganar tiempo."
+    },
+    {
+      "san": "Kf7",
+      "note": "El rey se acerca al centro: en el final es una pieza fuerte."
+    },
+    {
+      "san": "Ra7+",
+      "note": "Otro jaque."
+    },
+    {
+      "san": "Ke6",
+      "note": "Sigue avanzando."
+    },
+    {
+      "san": "Ra3",
+      "note": "Quiere ir a e3 para cambiar las torres.",
+      "arrows": [
+        [
+          "a3",
+          "e3"
+        ]
+      ]
+    },
+    {
+      "san": "d5",
+      "note": "Apoya el alfil y pone en marcha el peón pasado.",
+      "arrows": [
+        [
+          "d5",
+          "c4"
+        ]
+      ]
+    },
+    {
+      "san": "Kf2",
+      "note": "El rey ataca la torre.",
+      "arrows": [
+        [
+          "f2",
+          "e1"
+        ]
+      ]
+    },
+    {
+      "san": "Bh4+",
+      "note": "Jaque que, además, defiende la torre.",
+      "arrows": [
+        [
+          "h4",
+          "f2"
+        ],
+        [
+          "h4",
+          "e1"
+        ]
+      ]
+    },
+    {
+      "san": "Kg2",
+      "note": "El rey se retira."
+    },
+    {
+      "san": "Kd6",
+      "note": "Se aleja de la columna e y se acerca a su peón."
+    },
+    {
+      "san": "Ng3",
+      "note": "Tapa la diagonal y permite cambiar los alfiles.",
+      "arrows": [
+        [
+          "f1",
+          "c4"
+        ]
+      ]
+    },
+    {
+      "san": "Bxg3",
+      "note": "Tal simplifica: con menos piezas, su peón pasado vale más."
+    },
+    {
+      "san": "Bxc4",
+      "note": "Cambia los alfiles."
+    },
+    {
+      "san": "dxc4",
+      "note": "El peón pasado llega a la columna c."
+    },
+    {
+      "san": "Kxg3",
+      "note": "Queda un final de torres con un peón de más para las negras."
+    },
+    {
+      "san": "Kd5",
+      "note": "El rey acompaña a su peón. Es la clave en estos finales.",
+      "arrows": [
+        [
+          "d5",
+          "c4"
+        ]
+      ]
+    },
+    {
+      "san": "Ra7",
+      "note": "Ataca el peón de h7.",
+      "arrows": [
+        [
+          "a7",
+          "h7"
+        ]
+      ]
+    },
+    {
+      "san": "c3",
+      "note": "No lo defienden: el peón pasado corre más.",
+      "arrows": [
+        [
+          "c3",
+          "c1"
+        ]
+      ]
+    },
+    {
+      "san": "Rc7",
+      "note": "La torre se coloca detrás del peón para frenarlo.",
+      "arrows": [
+        [
+          "c7",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "Kd4",
+      "note": "El rey protege el peón y le abre camino.",
+      "arrows": [
+        [
+          "d4",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "Rd7+",
+      "note": "Un último jaque. El rey se acercará al peón y no hay forma de pararlo: Botvínnik se rindió. Tal fue campeón poco después."
+    }
+  ]
+}

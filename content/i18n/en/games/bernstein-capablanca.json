@@ -1,0 +1,274 @@
+{
+  "title": {
+    "from": "Una sola jugada de dama",
+    "to": "A Single Queen Move"
+  },
+  "place": {
+    "from": "Moscú, 1914",
+    "to": "Moscow, 1914"
+  },
+  "opening": {
+    "from": "Gambito de Dama Rehusado",
+    "to": "Queen’s Gambit Declined"
+  },
+  "summary": {
+    "from": "Capablanca convierte un peón pasado en un problema sin solución y remata con una dama que nadie puede capturar. La mejor lección sobre la última fila.",
+    "to": "Capablanca turns a passed pawn into a problem with no solution and finishes with a queen nobody can take. The best lesson there is on the back rank."
+  },
+  "white.name": {
+    "from": "Ossip Bernstein",
+    "to": "Ossip Bernstein"
+  },
+  "black.name": {
+    "from": "José Raúl Capablanca",
+    "to": "José Raúl Capablanca"
+  },
+  "steps.0.note": {
+    "from": "Peón al centro. Ossip Bernstein lleva las blancas en esta partida de exhibición; el protagonista, Capablanca, juega con negras.",
+    "to": "Pawn to the centre. Ossip Bernstein has White in this exhibition game; our hero, Capablanca, plays Black."
+  },
+  "steps.1.note": {
+    "from": "Las negras ocupan su parte del centro.",
+    "to": "Black takes a share of the centre."
+  },
+  "steps.2.note": {
+    "from": "Es el Gambito de Dama: las blancas presionan d5 desde el lado.",
+    "to": "This is the Queen’s Gambit: White puts pressure on d5 from the side."
+  },
+  "steps.3.note": {
+    "from": "Defienden d5 con otro peón, sin aceptar el de c4.",
+    "to": "Black defends d5 with another pawn and declines the one on c4."
+  },
+  "steps.4.note": {
+    "from": "Desarrolla un caballo y añade un atacante sobre d5.",
+    "to": "Develops a knight and adds an attacker on d5."
+  },
+  "steps.5.note": {
+    "from": "Otro defensor para d5.",
+    "to": "Another defender for d5."
+  },
+  "steps.6.note": {
+    "from": "Desarrolla el segundo caballo.",
+    "to": "Develops the second knight."
+  },
+  "steps.7.note": {
+    "from": "Desarrollan el alfil y preparan el enroque.",
+    "to": "Black develops the bishop and prepares to castle."
+  },
+  "steps.8.note": {
+    "from": "Presiona el caballo de f6, uno de los defensores de d5.",
+    "to": "Puts pressure on the f6 knight, one of d5’s defenders."
+  },
+  "steps.9.note": {
+    "from": "El rey queda a salvo. Más tarde veremos que un enroque también tiene sus peligros.",
+    "to": "The king is safe. Later we will see that a castled king has its dangers too."
+  },
+  "steps.10.note": {
+    "from": "Abre paso al alfil de f1 y sujeta el centro.",
+    "to": "Opens the way for the f1 bishop and supports the centre."
+  },
+  "steps.11.note": {
+    "from": "Desarrollan y apoyan el caballo de f6.",
+    "to": "Black develops and backs up the f6 knight."
+  },
+  "steps.12.note": {
+    "from": "Pone la torre en la columna c, que pronto se abrirá.",
+    "to": "Puts the rook on the c-file, which will soon open."
+  },
+  "steps.13.note": {
+    "from": "Preparan la salida del alfil por b7.",
+    "to": "Black prepares to bring the bishop out to b7."
+  },
+  "steps.14.note": {
+    "from": "Cambia los peones para fijar el de d5 como objetivo.",
+    "to": "Trades pawns to leave the d5 pawn as a fixed target."
+  },
+  "steps.15.note": {
+    "from": "Recapturan y abren la diagonal del alfil de c8.",
+    "to": "Black recaptures and opens the c8 bishop’s diagonal."
+  },
+  "steps.16.note": {
+    "from": "La dama mira las casillas blancas del flanco de dama.",
+    "to": "The queen eyes the light squares on the queenside."
+  },
+  "steps.17.note": {
+    "from": "El alfil defiende d5.",
+    "to": "The bishop defends d5."
+  },
+  "steps.18.note": {
+    "from": "Propone cambiar el alfil que cuida esas casillas blancas.",
+    "to": "Offers to trade the bishop that guards those light squares."
+  },
+  "steps.19.note": {
+    "from": "Aceptan el cambio.",
+    "to": "Black accepts the trade."
+  },
+  "steps.20.note": {
+    "from": "La dama blanca se queda en a6, activa pero algo lejos de su rey.",
+    "to": "The white queen settles on a6, active but a little far from its king."
+  },
+  "steps.21.note": {
+    "from": "Capablanca ataca el centro. No teme quedarse con peones sin apoyo si a cambio sus piezas juegan.",
+    "to": "Capablanca strikes at the centre. He does not mind unsupported pawns if his pieces get to play."
+  },
+  "steps.22.note": {
+    "from": "Elimina un defensor de d5.",
+    "to": "Removes one of d5’s defenders."
+  },
+  "steps.23.note": {
+    "from": "Recapturan y vuelven a defender d5.",
+    "to": "Black recaptures and defends d5 again."
+  },
+  "steps.24.note": {
+    "from": "Cambia otra vez, para dejar dos peones negros que atacar.",
+    "to": "Trades again, to leave two black pawns to attack."
+  },
+  "steps.25.note": {
+    "from": "Los peones de c5 y d5 se llaman «colgantes»: ningún otro peón los defiende, pero controlan mucho espacio.",
+    "to": "The c5 and d5 pawns are called “hanging pawns”: no other pawn defends them, but they control a lot of space."
+  },
+  "steps.26.note": {
+    "from": "Las blancas también enrocan.",
+    "to": "White castles too."
+  },
+  "steps.27.note": {
+    "from": "Ofrece el cambio de damas y vigila el peón de b2.",
+    "to": "Offers a queen trade and eyes the b2 pawn."
+  },
+  "steps.28.note": {
+    "from": "Evita el cambio y vuelve a casa.",
+    "to": "Avoids the trade and heads back home."
+  },
+  "steps.29.note": {
+    "from": "Avanza y gana espacio. Cede la casilla d4, pero el peón de b2 queda frenado.",
+    "to": "It advances and gains space. It gives up the d4 square, but the b2 pawn is held back."
+  },
+  "steps.30.note": {
+    "from": "La torre apunta al peón de d5.",
+    "to": "The rook takes aim at the d5 pawn."
+  },
+  "steps.31.note": {
+    "from": "La torre negra lo defiende.",
+    "to": "The black rook defends it."
+  },
+  "steps.32.note": {
+    "from": "El caballo ocupa la casilla que dejó libre el avance c4.",
+    "to": "The knight takes the square that the c4 advance left free."
+  },
+  "steps.33.note": {
+    "from": "Ataca el caballo de c3 y amenaza con cambiarlo.",
+    "to": "Attacks the c3 knight and threatens to trade it."
+  },
+  "steps.34.note": {
+    "from": "Ataca la cadena de peones negra. A cambio, va a darle a Capablanca un peón pasado.",
+    "to": "Attacks the black pawn chain. In return, it will hand Capablanca a passed pawn."
+  },
+  "steps.35.note": {
+    "from": "La última pieza entra en juego, justo detrás del peón que quiere avanzar.",
+    "to": "The last piece joins in, right behind the pawn that wants to advance."
+  },
+  "steps.36.note": {
+    "from": "Cambia peones.",
+    "to": "Trades pawns."
+  },
+  "steps.37.note": {
+    "from": "Nace el protagonista: un peón pasado. Ningún peón blanco puede frenarlo ya.",
+    "to": "The star is born: a passed pawn. No white pawn can stop it any more."
+  },
+  "steps.38.note": {
+    "from": "Se prepara para doblar las torres y bloquear el peón.",
+    "to": "Gets ready to double rooks and block the pawn."
+  },
+  "steps.39.note": {
+    "from": "Quita de en medio la pieza que frenaba al peón.",
+    "to": "Removes the piece that was holding the pawn back."
+  },
+  "steps.40.note": {
+    "from": "La torre pasa a ser quien bloquea.",
+    "to": "Now the rook does the blocking."
+  },
+  "steps.41.note": {
+    "from": "El caballo ataca la torre y prepara el avance del peón.",
+    "to": "The knight attacks the rook and prepares the pawn’s advance."
+  },
+  "steps.42.note": {
+    "from": "La torre se retira. Comerse el peón era un error.",
+    "to": "The rook retreats. Taking the pawn was a mistake."
+  },
+  "steps.42.variation.name": {
+    "from": "¿Y si 22.Txc4?",
+    "to": "What about 22.Rxc4?"
+  },
+  "steps.42.variation.note": {
+    "from": "El caballo ataca a la vez la dama de e2 y la torre de d1.",
+    "to": "The knight attacks the e2 queen and the d1 rook at the same time."
+  },
+  "steps.43.note": {
+    "from": "El peón avanza con el apoyo del caballo. Está a dos pasos de coronar.",
+    "to": "The pawn advances with the knight’s support. It is two steps from promoting."
+  },
+  "steps.44.note": {
+    "from": "Las dos torres lo vigilan. Pero la otra columna, la d, queda en manos de las negras.",
+    "to": "Both rooks watch it. But the other file, the d-file, is left to Black."
+  },
+  "steps.45.note": {
+    "from": "Deja sitio para doblar las torres detrás del peón.",
+    "to": "Makes room to double rooks behind the pawn."
+  },
+  "steps.46.note": {
+    "from": "Ataca la torre.",
+    "to": "Attacks the rook."
+  },
+  "steps.47.note": {
+    "from": "La torre se aparta sin dejar de defender el peón.",
+    "to": "The rook steps aside and keeps defending the pawn."
+  },
+  "steps.48.note": {
+    "from": "Vuelve a atacarla.",
+    "to": "Attacks it again."
+  },
+  "steps.49.note": {
+    "from": "Otro paso atrás, con mucha calma.",
+    "to": "Another step back, very calmly."
+  },
+  "steps.50.note": {
+    "from": "Ataca la torre y el peón a la vez. Parece que el peón cae, y esa es la trampa.",
+    "to": "Attacks the rook and the pawn at once. The pawn seems to be falling, and that is the trap."
+  },
+  "steps.51.note": {
+    "from": "La torre esquiva el ataque y amenaza el caballo. ¿Se atreverán las blancas a comerse el peón?",
+    "to": "The rook dodges and threatens the knight. Will White dare to take the pawn?"
+  },
+  "steps.52.note": {
+    "from": "Bernstein cae en la trampa. Había que retirarse con 27.Cd4.",
+    "to": "Bernstein falls into the trap. He had to retreat with 27.Nd4."
+  },
+  "steps.53.note": {
+    "from": "Empiezan los cambios en c3.",
+    "to": "The trades on c3 begin."
+  },
+  "steps.54.note": {
+    "from": "Recupera la pieza, y parece que ha ganado un peón.",
+    "to": "Wins the piece back, and seems to have won a pawn."
+  },
+  "steps.55.note": {
+    "from": "Cambian una torre. Ahora la última fila blanca solo depende de la dama y de la otra torre.",
+    "to": "Black trades a rook. Now White’s back rank depends only on the queen and the other rook."
+  },
+  "steps.56.note": {
+    "from": "Las blancas tienen un peón de más, pero su rey no tiene salida: sus tres peones siguen sin moverse.",
+    "to": "White is a pawn up, but the king has no way out: its three pawns have not moved."
+  },
+  "steps.57.note": {
+    "from": "¡La dama se ofrece! Si la capturan, Td1 es mate. Y ataca a la vez la dama y la torre. No hay defensa: Bernstein se rindió.",
+    "to": "The queen offers herself! If she is taken, Rd1 is mate. And she attacks queen and rook at once. There is no defence: Bernstein resigned."
+  },
+  "steps.57.variation.name": {
+    "from": "¿Y si 29...Db1+?",
+    "to": "What about 29...Qb1+?"
+  },
+  "steps.57.variation.note": {
+    "from": "El jaque natural solo recupera un peón: la dama blanca tapa en f1 y la partida sigue igualada.",
+    "to": "The natural check only wins a pawn back: the white queen blocks on f1 and the game stays level."
+  }
+}

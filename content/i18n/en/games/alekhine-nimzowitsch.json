@@ -1,0 +1,270 @@
+{
+  "title": {
+    "from": "El cañón de Alekhine",
+    "to": "Alekhine’s Gun"
+  },
+  "place": {
+    "from": "San Remo, 1930",
+    "to": "San Remo, 1930"
+  },
+  "opening": {
+    "from": "Defensa Francesa",
+    "to": "French Defence"
+  },
+  "summary": {
+    "from": "Alekhine clava un caballo y apila dos torres y la dama en la misma columna. Las negras se rinden con casi todas sus piezas en el tablero: se han quedado sin jugadas.",
+    "to": "Alekhine pins a knight and stacks two rooks and the queen on the same file. Black resigns with most of the pieces still on the board: there are no good moves left."
+  },
+  "white.name": {
+    "from": "Alexander Alekhine",
+    "to": "Alexander Alekhine"
+  },
+  "black.name": {
+    "from": "Aron Nimzowitsch",
+    "to": "Aron Nimzowitsch"
+  },
+  "steps.0.note": {
+    "from": "Peón al centro. Alekhine, campeón del mundo, se enfrenta a Aron Nimzowitsch, uno de los mejores de su época.",
+    "to": "Pawn to the centre. Alekhine, the world champion, faces Aron Nimzowitsch, one of the best players of the time."
+  },
+  "steps.1.note": {
+    "from": "Es la Defensa Francesa: las negras preparan d5.",
+    "to": "This is the French Defence: Black prepares d5."
+  },
+  "steps.2.note": {
+    "from": "Ocupa el centro con dos peones.",
+    "to": "Takes the centre with two pawns."
+  },
+  "steps.3.note": {
+    "from": "Las negras atacan el peón de e4.",
+    "to": "Black attacks the e4 pawn."
+  },
+  "steps.4.note": {
+    "from": "Defiende e4 y desarrolla.",
+    "to": "Defends e4 and develops."
+  },
+  "steps.5.note": {
+    "from": "Clavan el caballo contra el rey: ya no defiende bien e4. Esta variante lleva el nombre de Nimzowitsch y de Winawer.",
+    "to": "Black pins the knight to the king, so it no longer really defends e4. This line is named after Nimzowitsch and Winawer."
+  },
+  "steps.6.note": {
+    "from": "Avanza y gana espacio en el flanco de rey.",
+    "to": "Advances and gains space on the kingside."
+  },
+  "steps.7.note": {
+    "from": "Atacan la base de la cadena de peones.",
+    "to": "Black attacks the base of the pawn chain."
+  },
+  "steps.8.note": {
+    "from": "Deshace la clavada.",
+    "to": "Breaks the pin."
+  },
+  "steps.9.note": {
+    "from": "Desarrollan el caballo por e7, porque f6 está controlada por un peón.",
+    "to": "The knight develops to e7, because a pawn controls f6."
+  },
+  "steps.10.note": {
+    "from": "El caballo busca la casilla d6, en pleno campo rival.",
+    "to": "The knight heads for d6, deep in enemy territory."
+  },
+  "steps.11.note": {
+    "from": "Cambian los alfiles con jaque.",
+    "to": "Black trades bishops with check."
+  },
+  "steps.12.note": {
+    "from": "Recaptura con la dama.",
+    "to": "Recaptures with the queen."
+  },
+  "steps.13.note": {
+    "from": "El rey negro se pone a salvo.",
+    "to": "The black king gets to safety."
+  },
+  "steps.14.note": {
+    "from": "Sostiene d4 con otro peón.",
+    "to": "Supports d4 with another pawn."
+  },
+  "steps.15.note": {
+    "from": "Quieren cambiar por a6 su alfil, encerrado tras sus propios peones.",
+    "to": "Black wants to trade the bishop via a6, as it is shut in by its own pawns."
+  },
+  "steps.16.note": {
+    "from": "Refuerza e5. Las blancas tienen más espacio en todo el tablero.",
+    "to": "Reinforces e5. White has more space all over the board."
+  },
+  "steps.17.note": {
+    "from": "El alfil apunta al caballo de b5.",
+    "to": "The bishop takes aim at the b5 knight."
+  },
+  "steps.18.note": {
+    "from": "Desarrolla y refuerza d4 y e5.",
+    "to": "Develops and reinforces d4 and e5."
+  },
+  "steps.19.note": {
+    "from": "Ataca el caballo por segunda vez, pero la dama estorba. Stockfish prefería sacar antes un caballo a c6.",
+    "to": "Attacks the knight a second time, but the queen gets in the way. Stockfish preferred to bring a knight to c6 first."
+  },
+  "steps.20.note": {
+    "from": "Defiende el caballo y gana espacio en el otro flanco.",
+    "to": "Defends the knight and gains space on the other wing."
+  },
+  "steps.21.note": {
+    "from": "Desarrollan por fin el caballo. En esta casilla sufrirá toda la partida.",
+    "to": "Black develops the knight at last. On this square it will suffer all game."
+  },
+  "steps.22.note": {
+    "from": "Alekhine ataca ahora por el flanco de dama.",
+    "to": "Alekhine now attacks on the queenside."
+  },
+  "steps.23.note": {
+    "from": "Cambian peones y abren la columna c. Será para las blancas.",
+    "to": "Black trades pawns and opens the c-file. White will own it."
+  },
+  "steps.24.note": {
+    "from": "Recaptura. El peón de b4 podrá avanzar a b5 y atacar el caballo.",
+    "to": "Recaptures. The b4 pawn will be able to go to b5 and hit the knight."
+  },
+  "steps.25.note": {
+    "from": "El alfil retrocede. Ha perdido tiempo yendo y viniendo.",
+    "to": "The bishop retreats. It has lost time going back and forth."
+  },
+  "steps.26.note": {
+    "from": "El caballo llega a d6. Ningún peón negro puede echarlo.",
+    "to": "The knight reaches d6. No black pawn can drive it away."
+  },
+  "steps.27.note": {
+    "from": "Cierran el flanco de rey, pero era mejor enfrentarse al caballo con 14...Cf5.",
+    "to": "Black closes the kingside, but challenging the knight with 14...Nf5 was better."
+  },
+  "steps.28.note": {
+    "from": "Más espacio. Amenaza con seguir hasta a6 y encerrar al alfil.",
+    "to": "More space. It threatens to push on to a6 and shut the bishop in."
+  },
+  "steps.29.note": {
+    "from": "Retan al caballo de d6, pero permiten a6. Había que impedirlo con 15...a6.",
+    "to": "Black challenges the d6 knight but allows a6. 15...a6 was needed to prevent it."
+  },
+  "steps.30.note": {
+    "from": "Cambia su mejor caballo, pero gana tiempo para lo que viene.",
+    "to": "He trades his best knight, but gains time for what comes next."
+  },
+  "steps.31.note": {
+    "from": "Recapturan con la dama.",
+    "to": "Black recaptures with the queen."
+  },
+  "steps.32.note": {
+    "from": "Echa a la dama y bloquea el peón de a7. Así, nadie podrá molestar a un alfil en b5.",
+    "to": "Chases the queen and blocks the a7 pawn. Now nothing will be able to bother a bishop on b5."
+  },
+  "steps.33.note": {
+    "from": "La dama se aleja.",
+    "to": "The queen moves away."
+  },
+  "steps.34.note": {
+    "from": "El alfil ocupa su casilla ideal y presiona el caballo de c6.",
+    "to": "The bishop takes its ideal square and presses on the c6 knight."
+  },
+  "steps.35.note": {
+    "from": "El otro caballo acude a defenderlo.",
+    "to": "The other knight comes to its defence."
+  },
+  "steps.36.note": {
+    "from": "Termina el desarrollo. No hay prisa: las negras no tienen forma de atacar.",
+    "to": "Completes development. There is no hurry: Black has no way to attack."
+  },
+  "steps.37.note": {
+    "from": "Una jugada de espera. Impide que el caballo salte a g5.",
+    "to": "A waiting move. It stops the knight from jumping to g5."
+  },
+  "steps.38.note": {
+    "from": "La torre toma la columna abierta, hacia c6.",
+    "to": "The rook takes the open file, towards c6."
+  },
+  "steps.39.note": {
+    "from": "Las negras también disputan la columna.",
+    "to": "Black fights for the file too."
+  },
+  "steps.40.note": {
+    "from": "Deja sitio a la otra torre para doblarse en la columna.",
+    "to": "Makes room for the other rook to double on the file."
+  },
+  "steps.41.note": {
+    "from": "La dama suma otra defensa a c6.",
+    "to": "The queen adds another defender to c6."
+  },
+  "steps.42.note": {
+    "from": "Dos torres en la misma columna. Cada una apoya a la otra.",
+    "to": "Two rooks on the same file. Each one supports the other."
+  },
+  "steps.43.note": {
+    "from": "Las piezas negras se amontonan para defender y casi no tienen casillas.",
+    "to": "The black pieces crowd together in defence and have hardly any squares."
+  },
+  "steps.44.note": {
+    "from": "La dama busca su sitio: quiere colocarse detrás de las torres.",
+    "to": "The queen is looking for her place: she wants to get behind the rooks."
+  },
+  "steps.45.note": {
+    "from": "Preparan doblar también sus torres.",
+    "to": "Black prepares to double rooks as well."
+  },
+  "steps.46.note": {
+    "from": "Adelanta una torre para dejar sitio a la otra.",
+    "to": "Moves one rook up to make room for the other."
+  },
+  "steps.47.note": {
+    "from": "Ahora el caballo de c6 está clavado: si se mueve, el alfil captura la dama.",
+    "to": "Now the c6 knight is pinned: if it moves, the bishop takes the queen."
+  },
+  "steps.48.note": {
+    "from": "Solo falta una pieza en la columna.",
+    "to": "Only one piece is missing from the file."
+  },
+  "steps.49.note": {
+    "from": "El rey se acerca para ayudar.",
+    "to": "The king comes closer to help."
+  },
+  "steps.50.note": {
+    "from": "Dos torres delante y la dama detrás. A esta formación se la conoce hoy como «el cañón de Alekhine».",
+    "to": "Two rooks in front and the queen behind. This formation is now known as “Alekhine’s gun”."
+  },
+  "steps.51.note": {
+    "from": "Todas las piezas negras defienden c6 y c7. Ninguna puede hacer otra cosa.",
+    "to": "Every black piece is defending c6 and c7. None of them can do anything else."
+  },
+  "steps.52.note": {
+    "from": "Deja libre b5 para el peón. Amenaza b5, y el caballo clavado caería.",
+    "to": "Frees b5 for the pawn. The threat is b5, when the pinned knight would fall."
+  },
+  "steps.53.note": {
+    "from": "Entregan un peón solo para ganar tiempo.",
+    "to": "Black gives up a pawn just to gain time."
+  },
+  "steps.54.note": {
+    "from": "Lo captura. La amenaza sigue en pie.",
+    "to": "Takes it. The threat still stands."
+  },
+  "steps.55.note": {
+    "from": "El rey corre hacia d8 para defender c7.",
+    "to": "The king runs to d8 to defend c7."
+  },
+  "steps.56.note": {
+    "from": "Vuelve a preparar b5.",
+    "to": "Prepares b5 once more."
+  },
+  "steps.57.note": {
+    "from": "Llega justo a tiempo para defender c7. Pero ya no queda ni una pieza libre.",
+    "to": "It arrives just in time to defend c7. But there is not a single free piece left."
+  },
+  "steps.57.variation.name": {
+    "from": "¿Y si 29...Rf8?",
+    "to": "What about 29...Kf8?"
+  },
+  "steps.57.variation.note": {
+    "from": "Sin el rey en d8, tres atacantes vencen a dos defensores en c7.",
+    "to": "Without the king on d8, three attackers beat two defenders on c7."
+  },
+  "steps.58.note": {
+    "from": "Una jugada tranquila para pasar el turno. A las negras solo les quedan unas jugadas de peón; después perderán piezas. Nimzowitsch se rindió.",
+    "to": "A quiet move that passes the turn. Black has only a few pawn moves left, and will then lose material. Nimzowitsch resigned."
+  }
+}

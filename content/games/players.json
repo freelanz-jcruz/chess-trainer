@@ -28,5 +28,23 @@
     "name": "Richard Réti",
     "years": "1889–1929",
     "summary": "Nacido en la actual Eslovaquia y formado en Viena. Renovó la forma de jugar las aperturas y compuso algunos de los finales más bellos que existen."
+  },
+  {
+    "id": "capablanca",
+    "name": "José Raúl Capablanca",
+    "years": "1888–1942",
+    "summary": "Cubano, campeón del mundo de 1921 a 1927. Su juego parecía sencillo y pasó ocho años sin perder una partida seria."
+  },
+  {
+    "id": "alekhine",
+    "name": "Alexander Alekhine",
+    "years": "1892–1946",
+    "summary": "Nacido en Moscú y nacionalizado francés. Fue uno de los grandes atacantes de la historia y campeón del mundo en dos etapas, desde 1927."
+  },
+  {
+    "id": "tal",
+    "name": "Mijaíl Tal",
+    "years": "1936–1992",
+    "summary": "Letón, conocido como «el mago de Riga». En 1960 fue campeón del mundo con 23 años, gracias a un ataque lleno de sacrificios."
   }
 ]

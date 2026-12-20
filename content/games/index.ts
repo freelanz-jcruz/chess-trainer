@@ -10,6 +10,12 @@ import retiTartakower from './reti-tartakower.json';
 import retiTartakowerAnalysis from './analysis/reti-tartakower.json';
 import rotlewiRubinstein from './rotlewi-rubinstein.json';
 import rotlewiRubinsteinAnalysis from './analysis/rotlewi-rubinstein.json';
+import bernsteinCapablanca from './bernstein-capablanca.json';
+import bernsteinCapablancaAnalysis from './analysis/bernstein-capablanca.json';
+import alekhineNimzowitsch from './alekhine-nimzowitsch.json';
+import alekhineNimzowitschAnalysis from './analysis/alekhine-nimzowitsch.json';
+import botvinnikTal from './botvinnik-tal.json';
+import botvinnikTalAnalysis from './analysis/botvinnik-tal.json';
 
 /**
  * Registro de partidas famosas. Para añadir una: analizarla con `npm run games -- --new <id> "<PGN>"`,
@@ -23,4 +29,7 @@ export const GAME_FILES: { game: unknown; analysis: unknown }[] = [
   { game: laskerThomas, analysis: laskerThomasAnalysis },
   { game: retiTartakower, analysis: retiTartakowerAnalysis },
   { game: rotlewiRubinstein, analysis: rotlewiRubinsteinAnalysis },
+  { game: bernsteinCapablanca, analysis: bernsteinCapablancaAnalysis },
+  { game: alekhineNimzowitsch, analysis: alekhineNimzowitschAnalysis },
+  { game: botvinnikTal, analysis: botvinnikTalAnalysis },
 ];

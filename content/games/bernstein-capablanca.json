@@ -1,0 +1,467 @@
+{
+  "id": "bernstein-capablanca",
+  "title": "Una sola jugada de dama",
+  "white": {
+    "name": "Ossip Bernstein"
+  },
+  "black": {
+    "name": "José Raúl Capablanca",
+    "player": "capablanca"
+  },
+  "place": "Moscú, 1914",
+  "year": 1914,
+  "result": "0-1",
+  "eco": "D63",
+  "opening": "Gambito de Dama Rehusado",
+  "summary": "Capablanca convierte un peón pasado en un problema sin solución y remata con una dama que nadie puede capturar. La mejor lección sobre la última fila.",
+  "steps": [
+    {
+      "san": "d4",
+      "note": "Peón al centro. Ossip Bernstein lleva las blancas en esta partida de exhibición; el protagonista, Capablanca, juega con negras."
+    },
+    {
+      "san": "d5",
+      "note": "Las negras ocupan su parte del centro."
+    },
+    {
+      "san": "c4",
+      "note": "Es el Gambito de Dama: las blancas presionan d5 desde el lado.",
+      "arrows": [
+        [
+          "c4",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "e6",
+      "note": "Defienden d5 con otro peón, sin aceptar el de c4.",
+      "arrows": [
+        [
+          "e6",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "Nc3",
+      "note": "Desarrolla un caballo y añade un atacante sobre d5.",
+      "arrows": [
+        [
+          "c3",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "Nf6",
+      "note": "Otro defensor para d5.",
+      "arrows": [
+        [
+          "f6",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "Nf3",
+      "note": "Desarrolla el segundo caballo."
+    },
+    {
+      "san": "Be7",
+      "note": "Desarrollan el alfil y preparan el enroque."
+    },
+    {
+      "san": "Bg5",
+      "note": "Presiona el caballo de f6, uno de los defensores de d5.",
+      "arrows": [
+        [
+          "g5",
+          "f6"
+        ]
+      ]
+    },
+    {
+      "san": "O-O",
+      "note": "El rey queda a salvo. Más tarde veremos que un enroque también tiene sus peligros."
+    },
+    {
+      "san": "e3",
+      "note": "Abre paso al alfil de f1 y sujeta el centro."
+    },
+    {
+      "san": "Nbd7",
+      "note": "Desarrollan y apoyan el caballo de f6.",
+      "arrows": [
+        [
+          "d7",
+          "f6"
+        ]
+      ]
+    },
+    {
+      "san": "Rc1",
+      "note": "Pone la torre en la columna c, que pronto se abrirá."
+    },
+    {
+      "san": "b6",
+      "note": "Preparan la salida del alfil por b7."
+    },
+    {
+      "san": "cxd5",
+      "note": "Cambia los peones para fijar el de d5 como objetivo."
+    },
+    {
+      "san": "exd5",
+      "note": "Recapturan y abren la diagonal del alfil de c8."
+    },
+    {
+      "san": "Qa4",
+      "note": "La dama mira las casillas blancas del flanco de dama."
+    },
+    {
+      "san": "Bb7",
+      "note": "El alfil defiende d5.",
+      "arrows": [
+        [
+          "b7",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "Ba6",
+      "note": "Propone cambiar el alfil que cuida esas casillas blancas.",
+      "arrows": [
+        [
+          "a6",
+          "b7"
+        ]
+      ]
+    },
+    {
+      "san": "Bxa6",
+      "note": "Aceptan el cambio."
+    },
+    {
+      "san": "Qxa6",
+      "note": "La dama blanca se queda en a6, activa pero algo lejos de su rey."
+    },
+    {
+      "san": "c5",
+      "note": "Capablanca ataca el centro. No teme quedarse con peones sin apoyo si a cambio sus piezas juegan.",
+      "arrows": [
+        [
+          "c5",
+          "d4"
+        ]
+      ]
+    },
+    {
+      "san": "Bxf6",
+      "note": "Elimina un defensor de d5."
+    },
+    {
+      "san": "Nxf6",
+      "note": "Recapturan y vuelven a defender d5.",
+      "arrows": [
+        [
+          "f6",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "dxc5",
+      "note": "Cambia otra vez, para dejar dos peones negros que atacar."
+    },
+    {
+      "san": "bxc5",
+      "note": "Los peones de c5 y d5 se llaman «colgantes»: ningún otro peón los defiende, pero controlan mucho espacio.",
+      "arrows": [
+        [
+          "c5",
+          "d4"
+        ],
+        [
+          "d5",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "O-O",
+      "note": "Las blancas también enrocan."
+    },
+    {
+      "san": "Qb6",
+      "note": "Ofrece el cambio de damas y vigila el peón de b2.",
+      "arrows": [
+        [
+          "b6",
+          "a6"
+        ],
+        [
+          "b6",
+          "b2"
+        ]
+      ]
+    },
+    {
+      "san": "Qe2",
+      "note": "Evita el cambio y vuelve a casa."
+    },
+    {
+      "san": "c4",
+      "note": "Avanza y gana espacio. Cede la casilla d4, pero el peón de b2 queda frenado.",
+      "arrows": [
+        [
+          "c4",
+          "b3"
+        ]
+      ]
+    },
+    {
+      "san": "Rfd1",
+      "note": "La torre apunta al peón de d5.",
+      "arrows": [
+        [
+          "d1",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "Rfd8",
+      "note": "La torre negra lo defiende.",
+      "arrows": [
+        [
+          "d8",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "Nd4",
+      "note": "El caballo ocupa la casilla que dejó libre el avance c4."
+    },
+    {
+      "san": "Bb4",
+      "note": "Ataca el caballo de c3 y amenaza con cambiarlo.",
+      "arrows": [
+        [
+          "b4",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "b3",
+      "note": "Ataca la cadena de peones negra. A cambio, va a darle a Capablanca un peón pasado.",
+      "arrows": [
+        [
+          "b3",
+          "c4"
+        ]
+      ]
+    },
+    {
+      "san": "Rac8",
+      "note": "La última pieza entra en juego, justo detrás del peón que quiere avanzar.",
+      "arrows": [
+        [
+          "c8",
+          "c4"
+        ]
+      ]
+    },
+    {
+      "san": "bxc4",
+      "note": "Cambia peones."
+    },
+    {
+      "san": "dxc4",
+      "note": "Nace el protagonista: un peón pasado. Ningún peón blanco puede frenarlo ya.",
+      "arrows": [
+        [
+          "c4",
+          "c1"
+        ]
+      ]
+    },
+    {
+      "san": "Rc2",
+      "note": "Se prepara para doblar las torres y bloquear el peón."
+    },
+    {
+      "san": "Bxc3",
+      "note": "Quita de en medio la pieza que frenaba al peón."
+    },
+    {
+      "san": "Rxc3",
+      "note": "La torre pasa a ser quien bloquea."
+    },
+    {
+      "san": "Nd5",
+      "mark": "!",
+      "note": "El caballo ataca la torre y prepara el avance del peón.",
+      "arrows": [
+        [
+          "d5",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "Rc2",
+      "note": "La torre se retira. Comerse el peón era un error.",
+      "variation": {
+        "name": "¿Y si 22.Txc4?",
+        "moves": [
+          "Rxc4",
+          "Nc3"
+        ],
+        "note": "El caballo ataca a la vez la dama de e2 y la torre de d1."
+      }
+    },
+    {
+      "san": "c3",
+      "note": "El peón avanza con el apoyo del caballo. Está a dos pasos de coronar.",
+      "arrows": [
+        [
+          "d5",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "Rdc1",
+      "note": "Las dos torres lo vigilan. Pero la otra columna, la d, queda en manos de las negras.",
+      "arrows": [
+        [
+          "c2",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "Rc5",
+      "note": "Deja sitio para doblar las torres detrás del peón."
+    },
+    {
+      "san": "Nb3",
+      "note": "Ataca la torre.",
+      "arrows": [
+        [
+          "b3",
+          "c5"
+        ]
+      ]
+    },
+    {
+      "san": "Rc6",
+      "note": "La torre se aparta sin dejar de defender el peón.",
+      "arrows": [
+        [
+          "c6",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "Nd4",
+      "note": "Vuelve a atacarla.",
+      "arrows": [
+        [
+          "d4",
+          "c6"
+        ]
+      ]
+    },
+    {
+      "san": "Rc7",
+      "note": "Otro paso atrás, con mucha calma."
+    },
+    {
+      "san": "Nb5",
+      "mark": "?!",
+      "note": "Ataca la torre y el peón a la vez. Parece que el peón cae, y esa es la trampa.",
+      "arrows": [
+        [
+          "b5",
+          "c7"
+        ],
+        [
+          "b5",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "Rc5",
+      "mark": "!",
+      "note": "La torre esquiva el ataque y amenaza el caballo. ¿Se atreverán las blancas a comerse el peón?",
+      "arrows": [
+        [
+          "c5",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "san": "Nxc3",
+      "mark": "??",
+      "note": "Bernstein cae en la trampa. Había que retirarse con 27.Cd4."
+    },
+    {
+      "san": "Nxc3",
+      "note": "Empiezan los cambios en c3."
+    },
+    {
+      "san": "Rxc3",
+      "note": "Recupera la pieza, y parece que ha ganado un peón."
+    },
+    {
+      "san": "Rxc3",
+      "note": "Cambian una torre. Ahora la última fila blanca solo depende de la dama y de la otra torre."
+    },
+    {
+      "san": "Rxc3",
+      "note": "Las blancas tienen un peón de más, pero su rey no tiene salida: sus tres peones siguen sin moverse.",
+      "arrows": [
+        [
+          "d8",
+          "d1"
+        ]
+      ]
+    },
+    {
+      "san": "Qb2",
+      "mark": "!!",
+      "note": "¡La dama se ofrece! Si la capturan, Td1 es mate. Y ataca a la vez la dama y la torre. No hay defensa: Bernstein se rindió.",
+      "arrows": [
+        [
+          "d8",
+          "d1"
+        ],
+        [
+          "b2",
+          "e2"
+        ],
+        [
+          "b2",
+          "c3"
+        ]
+      ],
+      "variation": {
+        "name": "¿Y si 29...Db1+?",
+        "moves": [
+          "Qb1+",
+          "Qf1",
+          "Qxa2"
+        ],
+        "note": "El jaque natural solo recupera un peón: la dama blanca tapa en f1 y la partida sigue igualada."
+      }
+    }
+  ]
+}

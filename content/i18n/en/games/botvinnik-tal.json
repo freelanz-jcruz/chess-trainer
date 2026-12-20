@@ -1,0 +1,406 @@
+{
+  "title": {
+    "from": "El caballo de Tal",
+    "to": "Tal’s Knight"
+  },
+  "place": {
+    "from": "Moscú, 1960",
+    "to": "Moscow, 1960"
+  },
+  "opening": {
+    "from": "Defensa India de Rey",
+    "to": "King’s Indian Defence"
+  },
+  "summary": {
+    "from": "Sexta partida por el título mundial. Tal entrega un caballo que, según Stockfish, no era correcto, pero Botvínnik no encuentra la defensa.",
+    "to": "Game six of the world title match. Tal gives up a knight that Stockfish says was not sound, but Botvinnik cannot find the defence."
+  },
+  "white.name": {
+    "from": "Mijaíl Botvínnik",
+    "to": "Mikhail Botvinnik"
+  },
+  "black.name": {
+    "from": "Mijaíl Tal",
+    "to": "Mikhail Tal"
+  },
+  "steps.0.note": {
+    "from": "Juega el campeón del mundo, Mijaíl Botvínnik. Tal, con 23 años y negras, quiere quitarle el título.",
+    "to": "The world champion, Mikhail Botvinnik, is White. Tal, aged 23, has Black and wants to take his title."
+  },
+  "steps.1.note": {
+    "from": "Desarrollan el caballo y controlan e4 y d5.",
+    "to": "Black develops the knight and controls e4 and d5."
+  },
+  "steps.2.note": {
+    "from": "Desarrolla el caballo y controla el centro.",
+    "to": "Develops the knight and controls the centre."
+  },
+  "steps.3.note": {
+    "from": "Preparan el alfil en g7, en la diagonal más larga.",
+    "to": "Black prepares to put the bishop on g7, on the longest diagonal."
+  },
+  "steps.4.note": {
+    "from": "Botvínnik hace lo mismo con su alfil.",
+    "to": "Botvinnik does the same with his bishop."
+  },
+  "steps.5.note": {
+    "from": "El alfil mira toda la diagonal. Será decisivo más adelante.",
+    "to": "The bishop looks down the whole diagonal. It will be decisive later on."
+  },
+  "steps.6.note": {
+    "from": "El alfil blanco ocupa la otra gran diagonal.",
+    "to": "The white bishop takes the other long diagonal."
+  },
+  "steps.7.note": {
+    "from": "El rey negro, a salvo.",
+    "to": "The black king is safe."
+  },
+  "steps.8.note": {
+    "from": "Ahora sí, las blancas ocupan el centro.",
+    "to": "Now White does occupy the centre."
+  },
+  "steps.9.note": {
+    "from": "Es la Defensa India de Rey: dejan el centro a las blancas para atacarlo después.",
+    "to": "This is the King’s Indian Defence: Black gives White the centre in order to attack it later."
+  },
+  "steps.10.note": {
+    "from": "Desarrolla el otro caballo.",
+    "to": "Develops the other knight."
+  },
+  "steps.11.note": {
+    "from": "Desarrollan y preparan e5.",
+    "to": "Black develops and prepares e5."
+  },
+  "steps.12.note": {
+    "from": "Las blancas enrocan.",
+    "to": "White castles."
+  },
+  "steps.13.note": {
+    "from": "Llega el ataque al centro.",
+    "to": "Here comes the strike at the centre."
+  },
+  "steps.14.note": {
+    "from": "Refuerza el centro con otro peón.",
+    "to": "Reinforces the centre with another pawn."
+  },
+  "steps.15.note": {
+    "from": "Abren paso a la dama y vigilan d5.",
+    "to": "Black opens a path for the queen and watches d5."
+  },
+  "steps.16.note": {
+    "from": "Impide que una pieza negra llegue a g4.",
+    "to": "Stops a black piece from reaching g4."
+  },
+  "steps.17.note": {
+    "from": "La dama presiona d4 y b2.",
+    "to": "The queen presses on d4 and b2."
+  },
+  "steps.18.note": {
+    "from": "Cierra el centro. Botvínnik busca una partida tranquila.",
+    "to": "Closes the centre. Botvinnik wants a quiet game."
+  },
+  "steps.19.note": {
+    "from": "Cambian un peón y abren la columna c.",
+    "to": "Black trades a pawn and opens the c-file."
+  },
+  "steps.20.note": {
+    "from": "Recaptura y conserva más espacio.",
+    "to": "Recaptures and keeps more space."
+  },
+  "steps.21.note": {
+    "from": "El caballo ataca e4.",
+    "to": "The knight attacks e4."
+  },
+  "steps.22.note": {
+    "from": "El caballo se retira para ir a d3 y discutir la casilla c5.",
+    "to": "The knight drops back, heading for d3 to challenge the one on c5."
+  },
+  "steps.23.note": {
+    "from": "Desarrollan la última pieza menor.",
+    "to": "Black develops the last minor piece."
+  },
+  "steps.24.note": {
+    "from": "Propone cambiar los caballos.",
+    "to": "Offers to trade knights."
+  },
+  "steps.25.note": {
+    "from": "Aceptan.",
+    "to": "Black accepts."
+  },
+  "steps.26.note": {
+    "from": "Recaptura con la dama.",
+    "to": "Recaptures with the queen."
+  },
+  "steps.27.note": {
+    "from": "La torre ocupa la única columna abierta.",
+    "to": "The rook takes the only open file."
+  },
+  "steps.28.note": {
+    "from": "Defiende b2 para poder mover el alfil de c1.",
+    "to": "Defends b2 so that the c1 bishop can move."
+  },
+  "steps.29.note": {
+    "from": "El caballo se acerca al rey blanco y deja paso al peón de f.",
+    "to": "The knight moves towards the white king and clears the way for the f-pawn."
+  },
+  "steps.30.note": {
+    "from": "Desarrolla y ataca la dama.",
+    "to": "Develops and attacks the queen."
+  },
+  "steps.31.note": {
+    "from": "La dama sigue presionando b2.",
+    "to": "The queen keeps up the pressure on b2."
+  },
+  "steps.32.note": {
+    "from": "Botvínnik juega con mucho cuidado.",
+    "to": "Botvinnik plays very carefully."
+  },
+  "steps.33.note": {
+    "from": "Hace sitio para doblar las torres en la columna c.",
+    "to": "Makes room to double rooks on the c-file."
+  },
+  "steps.34.note": {
+    "from": "Las blancas disputan la columna.",
+    "to": "White fights for the file."
+  },
+  "steps.35.note": {
+    "from": "Dos torres apuntan al caballo de c3.",
+    "to": "Two rooks are aimed at the c3 knight."
+  },
+  "steps.36.note": {
+    "from": "Protege h3 con el rey.",
+    "to": "Protects h3 with the king."
+  },
+  "steps.37.note": {
+    "from": "Tal abre otro frente, cerca del rey.",
+    "to": "Tal opens another front, close to the king."
+  },
+  "steps.38.note": {
+    "from": "Cambia peones.",
+    "to": "Trades pawns."
+  },
+  "steps.39.note": {
+    "from": "El alfil ataca la torre de b1. Casi todas las piezas negras están ya activas.",
+    "to": "The bishop attacks the b1 rook. Almost all of Black’s pieces are now active."
+  },
+  "steps.40.note": {
+    "from": "La torre se aparta. Las blancas están un poco mejor y amenazan con ganar espacio. Tal necesita algo especial.",
+    "to": "The rook steps away. White is a little better and can gain space. Tal needs something special."
+  },
+  "steps.41.note": {
+    "from": "¡Entrega el caballo! No es correcto del todo, pero abre líneas y plantea problemas difíciles. El público se entusiasmó.",
+    "to": "He gives up the knight! It is not quite sound, but it opens lines and sets hard problems. The audience was thrilled."
+  },
+  "steps.42.note": {
+    "from": "Acepta. Es la mejor respuesta.",
+    "to": "He accepts. It is the best reply."
+  },
+  "steps.43.note": {
+    "from": "El peón ataca el alfil de e3, y el alfil de g7 despierta: ya ve hasta c3 y b2.",
+    "to": "The pawn attacks the e3 bishop, and the g7 bishop wakes up: it now sees all the way to c3 and b2."
+  },
+  "steps.44.note": {
+    "from": "Parece natural, pero es pasiva. Stockfish prefería atacar la dama con 23.a3.",
+    "to": "It looks natural but is passive. Stockfish preferred to hit the queen with 23.a3."
+  },
+  "steps.45.note": {
+    "from": "Tal sigue con el riesgo. Era más fuerte traer antes el alfil con 23...Ae5.",
+    "to": "Tal keeps taking risks. It was stronger to bring up the bishop first with 23...Be5."
+  },
+  "steps.46.note": {
+    "from": "La torre ataca la dama. ¿Se ha equivocado Tal?",
+    "to": "The rook attacks the queen. Has Tal gone wrong?"
+  },
+  "steps.47.note": {
+    "from": "En vez de salvar la dama, ataca la de Botvínnik. Con el reloj en marcha, es muy difícil de responder.",
+    "to": "Instead of saving his queen, he attacks Botvinnik’s. With the clock ticking, it is very hard to answer."
+  },
+  "steps.48.note": {
+    "from": "Botvínnik captura la dama y pierde. Tenía que comerse el peón.",
+    "to": "Botvinnik takes the queen and loses. He had to take the pawn."
+  },
+  "steps.48.variation.name": {
+    "from": "¿Y si 25.Axf3?",
+    "to": "What about 25.Bxf3?"
+  },
+  "steps.48.variation.note": {
+    "from": "Las blancas salen del lío con ventaja. Se encontró después, con calma y sin reloj.",
+    "to": "White comes out of the mess on top. It was found later, calmly and with no clock running."
+  },
+  "steps.49.note": {
+    "from": "El peón captura la otra dama y se queda a un paso de coronar.",
+    "to": "The pawn takes the other queen and stands one step from promoting."
+  },
+  "steps.50.note": {
+    "from": "Defiende el caballo de c3, atacado por la torre y el alfil.",
+    "to": "Defends the c3 knight, under attack from rook and bishop."
+  },
+  "steps.51.note": {
+    "from": "Ataca el alfil de d2.",
+    "to": "Attacks the d2 bishop."
+  },
+  "steps.52.note": {
+    "from": "El alfil se aparta y tapa la casilla de coronación.",
+    "to": "The bishop moves away and blocks the promotion square."
+  },
+  "steps.53.note": {
+    "from": "Jaque. El alfil entra en el ataque ganando tiempo.",
+    "to": "Check. The bishop joins the attack with gain of time."
+  },
+  "steps.54.note": {
+    "from": "El rey se refugia en g1.",
+    "to": "The king takes shelter on g1."
+  },
+  "steps.55.note": {
+    "from": "Ataca la torre de c1. Todavía más fuerte era 28...Txc3.",
+    "to": "Attacks the c1 rook. 28...Rxc3 was even stronger."
+  },
+  "steps.56.note": {
+    "from": "Elimina el peligroso peón y ataca dos piezas.",
+    "to": "Removes the dangerous pawn and attacks two pieces."
+  },
+  "steps.57.note": {
+    "from": "Capturan una torre.",
+    "to": "Black takes a rook."
+  },
+  "steps.58.note": {
+    "from": "Las blancas capturan la otra.",
+    "to": "White takes the other one."
+  },
+  "steps.59.note": {
+    "from": "Recuperan una pieza más, con jaque.",
+    "to": "Black wins back one more piece, with check."
+  },
+  "steps.60.note": {
+    "from": "Es la única jugada legal. El alfil queda clavado.",
+    "to": "It is the only legal move. The bishop is now pinned."
+  },
+  "steps.61.note": {
+    "from": "Salva el alfil, que estaba atacado, y ya mira a d3 y d5.",
+    "to": "Saves the bishop, which was under attack, and eyes d3 and d5."
+  },
+  "steps.62.note": {
+    "from": "Ataca el alfil de f4.",
+    "to": "Attacks the f4 bishop."
+  },
+  "steps.63.note": {
+    "from": "Se retira a una buena casilla.",
+    "to": "It retreats to a good square."
+  },
+  "steps.64.note": {
+    "from": "Lo vuelve a atacar.",
+    "to": "Attacks it again."
+  },
+  "steps.65.note": {
+    "from": "Los dos alfiles negros dominan el tablero, y las piezas blancas siguen atadas.",
+    "to": "Black’s two bishops dominate the board, and the white pieces are still tied up."
+  },
+  "steps.66.note": {
+    "from": "Recupera un peón.",
+    "to": "Wins back a pawn."
+  },
+  "steps.67.note": {
+    "from": "Capturan otro y atacan la torre.",
+    "to": "Black takes another and attacks the rook."
+  },
+  "steps.68.note": {
+    "from": "La torre se pone a salvo.",
+    "to": "The rook gets to safety."
+  },
+  "steps.69.note": {
+    "from": "Un peón más para las negras.",
+    "to": "One more pawn for Black."
+  },
+  "steps.70.note": {
+    "from": "Las blancas capturan el de a7 y atacan el alfil.",
+    "to": "White takes the a7 pawn and attacks the bishop."
+  },
+  "steps.71.note": {
+    "from": "Ataca el caballo. El alfil clavado de f1 no puede defenderlo de verdad.",
+    "to": "Attacks the knight. The pinned f1 bishop cannot really defend it."
+  },
+  "steps.72.note": {
+    "from": "Jaque para ganar tiempo.",
+    "to": "A check to gain time."
+  },
+  "steps.73.note": {
+    "from": "El rey se acerca al centro: en el final es una pieza fuerte.",
+    "to": "The king moves towards the centre: in the endgame it is a strong piece."
+  },
+  "steps.74.note": {
+    "from": "Otro jaque.",
+    "to": "Another check."
+  },
+  "steps.75.note": {
+    "from": "Sigue avanzando.",
+    "to": "It keeps advancing."
+  },
+  "steps.76.note": {
+    "from": "Quiere ir a e3 para cambiar las torres.",
+    "to": "Wants to go to e3 to trade rooks."
+  },
+  "steps.77.note": {
+    "from": "Apoya el alfil y pone en marcha el peón pasado.",
+    "to": "Supports the bishop and gets the passed pawn moving."
+  },
+  "steps.78.note": {
+    "from": "El rey ataca la torre.",
+    "to": "The king attacks the rook."
+  },
+  "steps.79.note": {
+    "from": "Jaque que, además, defiende la torre.",
+    "to": "A check that also defends the rook."
+  },
+  "steps.80.note": {
+    "from": "El rey se retira.",
+    "to": "The king retreats."
+  },
+  "steps.81.note": {
+    "from": "Se aleja de la columna e y se acerca a su peón.",
+    "to": "It leaves the e-file and stays close to its pawn."
+  },
+  "steps.82.note": {
+    "from": "Tapa la diagonal y permite cambiar los alfiles.",
+    "to": "Blocks the diagonal and allows the bishops to be traded."
+  },
+  "steps.83.note": {
+    "from": "Tal simplifica: con menos piezas, su peón pasado vale más.",
+    "to": "Tal simplifies: with fewer pieces, his passed pawn is worth more."
+  },
+  "steps.84.note": {
+    "from": "Cambia los alfiles.",
+    "to": "Trades bishops."
+  },
+  "steps.85.note": {
+    "from": "El peón pasado llega a la columna c.",
+    "to": "The passed pawn is now on the c-file."
+  },
+  "steps.86.note": {
+    "from": "Queda un final de torres con un peón de más para las negras.",
+    "to": "What remains is a rook ending with an extra pawn for Black."
+  },
+  "steps.87.note": {
+    "from": "El rey acompaña a su peón. Es la clave en estos finales.",
+    "to": "The king escorts its pawn. That is the key in these endings."
+  },
+  "steps.88.note": {
+    "from": "Ataca el peón de h7.",
+    "to": "Attacks the h7 pawn."
+  },
+  "steps.89.note": {
+    "from": "No lo defienden: el peón pasado corre más.",
+    "to": "Black does not defend it: the passed pawn is faster."
+  },
+  "steps.90.note": {
+    "from": "La torre se coloca detrás del peón para frenarlo.",
+    "to": "The rook gets behind the pawn to hold it back."
+  },
+  "steps.91.note": {
+    "from": "El rey protege el peón y le abre camino.",
+    "to": "The king protects the pawn and clears its path."
+  },
+  "steps.92.note": {
+    "from": "Un último jaque. El rey se acercará al peón y no hay forma de pararlo: Botvínnik se rindió. Tal fue campeón poco después.",
+    "to": "One last check. The king will approach the pawn and nothing can stop it: Botvinnik resigned. Tal became champion soon after."
+  }
+}

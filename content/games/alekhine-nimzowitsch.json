@@ -1,0 +1,444 @@
+{
+  "id": "alekhine-nimzowitsch",
+  "title": "El cañón de Alekhine",
+  "white": {
+    "name": "Alexander Alekhine",
+    "player": "alekhine"
+  },
+  "black": {
+    "name": "Aron Nimzowitsch"
+  },
+  "place": "San Remo, 1930",
+  "year": 1930,
+  "result": "1-0",
+  "eco": "C17",
+  "opening": "Defensa Francesa",
+  "summary": "Alekhine clava un caballo y apila dos torres y la dama en la misma columna. Las negras se rinden con casi todas sus piezas en el tablero: se han quedado sin jugadas.",
+  "steps": [
+    {
+      "san": "e4",
+      "note": "Peón al centro. Alekhine, campeón del mundo, se enfrenta a Aron Nimzowitsch, uno de los mejores de su época."
+    },
+    {
+      "san": "e6",
+      "note": "Es la Defensa Francesa: las negras preparan d5."
+    },
+    {
+      "san": "d4",
+      "note": "Ocupa el centro con dos peones."
+    },
+    {
+      "san": "d5",
+      "note": "Las negras atacan el peón de e4.",
+      "arrows": [
+        [
+          "d5",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "Nc3",
+      "note": "Defiende e4 y desarrolla.",
+      "arrows": [
+        [
+          "c3",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "Bb4",
+      "note": "Clavan el caballo contra el rey: ya no defiende bien e4. Esta variante lleva el nombre de Nimzowitsch y de Winawer.",
+      "arrows": [
+        [
+          "b4",
+          "e1"
+        ]
+      ]
+    },
+    {
+      "san": "e5",
+      "note": "Avanza y gana espacio en el flanco de rey."
+    },
+    {
+      "san": "c5",
+      "note": "Atacan la base de la cadena de peones.",
+      "arrows": [
+        [
+          "c5",
+          "d4"
+        ]
+      ]
+    },
+    {
+      "san": "Bd2",
+      "note": "Deshace la clavada."
+    },
+    {
+      "san": "Ne7",
+      "note": "Desarrollan el caballo por e7, porque f6 está controlada por un peón.",
+      "arrows": [
+        [
+          "e5",
+          "f6"
+        ]
+      ]
+    },
+    {
+      "san": "Nb5",
+      "note": "El caballo busca la casilla d6, en pleno campo rival.",
+      "arrows": [
+        [
+          "b5",
+          "d6"
+        ]
+      ]
+    },
+    {
+      "san": "Bxd2+",
+      "note": "Cambian los alfiles con jaque."
+    },
+    {
+      "san": "Qxd2",
+      "note": "Recaptura con la dama."
+    },
+    {
+      "san": "O-O",
+      "note": "El rey negro se pone a salvo."
+    },
+    {
+      "san": "c3",
+      "note": "Sostiene d4 con otro peón.",
+      "arrows": [
+        [
+          "c3",
+          "d4"
+        ]
+      ]
+    },
+    {
+      "san": "b6",
+      "note": "Quieren cambiar por a6 su alfil, encerrado tras sus propios peones."
+    },
+    {
+      "san": "f4",
+      "note": "Refuerza e5. Las blancas tienen más espacio en todo el tablero.",
+      "arrows": [
+        [
+          "f4",
+          "e5"
+        ]
+      ]
+    },
+    {
+      "san": "Ba6",
+      "note": "El alfil apunta al caballo de b5.",
+      "arrows": [
+        [
+          "a6",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "san": "Nf3",
+      "note": "Desarrolla y refuerza d4 y e5."
+    },
+    {
+      "san": "Qd7",
+      "mark": "?!",
+      "note": "Ataca el caballo por segunda vez, pero la dama estorba. Stockfish prefería sacar antes un caballo a c6.",
+      "arrows": [
+        [
+          "d7",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "san": "a4",
+      "note": "Defiende el caballo y gana espacio en el otro flanco.",
+      "arrows": [
+        [
+          "a4",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "san": "Nbc6",
+      "note": "Desarrollan por fin el caballo. En esta casilla sufrirá toda la partida."
+    },
+    {
+      "san": "b4",
+      "note": "Alekhine ataca ahora por el flanco de dama.",
+      "arrows": [
+        [
+          "b4",
+          "c5"
+        ]
+      ]
+    },
+    {
+      "san": "cxb4",
+      "note": "Cambian peones y abren la columna c. Será para las blancas."
+    },
+    {
+      "san": "cxb4",
+      "note": "Recaptura. El peón de b4 podrá avanzar a b5 y atacar el caballo.",
+      "arrows": [
+        [
+          "b4",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "san": "Bb7",
+      "note": "El alfil retrocede. Ha perdido tiempo yendo y viniendo."
+    },
+    {
+      "san": "Nd6",
+      "note": "El caballo llega a d6. Ningún peón negro puede echarlo.",
+      "arrows": [
+        [
+          "d6",
+          "b7"
+        ]
+      ]
+    },
+    {
+      "san": "f5",
+      "mark": "?",
+      "note": "Cierran el flanco de rey, pero era mejor enfrentarse al caballo con 14...Cf5."
+    },
+    {
+      "san": "a5",
+      "note": "Más espacio. Amenaza con seguir hasta a6 y encerrar al alfil.",
+      "arrows": [
+        [
+          "a5",
+          "a6"
+        ]
+      ]
+    },
+    {
+      "san": "Nc8",
+      "mark": "?",
+      "note": "Retan al caballo de d6, pero permiten a6. Había que impedirlo con 15...a6.",
+      "arrows": [
+        [
+          "c8",
+          "d6"
+        ]
+      ]
+    },
+    {
+      "san": "Nxb7",
+      "note": "Cambia su mejor caballo, pero gana tiempo para lo que viene."
+    },
+    {
+      "san": "Qxb7",
+      "note": "Recapturan con la dama."
+    },
+    {
+      "san": "a6",
+      "mark": "!",
+      "note": "Echa a la dama y bloquea el peón de a7. Así, nadie podrá molestar a un alfil en b5.",
+      "arrows": [
+        [
+          "a6",
+          "b7"
+        ]
+      ]
+    },
+    {
+      "san": "Qf7",
+      "note": "La dama se aleja."
+    },
+    {
+      "san": "Bb5",
+      "note": "El alfil ocupa su casilla ideal y presiona el caballo de c6.",
+      "arrows": [
+        [
+          "b5",
+          "c6"
+        ]
+      ]
+    },
+    {
+      "san": "N8e7",
+      "note": "El otro caballo acude a defenderlo.",
+      "arrows": [
+        [
+          "e7",
+          "c6"
+        ]
+      ]
+    },
+    {
+      "san": "O-O",
+      "note": "Termina el desarrollo. No hay prisa: las negras no tienen forma de atacar."
+    },
+    {
+      "san": "h6",
+      "note": "Una jugada de espera. Impide que el caballo salte a g5."
+    },
+    {
+      "san": "Rfc1",
+      "note": "La torre toma la columna abierta, hacia c6.",
+      "arrows": [
+        [
+          "c1",
+          "c6"
+        ]
+      ]
+    },
+    {
+      "san": "Rfc8",
+      "note": "Las negras también disputan la columna.",
+      "arrows": [
+        [
+          "c8",
+          "c6"
+        ]
+      ]
+    },
+    {
+      "san": "Rc2",
+      "note": "Deja sitio a la otra torre para doblarse en la columna."
+    },
+    {
+      "san": "Qe8",
+      "note": "La dama suma otra defensa a c6.",
+      "arrows": [
+        [
+          "e8",
+          "c6"
+        ]
+      ]
+    },
+    {
+      "san": "Rac1",
+      "note": "Dos torres en la misma columna. Cada una apoya a la otra.",
+      "arrows": [
+        [
+          "c2",
+          "c6"
+        ]
+      ]
+    },
+    {
+      "san": "Rab8",
+      "note": "Las piezas negras se amontonan para defender y casi no tienen casillas."
+    },
+    {
+      "san": "Qe3",
+      "note": "La dama busca su sitio: quiere colocarse detrás de las torres."
+    },
+    {
+      "san": "Rc7",
+      "note": "Preparan doblar también sus torres."
+    },
+    {
+      "san": "Rc3",
+      "note": "Adelanta una torre para dejar sitio a la otra."
+    },
+    {
+      "san": "Qd7",
+      "note": "Ahora el caballo de c6 está clavado: si se mueve, el alfil captura la dama.",
+      "arrows": [
+        [
+          "b5",
+          "d7"
+        ]
+      ]
+    },
+    {
+      "san": "R1c2",
+      "note": "Solo falta una pieza en la columna."
+    },
+    {
+      "san": "Kf8",
+      "note": "El rey se acerca para ayudar."
+    },
+    {
+      "san": "Qc1",
+      "mark": "!",
+      "note": "Dos torres delante y la dama detrás. A esta formación se la conoce hoy como «el cañón de Alekhine».",
+      "arrows": [
+        [
+          "c1",
+          "c6"
+        ]
+      ]
+    },
+    {
+      "san": "Rbc8",
+      "note": "Todas las piezas negras defienden c6 y c7. Ninguna puede hacer otra cosa."
+    },
+    {
+      "san": "Ba4",
+      "mark": "!",
+      "note": "Deja libre b5 para el peón. Amenaza b5, y el caballo clavado caería.",
+      "arrows": [
+        [
+          "b4",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "san": "b5",
+      "note": "Entregan un peón solo para ganar tiempo."
+    },
+    {
+      "san": "Bxb5",
+      "note": "Lo captura. La amenaza sigue en pie."
+    },
+    {
+      "san": "Ke8",
+      "note": "El rey corre hacia d8 para defender c7."
+    },
+    {
+      "san": "Ba4",
+      "note": "Vuelve a preparar b5.",
+      "arrows": [
+        [
+          "b4",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "san": "Kd8",
+      "note": "Llega justo a tiempo para defender c7. Pero ya no queda ni una pieza libre.",
+      "arrows": [
+        [
+          "d8",
+          "c7"
+        ]
+      ],
+      "variation": {
+        "name": "¿Y si 29...Rf8?",
+        "moves": [
+          "Kf8",
+          "b5",
+          "Nb8",
+          "Rxc7",
+          "Rxc7",
+          "Rxc7",
+          "Qxc7",
+          "Qxc7"
+        ],
+        "note": "Sin el rey en d8, tres atacantes vencen a dos defensores en c7."
+      }
+    },
+    {
+      "san": "h4",
+      "mark": "!",
+      "note": "Una jugada tranquila para pasar el turno. A las negras solo les quedan unas jugadas de peón; después perderán piezas. Nimzowitsch se rindió."
+    }
+  ]
+}
