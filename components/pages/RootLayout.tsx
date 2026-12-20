@@ -91,6 +91,7 @@ export default function RootLayout({ locale, children }: { locale: Locale; child
           </main>
           <footer className="mx-auto max-w-[960px] border-t border-border p-4 text-[0.85rem] text-muted-foreground">
             <Link href={routeHref(locale, { name: 'info' })}>{t.footer.about}</Link> ·{' '}
+            <Link href={routeHref(locale, { name: 'blog' })}>{t.blog.heading}</Link> ·{' '}
             <Link href={routeHref(locale, { name: 'credits' })}>{t.footer.credits}</Link> · {t.footer.license} ·{' '}
             {/* Versión y commit con el que se compiló (ver next.config.ts): útil para saber qué versión se está viendo. */}
             <span className="tabular-nums" title={t.footer.versionTitle}>

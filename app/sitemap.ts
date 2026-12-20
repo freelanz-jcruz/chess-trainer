@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { famousGames, lessons, openings, puzzleSets } from '@/lib/content/load';
+import { articleLocales, articlesIn } from '@/lib/content/blog';
 import { LOCALES } from '@/lib/i18n';
 import { routeHref, type Route } from '@/lib/i18n/routes';
 import { absoluteUrl, languageAlternates } from '@/lib/site';
@@ -19,14 +20,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...puzzleSets.map((s): [Route, number] => [{ name: 'puzzles', id: s.id }, 0.6]),
     [{ name: 'games' }, 0.7],
     ...famousGames.map(({ game }): [Route, number] => [{ name: 'game', id: game.id }, 0.7]),
+    [{ name: 'blog' }, 0.6],
     [{ name: 'play' }, 0.6],
     [{ name: 'credits' }, 0.3],
   ];
+  // Los artículos pueden no estar en todos los idiomas.
+  const articles = LOCALES.flatMap((locale) =>
+    articlesIn(locale).map(({ id }) => {
+      const route: Route = { name: 'article', id };
+      return {
+        url: absoluteUrl(routeHref(locale, route)),
+        priority: 0.7,
+        alternates: { languages: languageAlternates(route, articleLocales(id, LOCALES)) },
+      };
+    }),
+  );
   return LOCALES.flatMap((locale) =>
     pages.map(([route, priority]) => ({
       url: absoluteUrl(routeHref(locale, route)),
       priority,
       alternates: { languages: languageAlternates(route) },
     })),
-  );
+  ).concat(articles);
 }

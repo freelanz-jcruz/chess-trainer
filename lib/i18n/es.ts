@@ -169,6 +169,16 @@ export const es = {
     seenAll: (result: string) => `Fin de la partida: ${result}.`,
   },
 
+  blog: {
+    heading: 'Blog',
+    intro: 'Historias y personajes del ajedrez, contados para quien está empezando.',
+    description: 'Artículos sobre ajedrez en español: biografías de grandes jugadores y sus partidas comentadas.',
+    category: { jugadores: 'Jugadores' },
+    playerGames: 'Sus partidas en la app',
+    biography: (name: string) => `Biografía de ${name}`,
+    allArticles: 'Todos los artículos',
+  },
+
   puzzles: {
     skippedLeft: (n: number) =>
       n === 1
@@ -445,7 +455,10 @@ export const es = {
 
   pages: {
     home: { title: 'Temario', intro: 'Aprende a tu ritmo: sigue los bloques en orden o salta a lo que te interese.' },
-    notFound: { title: 'Página no encontrada' },
+    notFound: {
+      title: 'Página no encontrada',
+      offline: 'Si no tienes conexión, puede que esta página aún no esté guardada en tu dispositivo: ábrela una vez con internet.',
+    },
     progress: { metaTitle: 'Ajustes', title: 'Ajustes y progreso' },
     review: { title: 'Repaso' },
     play: {

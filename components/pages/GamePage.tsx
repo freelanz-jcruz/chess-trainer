@@ -1,8 +1,11 @@
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import GameViewer from '@/components/GameViewer';
 import { Note } from '@/components/Trainer';
+import { articleForPlayer } from '@/lib/content/blog';
 import { famousGameIn, famousGames } from '@/lib/content/load';
 import { getMessages, type Locale } from '@/lib/i18n';
+import { routeHref } from '@/lib/i18n/routes';
 import { pageMetadata } from '@/lib/site';
 
 type Params = { params: Promise<{ id: string }> };
@@ -30,6 +33,7 @@ export default async function GamePage({ locale, params }: Params & { locale: Lo
   if (!found) notFound();
   const game = famousGameIn(found.game, locale);
   const t = getMessages(locale).games;
+  const bios = [game.white, game.black].flatMap((side) => articleForPlayer(side.player, locale) ?? []);
   return (
     <>
       <h1>{game.title}</h1>
@@ -37,6 +41,11 @@ export default async function GamePage({ locale, params }: Params & { locale: Lo
         {t.versus(game.white.name, game.black.name)} · {game.place} · {game.opening} (ECO {game.eco})
       </Note>
       <GameViewer game={game} evals={found.analysis.evals} />
+      {bios.map((a) => (
+        <p key={a.id} className="mt-5">
+          <Link href={routeHref(locale, { name: 'article', id: a.id })}>{getMessages(locale).blog.biography(a.titulo)}</Link>
+        </p>
+      ))}
     </>
   );
 }

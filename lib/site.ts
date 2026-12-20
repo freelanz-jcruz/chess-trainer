@@ -28,9 +28,9 @@ export function openGraphBase(locale: Locale): NonNullable<Metadata['openGraph']
 }
 
 /** La misma página en todos los idiomas, para `hreflang` (x-default: el español, en la raíz). */
-export function languageAlternates(route: Route): Record<string, string> {
+export function languageAlternates(route: Route, locales: readonly Locale[] = LOCALES): Record<string, string> {
   return {
-    ...Object.fromEntries(LOCALES.map((l) => [l, absoluteUrl(routeHref(l, route))])),
+    ...Object.fromEntries(locales.map((l) => [l, absoluteUrl(routeHref(l, route))])),
     'x-default': absoluteUrl(routeHref('es', route)),
   };
 }
@@ -42,7 +42,21 @@ export function languageAlternates(route: Route): Record<string, string> {
 export function pageMetadata(
   locale: Locale,
   route: Route,
-  { title, description, fullTitle = false }: { title: string; description?: string; fullTitle?: boolean },
+  {
+    title,
+    description,
+    fullTitle = false,
+    image,
+    locales = LOCALES,
+  }: {
+    title: string;
+    description?: string;
+    fullTitle?: boolean;
+    /** Imagen para compartir, en lugar del icono (ruta con BASE_PATH). */
+    image?: { url: string; alt: string };
+    /** Idiomas en los que existe la página (los artículos pueden no estar traducidos). */
+    locales?: readonly Locale[];
+  },
 ): Metadata {
   const t = getMessages(locale);
   const shown = fullTitle ? title : t.meta.pageTitle(title);
@@ -50,7 +64,7 @@ export function pageMetadata(
   return {
     title: shown,
     ...(description && { description }),
-    alternates: { canonical: url, languages: languageAlternates(route) },
-    openGraph: { ...openGraphBase(locale), title: shown, ...(description && { description }), url },
+    alternates: { canonical: url, languages: languageAlternates(route, locales) },
+    openGraph: { ...openGraphBase(locale), title: shown, ...(description && { description }), url, ...(image && { images: [image] }) },
   };
 }

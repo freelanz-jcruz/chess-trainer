@@ -14,13 +14,15 @@ export type Route =
   | { name: 'puzzles'; id: string }
   | { name: 'games' }
   | { name: 'game'; id: string }
+  | { name: 'blog' }
+  | { name: 'article'; id: string }
   | { name: 'review' }
   | { name: 'play' }
   | { name: 'progress' }
   | { name: 'info' }
   | { name: 'credits' };
 
-type Segments = Record<'lessons' | 'openings' | 'practice' | 'puzzles' | 'games' | 'review' | 'play' | 'progress' | 'info' | 'credits', string>;
+type Segments = Record<'lessons' | 'openings' | 'practice' | 'puzzles' | 'games' | 'blog' | 'review' | 'play' | 'progress' | 'info' | 'credits', string>;
 
 const SEGMENTS: Record<Locale, Segments> = {
   es: {
@@ -29,6 +31,7 @@ const SEGMENTS: Record<Locale, Segments> = {
     practice: 'practica',
     puzzles: 'ejercicios',
     games: 'partidas',
+    blog: 'blog',
     review: 'repaso',
     play: 'jugar',
     progress: 'progreso',
@@ -41,6 +44,7 @@ const SEGMENTS: Record<Locale, Segments> = {
     practice: 'practice',
     puzzles: 'puzzles',
     games: 'games',
+    blog: 'blog',
     review: 'review',
     play: 'play',
     progress: 'progress',
@@ -69,7 +73,10 @@ export function routeHref(locale: Locale, route: Route): string {
       return `${p}/${s.puzzles}/${route.id}/`;
     case 'game':
       return `${p}/${s.games}/${route.id}/`;
+    case 'article':
+      return `${p}/${s.blog}/${route.id}/`;
     case 'games':
+    case 'blog':
     case 'review':
     case 'play':
     case 'progress':
@@ -93,8 +100,9 @@ export function parseRoute(path: string): { locale: Locale; route: Route } | nul
   else if (a === s.openings && b && c === s.practice) route = { name: 'practice', id: b };
   else if (a === s.puzzles && b && !c) route = { name: 'puzzles', id: b };
   else if (a === s.games && b && !c) route = { name: 'game', id: b };
+  else if (a === s.blog && b && !c) route = { name: 'article', id: b };
   else if (!b) {
-    const name = (['games', 'review', 'play', 'progress', 'info', 'credits'] as const).find((n) => s[n] === a);
+    const name = (['games', 'blog', 'review', 'play', 'progress', 'info', 'credits'] as const).find((n) => s[n] === a);
     if (name) route = { name };
   }
   return route && { locale, route };

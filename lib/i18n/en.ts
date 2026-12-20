@@ -160,6 +160,16 @@ export const en: Messages = {
     seenAll: (result: string) => `End of the game: ${result}.`,
   },
 
+  blog: {
+    heading: 'Blog',
+    intro: 'Stories and people from the world of chess, told for those who are just starting out.',
+    description: 'Articles about chess: biographies of great players and their annotated games.',
+    category: { jugadores: 'Players' },
+    playerGames: 'Their games in the app',
+    biography: (name: string) => `Biography of ${name}`,
+    allArticles: 'All articles',
+  },
+
   puzzles: {
     skippedLeft: (n: number) =>
       n === 1
@@ -426,7 +436,10 @@ export const en: Messages = {
 
   pages: {
     home: { title: 'Course', intro: 'Learn at your own pace: follow the blocks in order or jump to whatever interests you.' },
-    notFound: { title: 'Page not found' },
+    notFound: {
+      title: 'Page not found',
+      offline: 'If you are offline, this page may not be saved on your device yet: open it once with an internet connection.',
+    },
     progress: { metaTitle: 'Settings', title: 'Settings and progress' },
     review: { title: 'Review' },
     play: {

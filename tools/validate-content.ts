@@ -33,6 +33,7 @@ import { famousGames, gamePlayers, lessons as registeredLessons, openings as reg
 import type { Level } from '../lib/content/levels';
 import { DEFAULT_LOCALE, getMessages, LOCALES, type Locale } from '../lib/i18n';
 import { CONTENT_TRANSLATIONS } from '../content/i18n';
+import { articlesIn, checkArticles } from '../lib/content/blog';
 import { checkPhrases, textEntries, type ContentTranslations, type Phrases } from '../lib/content/translations';
 import type { Analysis, Engine } from '../lib/engine/engine';
 import { assessMove, type Verdict } from '../lib/engine/evaluate';
@@ -367,6 +368,19 @@ function validateGames() {
   }
 }
 
+// ---------- Blog ----------
+function validateBlog() {
+  console.log('\nBlog');
+  const problems = checkArticles(LOCALES);
+  problems.forEach(error);
+  if (problems.length) return;
+  for (const l of LOCALES as readonly Locale[]) {
+    const missing = articlesIn(DEFAULT_LOCALE).filter((a) => !articlesIn(l).some((b) => b.id === a.id));
+    for (const a of missing) warn(`${l}: falta traducir el artículo ${a.id}`);
+    ok(`${l}: ${articlesIn(l).length} artículo(s)`);
+  }
+}
+
 // ---------- Traducciones del contenido ----------
 function validateTranslations(curriculumData: unknown, lessonList: LessonFile[], openingList: Opening[]) {
   console.log('\nTraducciones del contenido');
@@ -452,6 +466,7 @@ async function main() {
   await validatePuzzles();
   validateCurriculum(openingIds, lessonIds);
   validateGames();
+  validateBlog();
   validateTranslations(readJson(join(CONTENT, 'curriculum.json')), validLessons, valid);
   for (const op of valid) await validateOpening(op);
   for (const l of validLessons) await validateLesson(l);

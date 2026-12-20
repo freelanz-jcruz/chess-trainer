@@ -3,7 +3,7 @@
 // 2. Serwist inyecta la lista de precache con todos los ficheros de out/ (con su hash de revisión).
 import { build } from 'esbuild';
 import { injectManifest } from '@serwist/build';
-import { rmSync } from 'node:fs';
+import { readdirSync, readFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 
 const root = join(import.meta.dirname, '..');
@@ -21,12 +21,27 @@ await build({
   define: { 'process.env.BASE_PATH': JSON.stringify(basePath), 'process.env.NODE_ENV': '"production"' },
 });
 
+/**
+ * Artículos del blog que no se instalan: los que no llevan `sinConexion: true` en la cabecera del original
+ * (content/blog/es). Se leen en línea y sw/sw.ts los guarda al visitarlos. Ver lib/content/blog.ts.
+ */
+const blogDir = join(root, 'content', 'blog', 'es');
+const onlineOnly = readdirSync(blogDir)
+  .filter((f) => f.endsWith('.md'))
+  .flatMap((f) => {
+    const header = readFileSync(join(blogDir, f), 'utf8').split(/^---\s*$/m)[1] ?? '';
+    if (/^sinConexion:\s*true\s*$/m.test(header)) return [];
+    const id = f.slice(0, -3);
+    const photo = /^foto:\s*(\S+)\s*$/m.exec(header)?.[1];
+    return [`blog/${id}/**`, `*/blog/${id}/**`, ...(photo ? [`blog/${photo}`] : [])];
+  });
+
 const { count, size, warnings } = await injectManifest({
   swSrc: tmp,
   swDest: join(out, 'sw.js'),
   globDirectory: out,
-  globPatterns: ['**/*.{html,txt,js,css,json,webmanifest,wasm,png,svg,ico,woff2}'],
-  globIgnores: ['sw.js'],
+  globPatterns: ['**/*.{html,txt,js,css,json,webmanifest,wasm,png,webp,svg,ico,woff2}'],
+  globIgnores: ['sw.js', ...onlineOnly],
   // El .wasm de Stockfish pesa ~1,8 MB; el límite por defecto (2 MB) va justo.
   maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
   // Los ficheros de _next/static ya llevan hash en el nombre: no hace falta revisión.

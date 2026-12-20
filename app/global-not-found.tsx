@@ -31,6 +31,8 @@ export default function GlobalNotFound() {
             return (
               <section key={l} lang={l}>
                 <h1>{t.pages.notFound.title}</h1>
+                {/* El service worker también muestra esta página sin conexión (artículos del blog no guardados). */}
+                <p className="my-3 text-muted-foreground">{t.pages.notFound.offline}</p>
                 {/* Enlace normal (no <Link>): esta página no tiene el enrutador de la app. */}
                 <a href={withBase(routeHref(l, { name: 'home' }))}>{t.lesson.backToCurriculum}</a>
               </section>

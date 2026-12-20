@@ -1,6 +1,6 @@
 {
   "name": "chess-trainer",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "private": true,
   "license": "GPL-3.0-or-later",
   "description": "Aplicación web para aprender ajedrez desde cero",
@@ -25,6 +25,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^1.77.0",
+    "marked": "^18.4.2",
     "next": "^16.4.6",
     "radix-ui": "^1.8.1",
     "react": "^19.3.1",

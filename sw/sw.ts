@@ -40,11 +40,15 @@ const serwist = new Serwist({
   navigationPreload: false,
   // Páginas que no están en el precache (las del otro idioma, o una URL inexistente): se intenta la red y
   // se guarda una copia para usarla sin conexión; si no hay red ni copia, se muestra la 404 precacheada.
-  // Incluye los .txt de RSC que pide la navegación de Next entre páginas.
+  // Incluye los .txt de RSC que pide la navegación de Next entre páginas, y los artículos del blog que no se
+  // instalan, con sus fotos.
   runtimeCaching: [
     {
       matcher: ({ request, url }) =>
-        url.origin === self.location.origin && (request.mode === 'navigate' || url.searchParams.has('_rsc') || url.pathname.endsWith('.txt')),
+        url.origin === self.location.origin && (request.mode === 'navigate' ||
+          url.searchParams.has('_rsc') ||
+          url.pathname.endsWith('.txt') ||
+          url.pathname.startsWith(`${BASE}/blog/`)),
       handler: new NetworkFirst({ cacheName: 'pages' }),
     },
   ],

@@ -1,0 +1,11 @@
+import Page, { articleMetadata, articleParams } from '@/components/pages/ArticlePage';
+
+type Props = { params: Promise<{ id: string }> };
+
+export const dynamicParams = false;
+export const generateStaticParams = () => articleParams('es');
+export const generateMetadata = (props: Props) => articleMetadata('es', props);
+
+export default function Route(props: Props) {
+  return <Page locale="es" {...props} />;
+}

@@ -407,6 +407,7 @@ Todo acceso envuelto en `try/catch` (modo privado o almacenamiento bloqueado →
 | **9** ✅ | **Idiomas: inglés** (y otros más adelante). Interfaz y contenido traducidos, español en la raíz e inglés en `/en/`, notación con las letras de cada idioma, aviso para cambiar según el navegador y selector en la cabecera y en Ajustes; detalle en la sección 13. |
 
 | **10** | **Partidas famosas comentadas**, con índice por jugador; detalle en la sección 16. **10a** ✅ formato, visor y la partida de la Ópera (Morphy, París 1858), con el tono ya validado. **10b** ✅ la Inmortal y la Siempreviva (Anderssen). Siguiente: más partidas. |
+| **11** | **Blog**, con las biografías de los jugadores como primeros artículos; detalle en la sección 17. **11a** (en curso): sistema de artículos y biografía de Morphy, para validar diseño y tono. **11b**: Anderssen y siguientes. |
 
 ---
 
@@ -582,3 +583,31 @@ Partidas históricas para ver jugada a jugada, con una explicación de cada movi
 - **Tono:** notas breves, una idea por jugada, pensadas para quien empieza; `morphy-opera.json` es el modelo.
 - **Datos dudosos:** la Inmortal pudo acabar antes del mate (lo dice su nota); la Siempreviva va sin lugar, porque no está demostrado que se jugara en Berlín.
 - **Siguientes:** más partidas de Morphy y otros jugadores clásicos.
+
+---
+
+## 17. Blog (fase 11)
+
+Artículos en Markdown dentro del repositorio. Las biografías de los jugadores son artículos de la categoría `jugadores`, enlazados desde sus partidas y al revés.
+
+- **Páginas:** `/blog/` y `/blog/<id>/`; en inglés, `/en/blog/…`. Se llega desde el pie, el índice de partidas y cada partida.
+- **Ficheros:** `content/blog/<idioma>/<id>.md`. El español es el original y lleva los datos comunes; las demás lenguas solo `titulo`, `resumen`, `fotoAlt` y `fotoPie`. Un artículo sin traducir no aparece en ese idioma (el validador avisa).
+
+```yaml
+---
+titulo: Paul Morphy
+resumen: Una frase para el listado y los buscadores.
+categoria: jugadores
+jugador: morphy            # id de content/games/players.json (opcional)
+fecha: 2026-12-20
+sinConexion: true          # incluirlo en la instalación de la app (por defecto, no)
+foto: paul-morphy.webp     # en public/blog/ (opcional)
+fotoAlt: Descripción de la foto
+fotoPie: Pie de foto, con su procedencia y licencia
+---
+```
+
+- **Enlaces internos:** `[texto](partida:morphy-opera)` y `[texto](articulo:paul-morphy)` llevan a la página en el idioma del artículo. Si el destino no existe, la compilación falla.
+- **Instalación:** solo se descargan con la app los artículos con `sinConexion: true`. Los demás se leen en línea y quedan guardados, con su foto, al visitarlos; sin conexión y sin haberlos visitado, sale la página de aviso. Lo deciden `tools/build-sw.mjs` y `sw/sw.ts`. Las biografías van incluidas mientras sean pocas (unos 100 KB por idioma, más la foto).
+- **Textos:** propios, a partir de datos contrastados en varias fuentes que se citan al final. No se copian ni se traducen textos de Wikipedia (CC BY-SA).
+- **Fotos:** solo de dominio público o con licencia libre, en WebP de unos 640 px de ancho, con su procedencia en el pie.
