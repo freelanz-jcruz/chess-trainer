@@ -1,6 +1,10 @@
 import type { Messages } from './es';
+import type { LostPiece } from '@/lib/engine/explain';
 
 const plural = (n: number, one: string, many: string) => (n === 1 ? `1 ${one}` : `${n} ${many}`);
+
+const LOST: Record<LostPiece, string> = { p: 'a pawn', n: 'a knight', b: 'a bishop', r: 'a rook', q: 'your queen' };
+const NAME: Record<LostPiece, string> = { p: 'pawn', n: 'knight', b: 'bishop', r: 'rook', q: 'queen' };
 
 /** Textos de la interfaz en inglés. Mismas claves que es.ts (lo exige el tipo `Messages`). */
 export const en: Messages = {
@@ -27,6 +31,19 @@ export const en: Messages = {
     allowsMate: 'allows mate',
     missesMate: 'misses the mate',
     lossTitle: 'Pawns lost compared with the best move',
+  },
+
+  explain: {
+    allowsMate: (n: number, line: string) => `Allows mate in ${n}: ${line}`,
+    missesMate: (n: number) => `You had mate in ${n}.`,
+    stalemate: 'This is stalemate: the game is a draw.',
+    allowsPromotion: (line: string) => `Your opponent promotes a pawn: ${line}`,
+    losesPiece: (piece: LostPiece, line: string) => `You lose ${LOST[piece]}: ${line}`,
+    losesPieceFor: (piece: LostPiece, other: LostPiece, line: string) => `You lose ${LOST[piece]} for a ${NAME[other]}: ${line}`,
+    losesMinor: (line: string) => `You lose a piece: ${line}`,
+    losesMinorFor: (other: LostPiece, line: string) => `You lose a piece for a ${NAME[other]}: ${line}`,
+    losesExchange: (line: string) => `You lose the exchange (a rook for a minor piece): ${line}`,
+    losesPawns: (n: number, line: string) => `You lose ${n} pawns: ${line}`,
   },
 
   moveList: { label: 'Moves' },

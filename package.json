@@ -1,6 +1,6 @@
 {
   "name": "chess-trainer",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "private": true,
   "license": "GPL-3.0-or-later",
   "description": "Aplicación web para aprender ajedrez desde cero",
@@ -13,6 +13,7 @@
     "test": "vitest run",
     "validate": "tsx tools/validate-content.ts",
     "puzzles": "tsx tools/filter-puzzles.ts",
+    "explain": "tsx tools/explain-sample.ts",
     "eco": "tsx tools/check-eco.ts",
     "i18n:template": "tsx tools/i18n-template.ts",
     "postbuild": "node tools/build-sw.mjs"

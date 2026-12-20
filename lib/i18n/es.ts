@@ -1,6 +1,11 @@
 import type { Level } from '@/lib/content/schemas';
 import type { Verdict } from '@/lib/engine/evaluate';
+import type { LostPiece } from '@/lib/engine/explain';
 import type { Theme } from '@/lib/theme';
+
+/** Las piezas que se pierden en las explicaciones: «Pierdes la dama a cambio de una torre». */
+const LOST: Record<Exclude<LostPiece, 'p'>, string> = { n: 'un caballo', b: 'un alfil', r: 'una torre', q: 'la dama' };
+const GAINED: Record<LostPiece, string> = { p: 'un peón', n: 'un caballo', b: 'un alfil', r: 'una torre', q: 'una dama' };
 
 /**
  * Textos de la interfaz en español. Las frases van completas (con parámetros cuando hace falta), nunca
@@ -31,6 +36,20 @@ export const es = {
     allowsMate: 'permite mate',
     missesMate: 'deja escapar el mate',
     lossTitle: 'Peones perdidos respecto a la mejor jugada',
+  },
+
+  /** Por qué una jugada es un error (lib/engine/explain.ts). `line`: jugadas que siguen, ya en la notación del idioma. */
+  explain: {
+    allowsMate: (n: number, line: string): string => `Permite mate en ${n}: ${line}`,
+    missesMate: (n: number): string => `Tenías mate en ${n}.`,
+    stalemate: 'Ahogas al rival: la partida queda en tablas.',
+    allowsPromotion: (line: string): string => `El rival corona un peón: ${line}`,
+    losesPiece: (piece: Exclude<LostPiece, 'p'>, line: string): string => `Pierdes ${LOST[piece]}: ${line}`,
+    losesPieceFor: (piece: Exclude<LostPiece, 'p'>, other: LostPiece, line: string): string => `Pierdes ${LOST[piece]} a cambio de ${GAINED[other]}: ${line}`,
+    losesMinor: (line: string): string => `Pierdes una pieza: ${line}`,
+    losesMinorFor: (other: LostPiece, line: string): string => `Pierdes una pieza a cambio de ${GAINED[other]}: ${line}`,
+    losesExchange: (line: string): string => `Pierdes la calidad (una torre por una pieza menor): ${line}`,
+    losesPawns: (n: number, line: string): string => `Pierdes ${n} peones: ${line}`,
   },
 
   moveList: { label: 'Jugadas' },
