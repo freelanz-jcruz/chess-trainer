@@ -1,0 +1,18 @@
+{
+  "0.name": {
+    "from": "Paul Morphy",
+    "to": "Paul Morphy"
+  },
+  "0.summary": {
+    "from": "Estadounidense, nacido en Nueva Orleans. En 1858 viajó a Europa, ganó a varios de los mejores jugadores de la época y poco después dejó el ajedrez de competición.",
+    "to": "American, born in New Orleans. In 1858 he travelled to Europe, beat several of the best players of the day and soon afterwards gave up competitive chess."
+  },
+  "1.name": {
+    "from": "Adolf Anderssen",
+    "to": "Adolf Anderssen"
+  },
+  "1.summary": {
+    "from": "Alemán, profesor de matemáticas en Breslavia. Ganó el primer gran torneo internacional, el de Londres de 1851, y es recordado por sus ataques llenos de sacrificios.",
+    "to": "German, a mathematics teacher in Breslau. He won the first great international tournament, London 1851, and is remembered for attacks full of sacrifices."
+  }
+}

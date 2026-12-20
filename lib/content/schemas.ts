@@ -233,3 +233,54 @@ export const lessonFileSchema = z.object({
   pages: z.array(lessonPageSchema).min(1),
 });
 export type LessonFile = z.infer<typeof lessonFileSchema>;
+
+// ---------------------------------------------------------------------------
+// Partidas famosas (fase 10)
+// ---------------------------------------------------------------------------
+
+/** Límite de las notas de las partidas: caben encima del tablero en un móvil. */
+export const MAX_GAME_NOTE_LENGTH = 170;
+
+const gameStepSchema = z.object({
+  san: z.string().min(1),
+  note: z.string().min(1).max(MAX_GAME_NOTE_LENGTH),
+  /** Signo de los comentaristas: buena (!), brillante (!!), discutible (?!), mala (?) o muy mala (??). */
+  mark: z.enum(['!', '!!', '!?', '?!', '?', '??']).optional(),
+  arrows: z.array(z.tuple([square, square])).optional(),
+  /** «¿Y si…?»: otra continuación en lugar de esta jugada. La nota explica la posición final. */
+  variation: z
+    .object({ name: z.string().min(1), moves: z.array(z.string().min(1)).min(1), note: z.string().min(1).max(MAX_GAME_NOTE_LENGTH) })
+    .optional(),
+});
+export type GameStep = z.infer<typeof gameStepSchema>;
+
+/** `player` enlaza con el índice de jugadores; sin él, solo se muestra el nombre. */
+const gameSideSchema = z.object({ name: z.string().min(1), player: z.string().optional() });
+
+export const famousGameSchema = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  title: z.string().min(1),
+  white: gameSideSchema,
+  black: gameSideSchema,
+  place: z.string().min(1),
+  year: z.number().int(),
+  result: z.enum(['1-0', '0-1', '1/2-1/2']),
+  eco: z.string().regex(/^[A-E]\d\d$/),
+  opening: z.string().min(1),
+  summary: z.string().min(1),
+  steps: z.array(gameStepSchema).min(1),
+});
+export type FamousGame = z.infer<typeof famousGameSchema>;
+
+/** Valoración de Stockfish para las blancas tras una jugada: peones, o jugadas para el mate (negativo: gana el negro). */
+const gameEvalSchema = z.union([z.object({ pawns: z.number() }), z.object({ mate: z.number().int() })]);
+export type GameEval = z.infer<typeof gameEvalSchema>;
+
+/** Análisis precalculado (`npm run games`): una valoración por jugada. `moves` permite detectar si la partida cambió. */
+export const gameAnalysisSchema = z.object({ depth: z.number(), moves: z.array(z.string()), evals: z.array(gameEvalSchema) });
+export type GameAnalysis = z.infer<typeof gameAnalysisSchema>;
+
+export const gamePlayersSchema = z.array(
+  z.object({ id: z.string().regex(/^[a-z0-9-]+$/), name: z.string().min(1), years: z.string().min(1), summary: z.string().min(1) }),
+);
+export type GamePlayer = z.infer<typeof gamePlayersSchema>[number];

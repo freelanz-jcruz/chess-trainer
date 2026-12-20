@@ -1,0 +1,438 @@
+{
+  "id": "anderssen-inmortal",
+  "title": "La Inmortal",
+  "white": {
+    "name": "Adolf Anderssen",
+    "player": "anderssen"
+  },
+  "black": {
+    "name": "Lionel Kieseritzky"
+  },
+  "place": "Londres, 1851",
+  "year": 1851,
+  "result": "1-0",
+  "eco": "C33",
+  "opening": "Gambito de rey",
+  "summary": "Anderssen entrega un alfil, las dos torres y la dama para dar mate con las piezas que le quedan. Es quizá la partida más famosa de la historia.",
+  "steps": [
+    {
+      "san": "e4",
+      "note": "Peón al centro. Juega Adolf Anderssen, uno de los grandes atacantes del siglo XIX, contra Lionel Kieseritzky."
+    },
+    {
+      "san": "e5",
+      "note": "Las negras responden también en el centro."
+    },
+    {
+      "san": "f4",
+      "note": "El Gambito de rey: ofrece un peón para desviar el de e5 y abrir la columna f.",
+      "arrows": [
+        [
+          "f4",
+          "e5"
+        ]
+      ]
+    },
+    {
+      "san": "exf4",
+      "note": "Aceptan el peón."
+    },
+    {
+      "san": "Bc4",
+      "note": "El alfil apunta a f7, el punto más débil de las negras.",
+      "arrows": [
+        [
+          "c4",
+          "f7"
+        ]
+      ]
+    },
+    {
+      "san": "Qh4+",
+      "note": "Jaque muy temprano con la dama. El rey blanco perderá el enroque, pero la dama negra queda expuesta.",
+      "arrows": [
+        [
+          "h4",
+          "e1"
+        ]
+      ]
+    },
+    {
+      "san": "Kf1",
+      "note": "El rey se aparta. No podrá enrocar, pero las blancas ganarán tiempo atacando a la dama."
+    },
+    {
+      "san": "b5",
+      "note": "Ofrecen un peón para apartar al alfil de f7.",
+      "arrows": [
+        [
+          "b5",
+          "c4"
+        ]
+      ]
+    },
+    {
+      "san": "Bxb5",
+      "note": "Lo acepta, y el material vuelve a estar igualado."
+    },
+    {
+      "san": "Nf6",
+      "note": "Desarrollan el caballo y atacan el peón de e4.",
+      "arrows": [
+        [
+          "f6",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "Nf3",
+      "note": "Saca el caballo y ataca a la dama a la vez: una jugada con dos propósitos.",
+      "arrows": [
+        [
+          "f3",
+          "h4"
+        ]
+      ]
+    },
+    {
+      "san": "Qh6",
+      "note": "La dama se retira y defiende el peón de f4.",
+      "arrows": [
+        [
+          "h6",
+          "f4"
+        ]
+      ]
+    },
+    {
+      "san": "d3",
+      "note": "Defiende e4 y abre paso al alfil de c1, que mira al peón de f4.",
+      "arrows": [
+        [
+          "d3",
+          "e4"
+        ],
+        [
+          "c1",
+          "f4"
+        ]
+      ]
+    },
+    {
+      "san": "Nh5",
+      "mark": "?!",
+      "note": "Amenazan 8...Cg3+: si 9.hxg3, la dama captura la torre de h1. Pero han vuelto a mover la misma pieza.",
+      "arrows": [
+        [
+          "h5",
+          "g3"
+        ]
+      ]
+    },
+    {
+      "san": "Nh4",
+      "mark": "?!",
+      "note": "Tapa la columna h, así que 8...Cg3+ ya no funciona, y prepara Cf5. Stockfish prefería 8.Tg1.",
+      "arrows": [
+        [
+          "h4",
+          "f5"
+        ]
+      ]
+    },
+    {
+      "san": "Qg5",
+      "note": "Doble ataque: la dama apunta a la vez al caballo de h4 y al alfil de b5.",
+      "arrows": [
+        [
+          "g5",
+          "h4"
+        ],
+        [
+          "g5",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "san": "Nf5",
+      "note": "Una sola jugada salva las dos piezas: el caballo se pone a salvo y le tapa a la dama el camino a b5."
+    },
+    {
+      "san": "c6",
+      "note": "Atacan el alfil con un peón.",
+      "arrows": [
+        [
+          "c6",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "san": "g4",
+      "mark": "?!",
+      "note": "En vez de retirar el alfil, ataca el caballo. Es arriesgado: Stockfish prefería 10.Aa4.",
+      "arrows": [
+        [
+          "g4",
+          "h5"
+        ]
+      ]
+    },
+    {
+      "san": "Nf6",
+      "note": "El caballo se retira y ataca el peón de g4.",
+      "arrows": [
+        [
+          "f6",
+          "g4"
+        ]
+      ]
+    },
+    {
+      "san": "Rg1",
+      "mark": "!",
+      "note": "¡Primer sacrificio! Defiende g4 y deja el alfil a su suerte: el objetivo es la dama negra.",
+      "arrows": [
+        [
+          "g1",
+          "g4"
+        ]
+      ]
+    },
+    {
+      "san": "cxb5",
+      "mark": "?",
+      "note": "Se llevan el alfil, pero es un error: la dama se está quedando sin casillas. Mejor era 11...h5."
+    },
+    {
+      "san": "h4",
+      "note": "Empieza la caza de la dama, ahora con un peón.",
+      "arrows": [
+        [
+          "h4",
+          "g5"
+        ]
+      ]
+    },
+    {
+      "san": "Qg6",
+      "note": "Es la única casilla donde la dama no se pierde."
+    },
+    {
+      "san": "h5",
+      "note": "Otro peón que avanza ganando tiempo. Cada huida de la dama es una jugada sin desarrollar.",
+      "arrows": [
+        [
+          "h5",
+          "g6"
+        ]
+      ]
+    },
+    {
+      "san": "Qg5",
+      "note": "La dama negra ya ha movido cinco veces."
+    },
+    {
+      "san": "Qf3",
+      "mark": "!",
+      "note": "Amenaza Axf4, que atraparía a la dama.",
+      "arrows": [
+        [
+          "c1",
+          "f4"
+        ]
+      ]
+    },
+    {
+      "san": "Ng8",
+      "note": "El caballo vuelve a casa para dejarle f6 a la dama. Tienen una pieza de más, pero solo la dama está en juego."
+    },
+    {
+      "san": "Bxf4",
+      "note": "Recupera el peón, saca el alfil y ataca otra vez a la dama.",
+      "arrows": [
+        [
+          "f4",
+          "g5"
+        ]
+      ]
+    },
+    {
+      "san": "Qf6",
+      "note": "La dama se refugia y apunta al peón de b2.",
+      "arrows": [
+        [
+          "f6",
+          "b2"
+        ]
+      ]
+    },
+    {
+      "san": "Nc3",
+      "note": "Desarrolla, tapa la diagonal hacia b2 y prepara Cd5.",
+      "arrows": [
+        [
+          "c3",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "Bc5",
+      "mark": "?",
+      "note": "Por fin sacan otra pieza, y atacan la torre de g1. Pero Stockfish prefería salvar la dama con 16...Dc6.",
+      "arrows": [
+        [
+          "c5",
+          "g1"
+        ]
+      ]
+    },
+    {
+      "san": "Nd5",
+      "note": "El caballo salta al centro y ataca a la dama, a cambio de dejar b2 sin defensa.",
+      "arrows": [
+        [
+          "d5",
+          "f6"
+        ]
+      ]
+    },
+    {
+      "san": "Qxb2",
+      "note": "Ahora las dos torres blancas están atacadas: una por la dama y otra por el alfil.",
+      "arrows": [
+        [
+          "b2",
+          "a1"
+        ],
+        [
+          "c5",
+          "g1"
+        ]
+      ]
+    },
+    {
+      "san": "Bd6",
+      "mark": "!?",
+      "note": "¡Deja que se coman las dos torres! Stockfish prefiere 18.Te1, pero Anderssen va a por el rey."
+    },
+    {
+      "san": "Bxg1",
+      "mark": "?",
+      "note": "Cae la primera torre. Era mejor capturar la otra, para poder volver con la dama a defender.",
+      "variation": {
+        "name": "¿Y si 18...Dxa1+?",
+        "moves": [
+          "Qxa1+",
+          "Ke2",
+          "Qb2"
+        ],
+        "note": "La dama vuelve a tiempo para vigilar la diagonal hacia g7. Así las negras podían resistir."
+      }
+    },
+    {
+      "san": "e5",
+      "mark": "!?",
+      "note": "Un peón humilde con una gran tarea: cierra la diagonal por la que la dama podría volver a defender g7.",
+      "arrows": [
+        [
+          "e5",
+          "f6"
+        ]
+      ]
+    },
+    {
+      "san": "Qxa1+",
+      "note": "Cae la segunda torre, con jaque. La dama negra acaba en el otro extremo del tablero.",
+      "arrows": [
+        [
+          "a1",
+          "f1"
+        ]
+      ]
+    },
+    {
+      "san": "Ke2",
+      "note": "El rey se aparta con calma. Amenaza Cxg7+ y después Ac7 mate.",
+      "arrows": [
+        [
+          "f5",
+          "g7"
+        ],
+        [
+          "d6",
+          "c7"
+        ]
+      ]
+    },
+    {
+      "san": "Na6",
+      "mark": "?",
+      "note": "Defienden c7, pero no basta. Algunas crónicas cuentan que las negras se rindieron aquí.",
+      "arrows": [
+        [
+          "a6",
+          "c7"
+        ]
+      ],
+      "variation": {
+        "name": "¿Y si 20...a6?",
+        "moves": [
+          "a6",
+          "Nxg7+",
+          "Kd8",
+          "Bc7#"
+        ],
+        "note": "Esta era la amenaza: con c7 sin defensa, el alfil da mate."
+      }
+    },
+    {
+      "san": "Nxg7+",
+      "mark": "!",
+      "note": "Jaque, y al rey solo le queda una casilla.",
+      "arrows": [
+        [
+          "g7",
+          "e8"
+        ]
+      ]
+    },
+    {
+      "san": "Kd8",
+      "note": "Es la única jugada legal."
+    },
+    {
+      "san": "Qf6+",
+      "mark": "!!",
+      "note": "¡Y ahora la dama! Quiere apartar al caballo de g8, que es quien defiende e7.",
+      "arrows": [
+        [
+          "f6",
+          "d8"
+        ],
+        [
+          "g8",
+          "f6"
+        ]
+      ]
+    },
+    {
+      "san": "Nxf6",
+      "note": "Capturan. Con 22...Ce7 también había mate: 23.Dxe7."
+    },
+    {
+      "san": "Be7#",
+      "mark": "!!",
+      "note": "Mate con dos caballos y un alfil. Anderssen ha entregado un alfil, dos torres y la dama; las negras solo han perdido peones.",
+      "arrows": [
+        [
+          "e7",
+          "d8"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,12 +1,13 @@
 import type { Locale } from '@/lib/i18n/locales';
 
 /**
- * Traducción de los contenidos (temario, lecciones, aperturas). El español es el original y vive en
+ * Traducción de los contenidos (temario, lecciones, aperturas, partidas). El español es el original y vive en
  * content/; cada idioma añade ficheros de frases en content/i18n/<idioma>/, uno por fichero de contenido:
  *
  *   content/i18n/en/curriculum.json
  *   content/i18n/en/lessons/<id>.json
  *   content/i18n/en/openings/<id>.json
+ *   content/i18n/en/games/<id>.json y players.json (partidas famosas)
  *
  * Cada fichero de frases es un objeto { ruta: { from, to } }. La ruta señala un campo de texto del original
  * (`pages.3.body`, `steps.5.branches.0.name`, `blocks.0.lessons.2.title`…), `from` es el texto español
@@ -27,6 +28,8 @@ export const TEXT_FIELDS = new Set([
   'hint',
   'success',
   'note',
+  'place',
+  'opening',
 ]);
 
 export type Phrase = { from: string; to: string };
@@ -37,6 +40,9 @@ export type ContentTranslations = {
   curriculum?: Phrases;
   lessons?: Record<string, Phrases>;
   openings?: Record<string, Phrases>;
+  games?: Record<string, Phrases>;
+  /** Jugadores del índice de partidas famosas. */
+  players?: Phrases;
 };
 
 /** Todos los textos traducibles de un contenido, con su ruta. */

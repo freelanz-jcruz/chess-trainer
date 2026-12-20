@@ -1,0 +1,14 @@
+[
+  {
+    "id": "morphy",
+    "name": "Paul Morphy",
+    "years": "1837–1884",
+    "summary": "Estadounidense, nacido en Nueva Orleans. En 1858 viajó a Europa, ganó a varios de los mejores jugadores de la época y poco después dejó el ajedrez de competición."
+  },
+  {
+    "id": "anderssen",
+    "name": "Adolf Anderssen",
+    "years": "1818–1879",
+    "summary": "Alemán, profesor de matemáticas en Breslavia. Ganó el primer gran torneo internacional, el de Londres de 1851, y es recordado por sus ataques llenos de sacrificios."
+  }
+]

@@ -8,6 +8,7 @@
  *   jugadas dudosas del rival solo se informan. Trampas: en cada línea el rival comete un error y
  *   el usuario acaba con mate o con ventaja clara (TRAP_MIN_ADVANTAGE).
  * - Problemas: jugadas legales; con --deep, que la primera jugada de la solución sea la del motor.
+ * - Partidas famosas: jugadas y variantes legales, resultado coherente y análisis al día (npm run games).
  * - Traducciones del contenido (content/i18n/): registradas, con rutas existentes y al día con el original.
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -27,7 +28,8 @@ import {
   type Opening,
   type OpeningStep,
 } from '../lib/content/schemas';
-import { lessons as registeredLessons, openings as registeredOpenings, puzzleSets, puzzlesForSet } from '../lib/content/load';
+import { gameLine, variationLine } from '../lib/chess/famous-game';
+import { famousGames, gamePlayers, lessons as registeredLessons, openings as registeredOpenings, puzzleSets, puzzlesForSet } from '../lib/content/load';
 import type { Level } from '../lib/content/levels';
 import { DEFAULT_LOCALE, getMessages, LOCALES, type Locale } from '../lib/i18n';
 import { CONTENT_TRANSLATIONS } from '../content/i18n';
@@ -333,6 +335,38 @@ async function validatePuzzles(): Promise<void> {
   ok(`${parsed.data.puzzles.length} problemas con jugadas legales${deep ? `; ${deepChecked} comprobados con Stockfish` : ''}`);
 }
 
+// ---------- Partidas famosas ----------
+function validateGames() {
+  console.log('\nPartidas famosas');
+  const files = readdirSync(join(CONTENT, 'games')).filter((f) => f.endsWith('.json') && f !== 'players.json');
+  for (const f of files) if (!famousGames.some((g) => `${g.game.id}.json` === f)) error(`games/${f}: no está registrada en content/games/index.ts (o su id no coincide)`);
+  for (const { game, analysis } of famousGames) {
+    const before = errors;
+    for (const side of [game.white, game.black])
+      if (side.player && !gamePlayers.some((p) => p.id === side.player)) error(`${game.id}: el jugador ${side.player} no está en players.json`);
+    try {
+      const line = gameLine(game);
+      game.steps.forEach((s, i) => {
+        if (line[i].san !== s.san) error(`${game.id}: la jugada ${i + 1} es ${line[i].san}, no ${s.san}`);
+        const v = variationLine(game, line, i);
+        // chess.js acepta «Ac7#» aunque no sea mate: se compara con la notación exacta.
+        v.forEach((p, k) => {
+          if (p.san !== s.variation!.moves[k]) error(`${game.id}: en «${s.variation!.name}», ${s.variation!.moves[k]} es en realidad ${p.san}`);
+        });
+        if (v.length && v[0].san === s.san) error(`${game.id}: la variante de ${s.san} empieza con la misma jugada`);
+      });
+      const end = new Chess(line[line.length - 1].fenAfter);
+      const expected = end.isCheckmate() ? (end.turn() === 'w' ? '0-1' : '1-0') : end.isDraw() ? '1/2-1/2' : null;
+      if (expected && game.result !== expected) error(`${game.id}: acaba ${expected}, pero el resultado es ${game.result}`);
+      if (analysis.moves.join() !== line.map((p) => p.san).join() || analysis.evals.length !== line.length)
+        error(`${game.id}: el análisis no corresponde a la partida (npm run games)`);
+    } catch (e) {
+      error(`${game.id}: ${(e as Error).message}`);
+    }
+    if (errors === before) ok(`${game.title}: ${game.steps.length} medias jugadas`);
+  }
+}
+
 // ---------- Traducciones del contenido ----------
 function validateTranslations(curriculumData: unknown, lessonList: LessonFile[], openingList: Opening[]) {
   console.log('\nTraducciones del contenido');
@@ -359,6 +393,9 @@ function validateTranslations(curriculumData: unknown, lessonList: LessonFile[],
     check('curriculum', curriculumData, reg.curriculum);
     for (const l of lessonList) check(`lessons/${l.id}`, l, reg.lessons?.[l.id]);
     for (const o of openingList) check(`openings/${o.id}`, o, reg.openings?.[o.id]);
+    for (const { game } of famousGames) check(`games/${game.id}`, game, reg.games?.[game.id]);
+    check('players', gamePlayers, reg.players);
+    for (const id of Object.keys(reg.games ?? {})) if (!famousGames.some((g) => g.game.id === id)) error(`${locale}: traducción de una partida que no existe (${id})`);
     for (const id of Object.keys(reg.lessons ?? {})) if (!lessonList.some((l) => l.id === id)) error(`${locale}: traducción de una lección que no existe (${id})`);
     for (const id of Object.keys(reg.openings ?? {})) if (!openingList.some((o) => o.id === id)) error(`${locale}: traducción de una apertura que no existe (${id})`);
     // Ficheros en disco que no están registrados en content/i18n/index.ts (no se usarían).
@@ -366,6 +403,7 @@ function validateTranslations(curriculumData: unknown, lessonList: LessonFile[],
     if (existsSync(join(dir, 'curriculum.json')) && !reg.curriculum) error(`${locale}/curriculum.json no está registrado en content/i18n/index.ts`);
     for (const f of onDisk('lessons')) if (!reg.lessons?.[f.replace(/\.json$/, '')]) error(`${locale}/lessons/${f} no está registrado en content/i18n/index.ts`);
     for (const f of onDisk('openings')) if (!reg.openings?.[f.replace(/\.json$/, '')]) error(`${locale}/openings/${f} no está registrado en content/i18n/index.ts`);
+    for (const f of onDisk('games')) if (!reg.games?.[f.replace(/\.json$/, '')]) error(`${locale}/games/${f} no está registrado en content/i18n/index.ts`);
     ok(`${locale}: ${done} de ${total} frases traducidas`);
   }
 }
@@ -413,6 +451,7 @@ async function main() {
 
   await validatePuzzles();
   validateCurriculum(openingIds, lessonIds);
+  validateGames();
   validateTranslations(readJson(join(CONTENT, 'curriculum.json')), validLessons, valid);
   for (const op of valid) await validateOpening(op);
   for (const l of validLessons) await validateLesson(l);

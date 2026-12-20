@@ -1,0 +1,310 @@
+{
+  "id": "morphy-opera",
+  "title": "La partida de la Ópera",
+  "white": {
+    "name": "Paul Morphy",
+    "player": "morphy"
+  },
+  "black": {
+    "name": "Duque de Brunswick y conde Isouard"
+  },
+  "place": "París, 1858",
+  "year": 1858,
+  "result": "1-0",
+  "eco": "C41",
+  "opening": "Defensa Philidor",
+  "summary": "Morphy desarrolla todas sus piezas, entrega la dama y da mate en 17 jugadas. Es una de las mejores lecciones sobre por qué hay que sacar las piezas pronto.",
+  "steps": [
+    {
+      "san": "e4",
+      "note": "Peón al centro: abre paso a la dama y al alfil. Juega Paul Morphy; enfrente, dos nobles que deciden juntos cada jugada."
+    },
+    {
+      "san": "e5",
+      "note": "Las negras ocupan también el centro."
+    },
+    {
+      "san": "Nf3",
+      "note": "Desarrolla el caballo y ataca el peón de e5.",
+      "arrows": [
+        [
+          "f3",
+          "e5"
+        ]
+      ]
+    },
+    {
+      "san": "d6",
+      "note": "Defienden e5 con un peón: es la Defensa Philidor. Es sólida, pero encierra al alfil de f8.",
+      "arrows": [
+        [
+          "d6",
+          "e5"
+        ]
+      ]
+    },
+    {
+      "san": "d4",
+      "note": "Morphy abre el centro cuanto antes: quien desarrolla más rápido aprovecha mejor las líneas abiertas."
+    },
+    {
+      "san": "Bg4",
+      "mark": "?!",
+      "note": "Clavan el caballo contra la dama, pero es discutible: Stockfish prefiere 3...Cf6 o cambiar en d4.",
+      "arrows": [
+        [
+          "g4",
+          "d1"
+        ]
+      ]
+    },
+    {
+      "san": "dxe5",
+      "note": "Captura y plantea un problema: si las negras recuperan el peón enseguida, pierden otro."
+    },
+    {
+      "san": "Bxf3",
+      "note": "Para recuperar el peón sin perder otro, entregan el alfil por el caballo. A cambio, la dama blanca entrará en juego.",
+      "variation": {
+        "name": "¿Y si 4...dxe5?",
+        "moves": [
+          "dxe5",
+          "Qxd8+",
+          "Kxd8",
+          "Nxe5"
+        ],
+        "note": "Las blancas ganan un peón, el rey negro ya no puede enrocar y el caballo ataca a la vez g4 y f7."
+      }
+    },
+    {
+      "san": "Qxf3",
+      "note": "Recaptura con la dama, que queda activa. Además, las blancas conservan sus dos alfiles."
+    },
+    {
+      "san": "dxe5",
+      "note": "El material vuelve a estar igualado, pero las negras no tienen ni una pieza desarrollada."
+    },
+    {
+      "san": "Bc4",
+      "note": "Desarrolla y amenaza mate: la dama y el alfil apuntan a f7.",
+      "arrows": [
+        [
+          "f3",
+          "f7"
+        ],
+        [
+          "c4",
+          "f7"
+        ]
+      ]
+    },
+    {
+      "san": "Nf6",
+      "mark": "?",
+      "note": "Tapa la columna f y evita el mate, pero es un error. Mejor era defender f7 con 6...Dd7 o 6...Df6."
+    },
+    {
+      "san": "Qb3",
+      "mark": "!",
+      "note": "Doble ataque: la dama apunta a b7 y, junto con el alfil, a f7. No se pueden defender bien los dos peones.",
+      "arrows": [
+        [
+          "b3",
+          "b7"
+        ],
+        [
+          "b3",
+          "f7"
+        ]
+      ]
+    },
+    {
+      "san": "Qe7",
+      "note": "Defienden f7. Si la dama captura en b7, responderán con jaque en b4 para cambiar las damas.",
+      "arrows": [
+        [
+          "e7",
+          "f7"
+        ]
+      ],
+      "variation": {
+        "name": "¿Y si 7...Cxe4?",
+        "moves": [
+          "Nxe4",
+          "Bxf7+",
+          "Ke7",
+          "Qe6#"
+        ],
+        "note": "Comer el peón descuida f7 y permite mate en dos."
+      }
+    },
+    {
+      "san": "Nc3",
+      "note": "Morphy deja el peón de b7, saca otra pieza y conserva las damas para atacar. Stockfish prefería capturarlo, pero así también tiene mucha ventaja.",
+      "variation": {
+        "name": "¿Y si 8.Dxb7?",
+        "moves": [
+          "Qxb7",
+          "Qb4+",
+          "Qxb4",
+          "Bxb4+"
+        ],
+        "note": "Las negras cambian las damas. Las blancas tienen un peón más y mejor posición, pero el ataque directo se acaba."
+      }
+    },
+    {
+      "san": "c6",
+      "note": "Ahora la dama defiende b7 por la séptima fila. El precio: el caballo de b8 pierde su mejor casilla, c6.",
+      "arrows": [
+        [
+          "e7",
+          "b7"
+        ]
+      ]
+    },
+    {
+      "san": "Bg5",
+      "note": "Clava el caballo de f6 contra la dama. Cuenta las piezas en juego: cuatro blancas contra dos negras.",
+      "arrows": [
+        [
+          "g5",
+          "e7"
+        ]
+      ]
+    },
+    {
+      "san": "b5",
+      "mark": "?",
+      "note": "Un error grave: atacan el alfil con un peón en vez de sacar piezas, y el rey sigue en el centro."
+    },
+    {
+      "san": "Nxb5",
+      "mark": "!",
+      "note": "¡Sacrificio! Morphy entrega el caballo por dos peones y abre el camino hacia el rey."
+    },
+    {
+      "san": "cxb5",
+      "note": "Aceptan la pieza. Stockfish prefería 10...Db4+ para cambiar las damas, aunque las blancas seguirían con mucha ventaja."
+    },
+    {
+      "san": "Bxb5+",
+      "note": "Segundo peón, y con jaque. El rey negro ya no tiene peones que lo protejan por ese lado.",
+      "arrows": [
+        [
+          "b5",
+          "e8"
+        ]
+      ]
+    },
+    {
+      "san": "Nbd7",
+      "note": "Se tapan con el caballo, pero ahora tienen los dos clavados: el de d7 contra el rey y el de f6 contra la dama.",
+      "arrows": [
+        [
+          "b5",
+          "e8"
+        ],
+        [
+          "g5",
+          "e7"
+        ]
+      ]
+    },
+    {
+      "san": "O-O-O",
+      "note": "En una sola jugada, el rey queda a salvo y la torre se suma al ataque contra d7.",
+      "arrows": [
+        [
+          "d1",
+          "d7"
+        ],
+        [
+          "b5",
+          "d7"
+        ]
+      ]
+    },
+    {
+      "san": "Rd8",
+      "note": "Traen la torre para defender d7.",
+      "arrows": [
+        [
+          "d8",
+          "d7"
+        ]
+      ]
+    },
+    {
+      "san": "Rxd7",
+      "mark": "!",
+      "note": "¡Otro sacrificio! Morphy entrega la torre por el caballo para seguir atacando la misma casilla."
+    },
+    {
+      "san": "Rxd7",
+      "note": "Recapturan, pero ahora la pieza clavada en d7 es la torre.",
+      "arrows": [
+        [
+          "b5",
+          "e8"
+        ]
+      ]
+    },
+    {
+      "san": "Rd1",
+      "note": "La última torre entra en juego. En cambio, el alfil de f8 y la torre de h8 no se han movido, ni se moverán.",
+      "arrows": [
+        [
+          "d1",
+          "d7"
+        ]
+      ]
+    },
+    {
+      "san": "Qe6",
+      "note": "Libera de la clavada al caballo de f6 y ofrece cambiar las damas, pero ya es tarde."
+    },
+    {
+      "san": "Bxd7+",
+      "note": "Captura la torre con jaque y prepara el remate."
+    },
+    {
+      "san": "Nxd7",
+      "mark": "?",
+      "note": "Recapturar con el caballo permite mate en dos. Con 15...Dxd7 habrían aguantado algo más, también con la partida perdida."
+    },
+    {
+      "san": "Qb8+",
+      "mark": "!!",
+      "note": "¡El sacrificio de dama! El caballo tiene que capturarla y, al hacerlo, deja libre la columna d.",
+      "arrows": [
+        [
+          "d7",
+          "b8"
+        ],
+        [
+          "d1",
+          "d8"
+        ]
+      ]
+    },
+    {
+      "san": "Nxb8",
+      "note": "Es la única jugada legal."
+    },
+    {
+      "san": "Rd8#",
+      "mark": "!!",
+      "note": "Mate con sus dos últimas piezas: la torre da jaque y el alfil la defiende. A las negras les sobran piezas, pero ninguna puede ayudar.",
+      "arrows": [
+        [
+          "d8",
+          "e8"
+        ],
+        [
+          "g5",
+          "d8"
+        ]
+      ]
+    }
+  ]
+}

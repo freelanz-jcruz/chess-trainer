@@ -1,0 +1,438 @@
+{
+  "id": "anderssen-siempreviva",
+  "title": "La Siempreviva",
+  "white": {
+    "name": "Adolf Anderssen",
+    "player": "anderssen"
+  },
+  "black": {
+    "name": "Jean Dufresne"
+  },
+  "place": "1852",
+  "year": 1852,
+  "result": "1-0",
+  "eco": "C52",
+  "opening": "Gambito Evans",
+  "summary": "Los dos reyes están en peligro y gana quien llega antes: Anderssen entrega la dama para dar mate justo antes de recibirlo.",
+  "steps": [
+    {
+      "san": "e4",
+      "note": "Peón al centro. Anderssen juega otra vez con blancas; el rival es Jean Dufresne."
+    },
+    {
+      "san": "e5",
+      "note": "Las negras responden también en el centro."
+    },
+    {
+      "san": "Nf3",
+      "note": "Desarrolla el caballo y ataca e5.",
+      "arrows": [
+        [
+          "f3",
+          "e5"
+        ]
+      ]
+    },
+    {
+      "san": "Nc6",
+      "note": "Defienden el peón con otra pieza desarrollada.",
+      "arrows": [
+        [
+          "c6",
+          "e5"
+        ]
+      ]
+    },
+    {
+      "san": "Bc4",
+      "note": "El alfil apunta a f7: es la Apertura Italiana.",
+      "arrows": [
+        [
+          "c4",
+          "f7"
+        ]
+      ]
+    },
+    {
+      "san": "Bc5",
+      "note": "Las negras hacen lo mismo y miran a f2.",
+      "arrows": [
+        [
+          "c5",
+          "f2"
+        ]
+      ]
+    },
+    {
+      "san": "b4",
+      "note": "El Gambito Evans: un peón a cambio de tiempo para abrir el centro.",
+      "arrows": [
+        [
+          "b4",
+          "c5"
+        ]
+      ]
+    },
+    {
+      "san": "Bxb4",
+      "note": "Aceptan el peón."
+    },
+    {
+      "san": "c3",
+      "note": "Ataca el alfil y prepara d4: ese es el tiempo que ha comprado con el peón.",
+      "arrows": [
+        [
+          "c3",
+          "b4"
+        ]
+      ]
+    },
+    {
+      "san": "Ba5",
+      "note": "El alfil se retira y sigue vigilando c3."
+    },
+    {
+      "san": "d4",
+      "note": "Abre el centro mientras el rey negro sigue sin enrocar."
+    },
+    {
+      "san": "exd4",
+      "note": "Capturan un segundo peón."
+    },
+    {
+      "san": "O-O",
+      "note": "Primero, el rey a salvo. Los peones pueden esperar; el desarrollo, no."
+    },
+    {
+      "san": "d3",
+      "note": "Avanzan el peón para que las blancas no formen un gran centro con cxd4."
+    },
+    {
+      "san": "Qb3",
+      "note": "La dama y el alfil atacan juntos f7.",
+      "arrows": [
+        [
+          "b3",
+          "f7"
+        ],
+        [
+          "c4",
+          "f7"
+        ]
+      ]
+    },
+    {
+      "san": "Qf6",
+      "note": "Defienden f7 con la dama.",
+      "arrows": [
+        [
+          "f6",
+          "f7"
+        ]
+      ]
+    },
+    {
+      "san": "e5",
+      "note": "El peón echa a la dama de f6.",
+      "arrows": [
+        [
+          "e5",
+          "f6"
+        ]
+      ]
+    },
+    {
+      "san": "Qg6",
+      "note": "La dama se aparta sin dejar de defender f7.",
+      "arrows": [
+        [
+          "g6",
+          "f7"
+        ]
+      ],
+      "variation": {
+        "name": "¿Y si 9...Cxe5?",
+        "moves": [
+          "Nxe5",
+          "Re1",
+          "d6",
+          "Qb5+"
+        ],
+        "note": "El peón estaba envenenado: la dama da jaque y ataca el alfil de a5, que se pierde."
+      }
+    },
+    {
+      "san": "Re1",
+      "note": "La torre defiende e5 y ocupa la columna donde está el rey negro.",
+      "arrows": [
+        [
+          "e1",
+          "e8"
+        ]
+      ]
+    },
+    {
+      "san": "Nge7",
+      "note": "Desarrollan el caballo y ya podrían enrocar."
+    },
+    {
+      "san": "Ba3",
+      "note": "El alfil ocupa una larga diagonal que llega hasta e7.",
+      "arrows": [
+        [
+          "a3",
+          "e7"
+        ]
+      ]
+    },
+    {
+      "san": "b5",
+      "mark": "?",
+      "note": "Entregan un peón para abrir la columna b a su torre. Con el rey en el centro, era mejor enrocar.",
+      "arrows": [
+        [
+          "b8",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "san": "Qxb5",
+      "note": "Acepta el peón."
+    },
+    {
+      "san": "Rb8",
+      "note": "La torre sale atacando a la dama.",
+      "arrows": [
+        [
+          "b8",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "san": "Qa4",
+      "note": "La dama se pone a salvo y sigue atacando el alfil de a5."
+    },
+    {
+      "san": "Bb6",
+      "note": "El alfil se retira y vuelve a apuntar a f2.",
+      "arrows": [
+        [
+          "b6",
+          "f2"
+        ]
+      ]
+    },
+    {
+      "san": "Nbd2",
+      "note": "Saca la última pieza menor y prepara Ce4.",
+      "arrows": [
+        [
+          "d2",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "Bb7",
+      "mark": "?",
+      "note": "Ponen el alfil en la gran diagonal, pero siguen sin enrocar. Era el momento de hacerlo.",
+      "arrows": [
+        [
+          "b7",
+          "g2"
+        ]
+      ]
+    },
+    {
+      "san": "Ne4",
+      "mark": "!",
+      "note": "El caballo entra en el ataque: desde aquí mira a d6 y f6, junto al rey.",
+      "arrows": [
+        [
+          "e4",
+          "d6"
+        ],
+        [
+          "e4",
+          "f6"
+        ]
+      ]
+    },
+    {
+      "san": "Qf5",
+      "mark": "?",
+      "note": "Tercera jugada de la dama, y mal situada: Anderssen la atacará enseguida. Stockfish prefería 15...d2."
+    },
+    {
+      "san": "Bxd3",
+      "mark": "!",
+      "note": "Recupera un peón y prepara un ataque a la descubierta: si el caballo se aparta, el alfil ataca a la dama.",
+      "arrows": [
+        [
+          "d3",
+          "f5"
+        ]
+      ]
+    },
+    {
+      "san": "Qh5",
+      "note": "La dama esquiva la amenaza y mira hacia el rey blanco.",
+      "arrows": [
+        [
+          "h5",
+          "f3"
+        ]
+      ]
+    },
+    {
+      "san": "Nf6+",
+      "mark": "!?",
+      "note": "¡Sacrificio para abrir la columna e! Stockfish prefería la tranquila 17.Cg3, pero Anderssen va a por el rey.",
+      "arrows": [
+        [
+          "f6",
+          "e8"
+        ]
+      ]
+    },
+    {
+      "san": "gxf6",
+      "note": "Hay que capturar: el caballo ataca al rey y a la dama a la vez."
+    },
+    {
+      "san": "exf6",
+      "note": "Con la columna e abierta, la torre, el alfil y el peón atacan el caballo de e7.",
+      "arrows": [
+        [
+          "f6",
+          "e7"
+        ],
+        [
+          "e1",
+          "e7"
+        ],
+        [
+          "a3",
+          "e7"
+        ]
+      ]
+    },
+    {
+      "san": "Rg8",
+      "note": "La torre ocupa la columna g: las negras también atacan al rey rival.",
+      "arrows": [
+        [
+          "g8",
+          "g2"
+        ]
+      ]
+    },
+    {
+      "san": "Rad1",
+      "mark": "!",
+      "note": "Trae la última pieza y deja el caballo de f3 como cebo. Es una de las jugadas más famosas del ajedrez.",
+      "arrows": [
+        [
+          "d1",
+          "d7"
+        ]
+      ]
+    },
+    {
+      "san": "Qxf3",
+      "mark": "?",
+      "note": "Muerden el anzuelo y amenazan mate en g2. Pero el ataque blanco llega antes. Mejor era 19...Ad4.",
+      "arrows": [
+        [
+          "f3",
+          "g2"
+        ]
+      ]
+    },
+    {
+      "san": "Rxe7+",
+      "mark": "!!",
+      "note": "¡Torre por caballo, con jaque! Cada jugada blanca será un jaque: no habrá tiempo para el mate en g2.",
+      "arrows": [
+        [
+          "e7",
+          "e8"
+        ]
+      ]
+    },
+    {
+      "san": "Nxe7",
+      "mark": "?",
+      "note": "Permite mate en cuatro. Con 20...Rd8 habrían aguantado más, aunque también perdían."
+    },
+    {
+      "san": "Qxd7+",
+      "mark": "!!",
+      "note": "¡También la dama! Obliga al rey a salir.",
+      "arrows": [
+        [
+          "d7",
+          "e8"
+        ]
+      ]
+    },
+    {
+      "san": "Kxd7",
+      "note": "Si 21...Rf8, 22.Axe7 es mate."
+    },
+    {
+      "san": "Bf5+",
+      "mark": "!!",
+      "note": "Jaque doble: del alfil y de la torre, que queda destapada. No se puede tapar ni capturar: el rey tiene que moverse.",
+      "arrows": [
+        [
+          "f5",
+          "d7"
+        ],
+        [
+          "d1",
+          "d7"
+        ]
+      ]
+    },
+    {
+      "san": "Ke8",
+      "note": "Si 22...Rc6, 23.Ad7 es mate."
+    },
+    {
+      "san": "Bd7+",
+      "note": "Otro jaque, con el alfil defendido por la torre.",
+      "arrows": [
+        [
+          "d7",
+          "e8"
+        ],
+        [
+          "d1",
+          "d7"
+        ]
+      ]
+    },
+    {
+      "san": "Kf8",
+      "note": "Si 23...Rd8, 24.fxe7 es mate."
+    },
+    {
+      "san": "Bxe7#",
+      "mark": "!!",
+      "note": "Mate con los dos alfiles y un peón. A las negras les faltaba una sola jugada para dar mate en g2.",
+      "arrows": [
+        [
+          "e7",
+          "f8"
+        ],
+        [
+          "f6",
+          "e7"
+        ]
+      ]
+    }
+  ]
+}

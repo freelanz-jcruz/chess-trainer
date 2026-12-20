@@ -1,0 +1,182 @@
+{
+  "title": {
+    "from": "La partida de la Ópera",
+    "to": "The Opera Game"
+  },
+  "place": {
+    "from": "París, 1858",
+    "to": "Paris, 1858"
+  },
+  "opening": {
+    "from": "Defensa Philidor",
+    "to": "Philidor Defence"
+  },
+  "summary": {
+    "from": "Morphy desarrolla todas sus piezas, entrega la dama y da mate en 17 jugadas. Es una de las mejores lecciones sobre por qué hay que sacar las piezas pronto.",
+    "to": "Morphy develops every piece, gives up his queen and mates in 17 moves. It is one of the best lessons on why you should bring your pieces out early."
+  },
+  "white.name": {
+    "from": "Paul Morphy",
+    "to": "Paul Morphy"
+  },
+  "black.name": {
+    "from": "Duque de Brunswick y conde Isouard",
+    "to": "Duke of Brunswick and Count Isouard"
+  },
+  "steps.0.note": {
+    "from": "Peón al centro: abre paso a la dama y al alfil. Juega Paul Morphy; enfrente, dos nobles que deciden juntos cada jugada.",
+    "to": "Pawn to the centre: it opens the way for the queen and bishop. Paul Morphy is playing; across the board, two noblemen decide each move together."
+  },
+  "steps.1.note": {
+    "from": "Las negras ocupan también el centro.",
+    "to": "Black also takes a share of the centre."
+  },
+  "steps.2.note": {
+    "from": "Desarrolla el caballo y ataca el peón de e5.",
+    "to": "Develops the knight and attacks the e5 pawn."
+  },
+  "steps.3.note": {
+    "from": "Defienden e5 con un peón: es la Defensa Philidor. Es sólida, pero encierra al alfil de f8.",
+    "to": "Black defends e5 with a pawn: this is the Philidor Defence. It is solid, but it shuts in the f8 bishop."
+  },
+  "steps.4.note": {
+    "from": "Morphy abre el centro cuanto antes: quien desarrolla más rápido aprovecha mejor las líneas abiertas.",
+    "to": "Morphy opens the centre at once: whoever develops faster makes better use of open lines."
+  },
+  "steps.5.note": {
+    "from": "Clavan el caballo contra la dama, pero es discutible: Stockfish prefiere 3...Cf6 o cambiar en d4.",
+    "to": "Black pins the knight to the queen, but it is doubtful: Stockfish prefers 3...Nf6 or exchanging on d4."
+  },
+  "steps.6.note": {
+    "from": "Captura y plantea un problema: si las negras recuperan el peón enseguida, pierden otro.",
+    "to": "White captures and sets a problem: if Black takes the pawn back at once, they lose another one."
+  },
+  "steps.7.note": {
+    "from": "Para recuperar el peón sin perder otro, entregan el alfil por el caballo. A cambio, la dama blanca entrará en juego.",
+    "to": "To win the pawn back without losing another, Black gives up the bishop for the knight. In return, the white queen will come into play."
+  },
+  "steps.7.variation.name": {
+    "from": "¿Y si 4...dxe5?",
+    "to": "What about 4...dxe5?"
+  },
+  "steps.7.variation.note": {
+    "from": "Las blancas ganan un peón, el rey negro ya no puede enrocar y el caballo ataca a la vez g4 y f7.",
+    "to": "White wins a pawn, the black king can no longer castle and the knight attacks g4 and f7 at the same time."
+  },
+  "steps.8.note": {
+    "from": "Recaptura con la dama, que queda activa. Además, las blancas conservan sus dos alfiles.",
+    "to": "White recaptures with the queen, which is now active. White also keeps both bishops."
+  },
+  "steps.9.note": {
+    "from": "El material vuelve a estar igualado, pero las negras no tienen ni una pieza desarrollada.",
+    "to": "Material is level again, but Black has not developed a single piece."
+  },
+  "steps.10.note": {
+    "from": "Desarrolla y amenaza mate: la dama y el alfil apuntan a f7.",
+    "to": "Develops with a threat of mate: the queen and bishop both aim at f7."
+  },
+  "steps.11.note": {
+    "from": "Tapa la columna f y evita el mate, pero es un error. Mejor era defender f7 con 6...Dd7 o 6...Df6.",
+    "to": "This blocks the f-file and stops the mate, but it is a mistake. Defending f7 with 6...Qd7 or 6...Qf6 was better."
+  },
+  "steps.12.note": {
+    "from": "Doble ataque: la dama apunta a b7 y, junto con el alfil, a f7. No se pueden defender bien los dos peones.",
+    "to": "A double attack: the queen aims at b7 and, together with the bishop, at f7. Black cannot properly defend both pawns."
+  },
+  "steps.13.note": {
+    "from": "Defienden f7. Si la dama captura en b7, responderán con jaque en b4 para cambiar las damas.",
+    "to": "Black defends f7. If the queen takes on b7, they will answer with a check on b4 to trade queens."
+  },
+  "steps.13.variation.name": {
+    "from": "¿Y si 7...Cxe4?",
+    "to": "What about 7...Nxe4?"
+  },
+  "steps.13.variation.note": {
+    "from": "Comer el peón descuida f7 y permite mate en dos.",
+    "to": "Taking the pawn neglects f7 and allows mate in two."
+  },
+  "steps.14.note": {
+    "from": "Morphy deja el peón de b7, saca otra pieza y conserva las damas para atacar. Stockfish prefería capturarlo, pero así también tiene mucha ventaja.",
+    "to": "Morphy leaves the b7 pawn, brings out another piece and keeps the queens on to attack. Stockfish preferred to capture, but White is still well ahead."
+  },
+  "steps.14.variation.name": {
+    "from": "¿Y si 8.Dxb7?",
+    "to": "What about 8.Qxb7?"
+  },
+  "steps.14.variation.note": {
+    "from": "Las negras cambian las damas. Las blancas tienen un peón más y mejor posición, pero el ataque directo se acaba.",
+    "to": "Black trades queens. White is a pawn up with the better position, but the direct attack is over."
+  },
+  "steps.15.note": {
+    "from": "Ahora la dama defiende b7 por la séptima fila. El precio: el caballo de b8 pierde su mejor casilla, c6.",
+    "to": "Now the queen defends b7 along the seventh rank. The price: the b8 knight loses its best square, c6."
+  },
+  "steps.16.note": {
+    "from": "Clava el caballo de f6 contra la dama. Cuenta las piezas en juego: cuatro blancas contra dos negras.",
+    "to": "Pins the f6 knight to the queen. Count the pieces in play: four for White against two for Black."
+  },
+  "steps.17.note": {
+    "from": "Un error grave: atacan el alfil con un peón en vez de sacar piezas, y el rey sigue en el centro.",
+    "to": "A serious mistake: Black attacks the bishop with a pawn instead of bringing out pieces, and the king is still in the centre."
+  },
+  "steps.18.note": {
+    "from": "¡Sacrificio! Morphy entrega el caballo por dos peones y abre el camino hacia el rey.",
+    "to": "A sacrifice! Morphy gives up the knight for two pawns and opens the road to the king."
+  },
+  "steps.19.note": {
+    "from": "Aceptan la pieza. Stockfish prefería 10...Db4+ para cambiar las damas, aunque las blancas seguirían con mucha ventaja.",
+    "to": "Black accepts the piece. Stockfish preferred 10...Qb4+ to trade queens, although White would still be well ahead."
+  },
+  "steps.20.note": {
+    "from": "Segundo peón, y con jaque. El rey negro ya no tiene peones que lo protejan por ese lado.",
+    "to": "The second pawn, and with check. The black king no longer has pawns to protect it on that side."
+  },
+  "steps.21.note": {
+    "from": "Se tapan con el caballo, pero ahora tienen los dos clavados: el de d7 contra el rey y el de f6 contra la dama.",
+    "to": "Black blocks with the knight, but now both knights are pinned: the one on d7 to the king and the one on f6 to the queen."
+  },
+  "steps.22.note": {
+    "from": "En una sola jugada, el rey queda a salvo y la torre se suma al ataque contra d7.",
+    "to": "In a single move the king reaches safety and the rook joins the attack on d7."
+  },
+  "steps.23.note": {
+    "from": "Traen la torre para defender d7.",
+    "to": "Black brings the rook to defend d7."
+  },
+  "steps.24.note": {
+    "from": "¡Otro sacrificio! Morphy entrega la torre por el caballo para seguir atacando la misma casilla.",
+    "to": "Another sacrifice! Morphy gives the rook for the knight to keep attacking the same square."
+  },
+  "steps.25.note": {
+    "from": "Recapturan, pero ahora la pieza clavada en d7 es la torre.",
+    "to": "Black recaptures, but now it is the rook that is pinned on d7."
+  },
+  "steps.26.note": {
+    "from": "La última torre entra en juego. En cambio, el alfil de f8 y la torre de h8 no se han movido, ni se moverán.",
+    "to": "The last rook joins in. By contrast, the f8 bishop and the h8 rook have not moved, and never will."
+  },
+  "steps.27.note": {
+    "from": "Libera de la clavada al caballo de f6 y ofrece cambiar las damas, pero ya es tarde.",
+    "to": "This frees the f6 knight from the pin and offers a queen trade, but it is too late."
+  },
+  "steps.28.note": {
+    "from": "Captura la torre con jaque y prepara el remate.",
+    "to": "Takes the rook with check and prepares the finish."
+  },
+  "steps.29.note": {
+    "from": "Recapturar con el caballo permite mate en dos. Con 15...Dxd7 habrían aguantado algo más, también con la partida perdida.",
+    "to": "Recapturing with the knight allows mate in two. With 15...Qxd7 Black would have held out a little longer, though the game was lost anyway."
+  },
+  "steps.30.note": {
+    "from": "¡El sacrificio de dama! El caballo tiene que capturarla y, al hacerlo, deja libre la columna d.",
+    "to": "The queen sacrifice! The knight has to take it and, in doing so, leaves the d-file open."
+  },
+  "steps.31.note": {
+    "from": "Es la única jugada legal.",
+    "to": "It is the only legal move."
+  },
+  "steps.32.note": {
+    "from": "Mate con sus dos últimas piezas: la torre da jaque y el alfil la defiende. A las negras les sobran piezas, pero ninguna puede ayudar.",
+    "to": "Mate with his last two pieces: the rook gives check and the bishop defends it. Black has pieces to spare, but none of them can help."
+  }
+}

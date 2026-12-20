@@ -1,0 +1,222 @@
+{
+  "title": {
+    "from": "La Siempreviva",
+    "to": "The Evergreen Game"
+  },
+  "place": {
+    "from": "1852",
+    "to": "1852"
+  },
+  "opening": {
+    "from": "Gambito Evans",
+    "to": "Evans Gambit"
+  },
+  "summary": {
+    "from": "Los dos reyes están en peligro y gana quien llega antes: Anderssen entrega la dama para dar mate justo antes de recibirlo.",
+    "to": "Both kings are in danger and whoever gets there first wins: Anderssen gives up his queen to mate just before he is mated."
+  },
+  "white.name": {
+    "from": "Adolf Anderssen",
+    "to": "Adolf Anderssen"
+  },
+  "black.name": {
+    "from": "Jean Dufresne",
+    "to": "Jean Dufresne"
+  },
+  "steps.0.note": {
+    "from": "Peón al centro. Anderssen juega otra vez con blancas; el rival es Jean Dufresne.",
+    "to": "Pawn to the centre. Anderssen is White once again; his opponent is Jean Dufresne."
+  },
+  "steps.1.note": {
+    "from": "Las negras responden también en el centro.",
+    "to": "Black also answers in the centre."
+  },
+  "steps.2.note": {
+    "from": "Desarrolla el caballo y ataca e5.",
+    "to": "Develops the knight and attacks e5."
+  },
+  "steps.3.note": {
+    "from": "Defienden el peón con otra pieza desarrollada.",
+    "to": "Black defends the pawn while developing a piece."
+  },
+  "steps.4.note": {
+    "from": "El alfil apunta a f7: es la Apertura Italiana.",
+    "to": "The bishop aims at f7: this is the Italian Game."
+  },
+  "steps.5.note": {
+    "from": "Las negras hacen lo mismo y miran a f2.",
+    "to": "Black does the same and eyes f2."
+  },
+  "steps.6.note": {
+    "from": "El Gambito Evans: un peón a cambio de tiempo para abrir el centro.",
+    "to": "The Evans Gambit: a pawn in return for time to open the centre."
+  },
+  "steps.7.note": {
+    "from": "Aceptan el peón.",
+    "to": "Black accepts the pawn."
+  },
+  "steps.8.note": {
+    "from": "Ataca el alfil y prepara d4: ese es el tiempo que ha comprado con el peón.",
+    "to": "Attacks the bishop and prepares d4: that is the time the pawn has bought."
+  },
+  "steps.9.note": {
+    "from": "El alfil se retira y sigue vigilando c3.",
+    "to": "The bishop retreats and keeps an eye on c3."
+  },
+  "steps.10.note": {
+    "from": "Abre el centro mientras el rey negro sigue sin enrocar.",
+    "to": "Opens the centre while the black king has not yet castled."
+  },
+  "steps.11.note": {
+    "from": "Capturan un segundo peón.",
+    "to": "Black takes a second pawn."
+  },
+  "steps.12.note": {
+    "from": "Primero, el rey a salvo. Los peones pueden esperar; el desarrollo, no.",
+    "to": "King safety first. The pawns can wait; development cannot."
+  },
+  "steps.13.note": {
+    "from": "Avanzan el peón para que las blancas no formen un gran centro con cxd4.",
+    "to": "Black pushes the pawn so that White cannot build a big centre with cxd4."
+  },
+  "steps.14.note": {
+    "from": "La dama y el alfil atacan juntos f7.",
+    "to": "The queen and bishop attack f7 together."
+  },
+  "steps.15.note": {
+    "from": "Defienden f7 con la dama.",
+    "to": "Black defends f7 with the queen."
+  },
+  "steps.16.note": {
+    "from": "El peón echa a la dama de f6.",
+    "to": "The pawn chases the queen from f6."
+  },
+  "steps.17.note": {
+    "from": "La dama se aparta sin dejar de defender f7.",
+    "to": "The queen moves away while still defending f7."
+  },
+  "steps.17.variation.name": {
+    "from": "¿Y si 9...Cxe5?",
+    "to": "What about 9...Nxe5?"
+  },
+  "steps.17.variation.note": {
+    "from": "El peón estaba envenenado: la dama da jaque y ataca el alfil de a5, que se pierde.",
+    "to": "The pawn was poisoned: the queen gives check and attacks the a5 bishop, which is lost."
+  },
+  "steps.18.note": {
+    "from": "La torre defiende e5 y ocupa la columna donde está el rey negro.",
+    "to": "The rook defends e5 and takes the file where the black king stands."
+  },
+  "steps.19.note": {
+    "from": "Desarrollan el caballo y ya podrían enrocar.",
+    "to": "Black develops the knight and could now castle."
+  },
+  "steps.20.note": {
+    "from": "El alfil ocupa una larga diagonal que llega hasta e7.",
+    "to": "The bishop takes a long diagonal that reaches all the way to e7."
+  },
+  "steps.21.note": {
+    "from": "Entregan un peón para abrir la columna b a su torre. Con el rey en el centro, era mejor enrocar.",
+    "to": "Black gives a pawn to open the b-file for the rook. With the king in the centre, castling was better."
+  },
+  "steps.22.note": {
+    "from": "Acepta el peón.",
+    "to": "White accepts the pawn."
+  },
+  "steps.23.note": {
+    "from": "La torre sale atacando a la dama.",
+    "to": "The rook comes out attacking the queen."
+  },
+  "steps.24.note": {
+    "from": "La dama se pone a salvo y sigue atacando el alfil de a5.",
+    "to": "The queen gets to safety and keeps attacking the a5 bishop."
+  },
+  "steps.25.note": {
+    "from": "El alfil se retira y vuelve a apuntar a f2.",
+    "to": "The bishop retreats and aims at f2 again."
+  },
+  "steps.26.note": {
+    "from": "Saca la última pieza menor y prepara Ce4.",
+    "to": "Brings out the last minor piece and prepares Ne4."
+  },
+  "steps.27.note": {
+    "from": "Ponen el alfil en la gran diagonal, pero siguen sin enrocar. Era el momento de hacerlo.",
+    "to": "Black puts the bishop on the long diagonal but still has not castled. This was the moment to do it."
+  },
+  "steps.28.note": {
+    "from": "El caballo entra en el ataque: desde aquí mira a d6 y f6, junto al rey.",
+    "to": "The knight joins the attack: from here it eyes d6 and f6, next to the king."
+  },
+  "steps.29.note": {
+    "from": "Tercera jugada de la dama, y mal situada: Anderssen la atacará enseguida. Stockfish prefería 15...d2.",
+    "to": "The queen’s third move, and a poor square: Anderssen will soon attack it. Stockfish preferred 15...d2."
+  },
+  "steps.30.note": {
+    "from": "Recupera un peón y prepara un ataque a la descubierta: si el caballo se aparta, el alfil ataca a la dama.",
+    "to": "Wins a pawn back and sets up a discovered attack: if the knight moves, the bishop attacks the queen."
+  },
+  "steps.31.note": {
+    "from": "La dama esquiva la amenaza y mira hacia el rey blanco.",
+    "to": "The queen avoids the threat and looks towards the white king."
+  },
+  "steps.32.note": {
+    "from": "¡Sacrificio para abrir la columna e! Stockfish prefería la tranquila 17.Cg3, pero Anderssen va a por el rey.",
+    "to": "A sacrifice to open the e-file! Stockfish preferred the quiet 17.Ng3, but Anderssen goes for the king."
+  },
+  "steps.33.note": {
+    "from": "Hay que capturar: el caballo ataca al rey y a la dama a la vez.",
+    "to": "Black has to take: the knight attacks the king and the queen at the same time."
+  },
+  "steps.34.note": {
+    "from": "Con la columna e abierta, la torre, el alfil y el peón atacan el caballo de e7.",
+    "to": "With the e-file open, the rook, bishop and pawn all attack the e7 knight."
+  },
+  "steps.35.note": {
+    "from": "La torre ocupa la columna g: las negras también atacan al rey rival.",
+    "to": "The rook takes the g-file: Black is attacking the enemy king too."
+  },
+  "steps.36.note": {
+    "from": "Trae la última pieza y deja el caballo de f3 como cebo. Es una de las jugadas más famosas del ajedrez.",
+    "to": "Brings in the last piece and leaves the f3 knight as bait. It is one of the most famous moves in chess."
+  },
+  "steps.37.note": {
+    "from": "Muerden el anzuelo y amenazan mate en g2. Pero el ataque blanco llega antes. Mejor era 19...Ad4.",
+    "to": "Black takes the bait and threatens mate on g2. But White’s attack gets there first. 19...Bd4 was better."
+  },
+  "steps.38.note": {
+    "from": "¡Torre por caballo, con jaque! Cada jugada blanca será un jaque: no habrá tiempo para el mate en g2.",
+    "to": "Rook for knight, with check! Every White move will be a check: there will be no time for the mate on g2."
+  },
+  "steps.39.note": {
+    "from": "Permite mate en cuatro. Con 20...Rd8 habrían aguantado más, aunque también perdían.",
+    "to": "This allows mate in four. With 20...Kd8 Black would have lasted longer, though still losing."
+  },
+  "steps.40.note": {
+    "from": "¡También la dama! Obliga al rey a salir.",
+    "to": "The queen as well! It drags the king out."
+  },
+  "steps.41.note": {
+    "from": "Si 21...Rf8, 22.Axe7 es mate.",
+    "to": "If 21...Kf8, 22.Bxe7 is mate."
+  },
+  "steps.42.note": {
+    "from": "Jaque doble: del alfil y de la torre, que queda destapada. No se puede tapar ni capturar: el rey tiene que moverse.",
+    "to": "Double check, from the bishop and the uncovered rook. Blocking or capturing is no use: the king has to move."
+  },
+  "steps.43.note": {
+    "from": "Si 22...Rc6, 23.Ad7 es mate.",
+    "to": "If 22...Kc6, 23.Bd7 is mate."
+  },
+  "steps.44.note": {
+    "from": "Otro jaque, con el alfil defendido por la torre.",
+    "to": "Another check, with the bishop defended by the rook."
+  },
+  "steps.45.note": {
+    "from": "Si 23...Rd8, 24.fxe7 es mate.",
+    "to": "If 23...Kd8, 24.fxe7 is mate."
+  },
+  "steps.46.note": {
+    "from": "Mate con los dos alfiles y un peón. A las negras les faltaba una sola jugada para dar mate en g2.",
+    "to": "Mate with the two bishops and a pawn. Black was just one move away from giving mate on g2."
+  }
+}

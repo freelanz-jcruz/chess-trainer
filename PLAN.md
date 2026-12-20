@@ -406,6 +406,8 @@ Todo acceso envuelto en `try/catch` (modo privado o almacenamiento bloqueado →
 | **8** | **Partida libre contra Stockfish** (petición de jugadores con experiencia). Nueva sección «Jugar» con partidas completas desde la posición inicial; detalle en la sección 12. Por partes: **8a** ✅ partida con niveles, elección de color, reglas completas, abandonar, guardar la partida en curso y exportar PGN; **8b** ✅ revisión al terminar, con la valoración de cada jugada propia y salto a los errores; **8c** ✅ modo entrenamiento (aviso antes de un error grave) y deshacer jugada; quedan fuera, para más adelante, el reloj, las tablas por acuerdo y el historial de partidas; **8d** ✅ explicar por qué una jugada es un error, con reglas propias (sección 12.5). |
 | **9** ✅ | **Idiomas: inglés** (y otros más adelante). Interfaz y contenido traducidos, español en la raíz e inglés en `/en/`, notación con las letras de cada idioma, aviso para cambiar según el navegador y selector en la cabecera y en Ajustes; detalle en la sección 13. |
 
+| **10** | **Partidas famosas comentadas**, con índice por jugador; detalle en la sección 16. **10a** ✅ formato, visor y la partida de la Ópera (Morphy, París 1858), con el tono ya validado. **10b** ✅ la Inmortal y la Siempreviva (Anderssen). Siguiente: más partidas. |
+
 ---
 
 ## 12. Partida libre contra Stockfish (fase 8)
@@ -565,3 +567,18 @@ Lo que permite traducir la app:
 - **Variabilidad del motor:** con poco tiempo, dos análisis pueden discrepar ligeramente; los umbrales están pensados para tolerarlo, y las jugadas del libro nunca dependen del motor (son "correctas" por definición, y el validador garantiza que no son errores).
 - **Respuesta a 1.c4 (Inglesa) y 1.Cf3 (Réti):** *decidido*: el esquema del Gambito de Dama rehusado (sección 2.1).
 - **Línea exacta de la Italiana:** la propuesta hasta 9.h3 se confirmará con el validador antes de cerrarla.
+
+---
+
+## 16. Partidas famosas (fase 10)
+
+Partidas históricas para ver jugada a jugada, con una explicación de cada movimiento, en español e inglés.
+
+- **Páginas:** `/partidas/` (índice agrupado por jugador) y `/partidas/<id>/` (visor); en inglés, `/en/games/…`. Se entra desde el Temario; la barra de navegación no cambia.
+- **Datos:** `content/games/<id>.json` (jugadas en SAN inglesa, nota por jugada, signo opcional `!`, `?`…, flechas y una variante opcional «¿y si…?»), `content/games/players.json` y las traducciones en `content/i18n/<idioma>/games/`. Para añadir una partida: `npm run games -- --new <id> "1.e4 e5 …"`, escribir el JSON con el informe delante, registrarlo en `content/games/index.ts`, traducirlo y pasar `npm run validate`.
+- **Textos propios.** Las jugadas de una partida son hechos y se pueden reproducir; los comentarios de libros y webs tienen derechos y no se copian. Las afirmaciones sobre la posición se comprueban con Stockfish.
+- **Análisis precalculado, en una sola pasada** (unos minutos por partida): guarda la valoración de cada posición en `content/games/analysis/<id>.json` y un informe con las dos mejores jugadas en `tools/.cache/games/<id>.md`, para escribir los comentarios. `npm run games` sin más repite solo las partidas cuyas jugadas han cambiado. El visor no carga el motor: funciona al instante y sin conexión.
+- **Validación:** `npm run validate` comprueba que jugadas y variantes son legales, que cada jugada tiene nota (máx. 170 caracteres), que el resultado cuadra y que el análisis corresponde a la partida.
+- **Tono:** notas breves, una idea por jugada, pensadas para quien empieza; `morphy-opera.json` es el modelo.
+- **Datos dudosos:** la Inmortal pudo acabar antes del mate (lo dice su nota); la Siempreviva va sin lugar, porque no está demostrado que se jugara en Berlín.
+- **Siguientes:** más partidas de Morphy y otros jugadores clásicos.

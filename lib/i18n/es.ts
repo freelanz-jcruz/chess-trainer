@@ -150,6 +150,25 @@ export const es = {
     practiceNow: 'Practicar ahora',
   },
 
+  games: {
+    heading: 'Partidas famosas',
+    intro: 'Partidas históricas para ver jugada a jugada, con una explicación de cada movimiento.',
+    homeText: 'Aprende de los grandes jugadores, jugada a jugada.',
+    description: 'Partidas de ajedrez famosas comentadas jugada a jugada en español, con tablero y valoración de Stockfish.',
+    versus: (white: string, black: string) => `${white} – ${black}`,
+    result: (r: '1-0' | '0-1' | '1/2-1/2'): string => (r === '1-0' ? 'ganan las blancas' : r === '0-1' ? 'ganan las negras' : 'tablas'),
+    start: (summary: string) => `${summary} Pulsa «Siguiente» para empezar.`,
+    // Ventaja en peones para las blancas (+) o las negras (−).
+    evaluation: (pawns: number) => `Stockfish: ${pawns > 0 ? '+' : pawns < 0 ? '−' : ''}${Math.abs(pawns).toFixed(1).replace('.', ',')}`,
+    evaluationHelp: 'Ventaja en peones: con + van mejor las blancas y con −, las negras.',
+    mateIn: (white: boolean, n: number) => `Stockfish: mate de las ${white ? 'blancas' : 'negras'} en ${n}`,
+    checkmate: 'Jaque mate',
+    backToGame: 'Volver a la partida',
+    moves: 'Jugadas de la partida',
+    otherGames: 'Ver más partidas',
+    seenAll: (result: string) => `Fin de la partida: ${result}.`,
+  },
+
   puzzles: {
     skippedLeft: (n: number) =>
       n === 1

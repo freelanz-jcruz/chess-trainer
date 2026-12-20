@@ -1,14 +1,14 @@
 /**
  * Crea o completa los ficheros de frases de un idioma: npm run i18n:template -- <idioma>
  *
- * Escribe content/i18n/<idioma>/curriculum.json, lessons/<id>.json y openings/<id>.json con todos los
+ * Escribe content/i18n/<idioma>/curriculum.json, lessons/<id>.json, openings/<id>.json, games/<id>.json y players.json con todos los
  * textos del original ({ ruta: { from, to } }). Las traducciones que ya hubiera se conservan; las frases
  * nuevas llegan con `to` vacío (se muestran en español hasta traducirlas). Después hay que registrar
  * los ficheros en content/i18n/index.ts y pasar `npm run validate`. Ver lib/content/translations.ts.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { curriculum, lessons, openings } from '../lib/content/load';
+import { curriculum, famousGames, gamePlayers, lessons, openings } from '../lib/content/load';
 import { textEntries, type Phrases } from '../lib/content/translations';
 import { DEFAULT_LOCALE, LOCALES } from '../lib/i18n';
 
@@ -43,5 +43,7 @@ function write(rel: string, source: unknown) {
 write('curriculum.json', curriculum);
 for (const l of lessons) write(join('lessons', `${l.id}.json`), l);
 for (const o of openings) write(join('openings', `${o.id}.json`), o);
+for (const { game } of famousGames) write(join('games', `${game.id}.json`), game);
+write('players.json', gamePlayers);
 console.log(`content/i18n/${locale}: ${created} fichero(s) nuevo(s), ${added} frase(s) añadida(s) para traducir.`);
 console.log('Recuerda registrarlos en content/i18n/index.ts.');

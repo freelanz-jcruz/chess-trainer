@@ -12,13 +12,15 @@ export type Route =
   | { name: 'opening'; id: string }
   | { name: 'practice'; id: string }
   | { name: 'puzzles'; id: string }
+  | { name: 'games' }
+  | { name: 'game'; id: string }
   | { name: 'review' }
   | { name: 'play' }
   | { name: 'progress' }
   | { name: 'info' }
   | { name: 'credits' };
 
-type Segments = Record<'lessons' | 'openings' | 'practice' | 'puzzles' | 'review' | 'play' | 'progress' | 'info' | 'credits', string>;
+type Segments = Record<'lessons' | 'openings' | 'practice' | 'puzzles' | 'games' | 'review' | 'play' | 'progress' | 'info' | 'credits', string>;
 
 const SEGMENTS: Record<Locale, Segments> = {
   es: {
@@ -26,6 +28,7 @@ const SEGMENTS: Record<Locale, Segments> = {
     openings: 'aperturas',
     practice: 'practica',
     puzzles: 'ejercicios',
+    games: 'partidas',
     review: 'repaso',
     play: 'jugar',
     progress: 'progreso',
@@ -37,6 +40,7 @@ const SEGMENTS: Record<Locale, Segments> = {
     openings: 'openings',
     practice: 'practice',
     puzzles: 'puzzles',
+    games: 'games',
     review: 'review',
     play: 'play',
     progress: 'progress',
@@ -63,6 +67,9 @@ export function routeHref(locale: Locale, route: Route): string {
       return `${p}/${s.openings}/${route.id}/${s.practice}/`;
     case 'puzzles':
       return `${p}/${s.puzzles}/${route.id}/`;
+    case 'game':
+      return `${p}/${s.games}/${route.id}/`;
+    case 'games':
     case 'review':
     case 'play':
     case 'progress':
@@ -85,8 +92,9 @@ export function parseRoute(path: string): { locale: Locale; route: Route } | nul
   else if (a === s.openings && b && !c) route = { name: 'opening', id: b };
   else if (a === s.openings && b && c === s.practice) route = { name: 'practice', id: b };
   else if (a === s.puzzles && b && !c) route = { name: 'puzzles', id: b };
+  else if (a === s.games && b && !c) route = { name: 'game', id: b };
   else if (!b) {
-    const name = (['review', 'play', 'progress', 'info', 'credits'] as const).find((n) => s[n] === a);
+    const name = (['games', 'review', 'play', 'progress', 'info', 'credits'] as const).find((n) => s[n] === a);
     if (name) route = { name };
   }
   return route && { locale, route };
@@ -94,7 +102,8 @@ export function parseRoute(path: string): { locale: Locale; route: Route } | nul
 
 /** Sección de la barra de navegación a la que pertenece una página. */
 export function navSection(route: Route): 'home' | 'review' | 'puzzles' | 'play' | 'progress' | null {
-  if (route.name === 'home' || route.name === 'lesson' || route.name === 'opening' || route.name === 'practice') return 'home';
+  if (route.name === 'home' || route.name === 'lesson' || route.name === 'opening' || route.name === 'practice' || route.name === 'games' || route.name === 'game')
+    return 'home';
   if (route.name === 'review' || route.name === 'puzzles' || route.name === 'play' || route.name === 'progress') return route.name;
   return null;
 }

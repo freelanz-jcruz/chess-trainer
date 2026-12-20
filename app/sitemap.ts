@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { lessons, openings, puzzleSets } from '@/lib/content/load';
+import { famousGames, lessons, openings, puzzleSets } from '@/lib/content/load';
 import { LOCALES } from '@/lib/i18n';
 import { routeHref, type Route } from '@/lib/i18n/routes';
 import { absoluteUrl, languageAlternates } from '@/lib/site';
@@ -17,6 +17,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...lessons.map((l): [Route, number] => [{ name: 'lesson', id: l.id }, 0.7]),
     ...openings.map((o): [Route, number] => [{ name: 'opening', id: o.id }, 0.7]),
     ...puzzleSets.map((s): [Route, number] => [{ name: 'puzzles', id: s.id }, 0.6]),
+    [{ name: 'games' }, 0.7],
+    ...famousGames.map(({ game }): [Route, number] => [{ name: 'game', id: game.id }, 0.7]),
     [{ name: 'play' }, 0.6],
     [{ name: 'credits' }, 0.3],
   ];

@@ -142,6 +142,24 @@ export const en: Messages = {
     practiceNow: 'Practise now',
   },
 
+  games: {
+    heading: 'Famous games',
+    intro: 'Historic games to follow move by move, with an explanation of every move.',
+    homeText: 'Learn from the great players, move by move.',
+    description: 'Famous chess games annotated move by move, with a board and Stockfish evaluations.',
+    versus: (white: string, black: string) => `${white} – ${black}`,
+    result: (r: '1-0' | '0-1' | '1/2-1/2'): string => (r === '1-0' ? 'White wins' : r === '0-1' ? 'Black wins' : 'draw'),
+    start: (summary: string) => `${summary} Press “Next” to begin.`,
+    evaluation: (pawns: number) => `Stockfish: ${pawns > 0 ? '+' : pawns < 0 ? '−' : ''}${Math.abs(pawns).toFixed(1)}`,
+    evaluationHelp: 'Advantage in pawns: + means White is better, − means Black is.',
+    mateIn: (white: boolean, n: number) => `Stockfish: ${white ? 'White' : 'Black'} mates in ${n}`,
+    checkmate: 'Checkmate',
+    backToGame: 'Back to the game',
+    moves: 'Moves of the game',
+    otherGames: 'See more games',
+    seenAll: (result: string) => `End of the game: ${result}.`,
+  },
+
   puzzles: {
     skippedLeft: (n: number) =>
       n === 1

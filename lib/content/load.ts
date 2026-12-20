@@ -11,6 +11,12 @@ import fegatello from '@/content/openings/fegatello.json';
 import legal from '@/content/openings/legal.json';
 import {
   curriculumSchema,
+  famousGameSchema,
+  gameAnalysisSchema,
+  gamePlayersSchema,
+  type FamousGame,
+  type GameAnalysis,
+  type GamePlayer,
   lessonFileSchema,
   type LessonFile,
   openingSchema,
@@ -20,6 +26,8 @@ import {
   type Puzzle,
 } from './schemas';
 
+import { GAME_FILES } from '@/content/games';
+import playersJson from '@/content/games/players.json';
 import { LESSON_FILES } from '@/content/lessons';
 import { CONTENT_TRANSLATIONS } from '@/content/i18n';
 import { DEFAULT_LOCALE, getMessages, type Locale } from '@/lib/i18n';
@@ -35,6 +43,13 @@ export const openings: Opening[] = OPENING_FILES.map((o) => openingSchema.parse(
 export const puzzles: Puzzle[] = puzzleFileSchema.parse(puzzleJson).puzzles;
 
 export const lessons: LessonFile[] = LESSON_FILES.map((l) => lessonFileSchema.parse(l));
+
+/** Partidas famosas comentadas, con su análisis, y los jugadores del índice. */
+export const famousGames: { game: FamousGame; analysis: GameAnalysis }[] = GAME_FILES.map((f) => ({
+  game: famousGameSchema.parse(f.game),
+  analysis: gameAnalysisSchema.parse(f.analysis),
+}));
+export const gamePlayers: GamePlayer[] = gamePlayersSchema.parse(playersJson);
 
 export function getLesson(id: string): LessonFile | undefined {
   return lessons.find((l) => l.id === id);
@@ -104,4 +119,20 @@ export function lessonIn(lesson: LessonFile, locale: Locale): LessonFile {
 /** Una apertura en `locale`. */
 export function openingIn(opening: Opening, locale: Locale): Opening {
   return applyPhrases(opening, CONTENT_TRANSLATIONS[locale]?.openings?.[opening.id]);
+}
+
+/** Una partida famosa en `locale`. */
+export function famousGameIn(game: FamousGame, locale: Locale): FamousGame {
+  return applyPhrases(game, CONTENT_TRANSLATIONS[locale]?.games?.[game.id]);
+}
+
+/** Índice de partidas por jugador en `locale`: solo jugadores con alguna partida, sus partidas por año. */
+export function gamesByPlayerIn(locale: Locale): { player: GamePlayer; games: FamousGame[] }[] {
+  const games = famousGames.map((f) => famousGameIn(f.game, locale));
+  return applyPhrases(gamePlayers, CONTENT_TRANSLATIONS[locale]?.players)
+    .map((player) => ({
+      player,
+      games: games.filter((g) => g.white.player === player.id || g.black.player === player.id).sort((a, b) => a.year - b.year),
+    }))
+    .filter((p) => p.games.length);
 }

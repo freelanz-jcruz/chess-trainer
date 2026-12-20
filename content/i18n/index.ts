@@ -28,6 +28,10 @@ import enOFegatello from './en/openings/fegatello.json';
 import enOGambitoDamaRehusado from './en/openings/gambito-dama-rehusado.json';
 import enOItalianaTranquila from './en/openings/italiana-tranquila.json';
 import enOLegal from './en/openings/legal.json';
+import enGAnderssenInmortal from './en/games/anderssen-inmortal.json';
+import enGAnderssenSiempreviva from './en/games/anderssen-siempreviva.json';
+import enGMorphyOpera from './en/games/morphy-opera.json';
+import enPlayers from './en/players.json';
 
 /**
  * Registro de traducciones del contenido por idioma (ver lib/content/translations.ts). El español no
@@ -67,5 +71,11 @@ export const CONTENT_TRANSLATIONS: Partial<Record<Locale, ContentTranslations>> 
       'italiana-tranquila': enOItalianaTranquila,
       'legal': enOLegal,
     },
+    games: {
+      'anderssen-inmortal': enGAnderssenInmortal,
+      'anderssen-siempreviva': enGAnderssenSiempreviva,
+      'morphy-opera': enGMorphyOpera,
+    },
+    players: enPlayers,
   },
 };
