@@ -1,0 +1,620 @@
+{
+  "id": "karpov-unzicker",
+  "title": "La anaconda",
+  "white": {
+    "name": "Anatoli Kárpov",
+    "player": "karpov"
+  },
+  "black": {
+    "name": "Wolfgang Unzicker"
+  },
+  "place": "Niza, 1974",
+  "year": 1974,
+  "result": "1-0",
+  "eco": "C98",
+  "opening": "Apertura Española",
+  "summary": "Kárpov no sacrifica nada: quita casillas al rival, una a una, hasta que no le queda ninguna jugada útil. Una lección sobre el espacio.",
+  "steps": [
+    {
+      "san": "e4",
+      "note": "Peón al centro. Kárpov, con 23 años, juega en el primer tablero de la Unión Soviética en la Olimpiada."
+    },
+    {
+      "san": "e5",
+      "note": "El gran maestro alemán Unzicker responde igual."
+    },
+    {
+      "san": "Nf3",
+      "note": "Desarrolla y ataca e5.",
+      "arrows": [
+        [
+          "f3",
+          "e5"
+        ]
+      ]
+    },
+    {
+      "san": "Nc6",
+      "note": "Lo defiende.",
+      "arrows": [
+        [
+          "c6",
+          "e5"
+        ]
+      ]
+    },
+    {
+      "san": "Bb5",
+      "note": "La Apertura Española: presiona al defensor de e5.",
+      "arrows": [
+        [
+          "b5",
+          "c6"
+        ]
+      ]
+    },
+    {
+      "san": "a6",
+      "note": "Pregunta al alfil qué quiere hacer.",
+      "arrows": [
+        [
+          "a6",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "san": "Ba4",
+      "note": "Se retira y mantiene la presión."
+    },
+    {
+      "san": "Nf6",
+      "note": "Desarrollan y atacan e4.",
+      "arrows": [
+        [
+          "f6",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "O-O",
+      "note": "Primero, el rey a salvo."
+    },
+    {
+      "san": "Be7",
+      "note": "Preparan su enroque."
+    },
+    {
+      "san": "Re1",
+      "note": "La torre defiende e4.",
+      "arrows": [
+        [
+          "e1",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "b5",
+      "note": "Ahora sí echan al alfil.",
+      "arrows": [
+        [
+          "b5",
+          "a4"
+        ]
+      ]
+    },
+    {
+      "san": "Bb3",
+      "note": "El alfil mira a f7.",
+      "arrows": [
+        [
+          "b3",
+          "f7"
+        ]
+      ]
+    },
+    {
+      "san": "d6",
+      "note": "Aseguran e5 y abren paso al alfil de c8."
+    },
+    {
+      "san": "c3",
+      "note": "Prepara d4 y guarda una casilla para el alfil."
+    },
+    {
+      "san": "O-O",
+      "note": "Las negras enrocan."
+    },
+    {
+      "san": "h3",
+      "note": "Evita que un alfil en g4 clave el caballo.",
+      "arrows": [
+        [
+          "c8",
+          "g4"
+        ]
+      ]
+    },
+    {
+      "san": "Na5",
+      "note": "Atacan el alfil y dejan avanzar el peón de c.",
+      "arrows": [
+        [
+          "a5",
+          "b3"
+        ]
+      ]
+    },
+    {
+      "san": "Bc2",
+      "note": "Kárpov conserva el alfil."
+    },
+    {
+      "san": "c5",
+      "note": "Ganan espacio en el flanco de dama."
+    },
+    {
+      "san": "d4",
+      "note": "Las blancas completan su centro."
+    },
+    {
+      "san": "Qc7",
+      "note": "Apoyan e5.",
+      "arrows": [
+        [
+          "c7",
+          "e5"
+        ]
+      ]
+    },
+    {
+      "san": "Nbd2",
+      "note": "El caballo emprende un viaje clásico: f1 y luego g3.",
+      "arrows": [
+        [
+          "d2",
+          "f1"
+        ],
+        [
+          "f1",
+          "g3"
+        ]
+      ]
+    },
+    {
+      "san": "Nc6",
+      "note": "Vuelven a presionar d4.",
+      "arrows": [
+        [
+          "c6",
+          "d4"
+        ]
+      ]
+    },
+    {
+      "san": "d5",
+      "note": "Cierra el centro. Con el centro cerrado, manda quien tiene más espacio: las blancas.",
+      "arrows": [
+        [
+          "d5",
+          "c6"
+        ]
+      ]
+    },
+    {
+      "san": "Nd8",
+      "note": "El caballo se retira. Le costará encontrar un buen sitio."
+    },
+    {
+      "san": "a4",
+      "note": "Abre la lucha por la columna a.",
+      "arrows": [
+        [
+          "a4",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "san": "Rb8",
+      "note": "Defienden b5, pero dejan la columna a."
+    },
+    {
+      "san": "axb5",
+      "note": "Abre la columna."
+    },
+    {
+      "san": "axb5",
+      "note": "Recapturan. La única columna abierta del tablero será la clave.",
+      "arrows": [
+        [
+          "a1",
+          "a8"
+        ]
+      ]
+    },
+    {
+      "san": "b4",
+      "note": "Frena los peones negros y quita casillas al caballo."
+    },
+    {
+      "san": "Nb7",
+      "note": "Otra casilla incómoda. Desde aquí apenas tiene salidas."
+    },
+    {
+      "san": "Nf1",
+      "note": "Sigue su camino hacia g3."
+    },
+    {
+      "san": "Bd7",
+      "note": "Conectan las torres."
+    },
+    {
+      "san": "Be3",
+      "note": "Desarrolla y presiona c5.",
+      "arrows": [
+        [
+          "e3",
+          "c5"
+        ]
+      ]
+    },
+    {
+      "san": "Ra8",
+      "note": "Vuelven a disputar la columna a.",
+      "arrows": [
+        [
+          "a8",
+          "a1"
+        ]
+      ]
+    },
+    {
+      "san": "Qd2",
+      "note": "Conecta las torres."
+    },
+    {
+      "san": "Rfc8",
+      "note": "La otra torre apoya el flanco de dama."
+    },
+    {
+      "san": "Bd3",
+      "note": "Presiona b5.",
+      "arrows": [
+        [
+          "d3",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "san": "g6",
+      "note": "Controlan f5, para que no entre el caballo."
+    },
+    {
+      "san": "Ng3",
+      "note": "El caballo llega a su puesto."
+    },
+    {
+      "san": "Bf8",
+      "note": "Recolocan el alfil."
+    },
+    {
+      "san": "Ra2",
+      "note": "Prepara doblar las torres en la columna a."
+    },
+    {
+      "san": "c4",
+      "note": "Cierran también este flanco. Las negras casi no tienen rupturas."
+    },
+    {
+      "san": "Bb1",
+      "note": "El alfil se retira sin prisa."
+    },
+    {
+      "san": "Qd8",
+      "note": "Apoyan la torre de a8 para cambiarlas todas.",
+      "arrows": [
+        [
+          "d8",
+          "a8"
+        ]
+      ]
+    },
+    {
+      "san": "Ba7",
+      "mark": "!!",
+      "note": "La jugada famosa. El alfil tapa la columna: las negras no pueden cambiar torres y Kárpov dobla las suyas detrás.",
+      "arrows": [
+        [
+          "a2",
+          "a7"
+        ]
+      ]
+    },
+    {
+      "san": "Ne8",
+      "note": "Buscan la casilla c7."
+    },
+    {
+      "san": "Bc2",
+      "note": "Deja paso a la torre de e1.",
+      "arrows": [
+        [
+          "e1",
+          "a1"
+        ]
+      ]
+    },
+    {
+      "san": "Nc7",
+      "note": "Defienden la torre de a8.",
+      "arrows": [
+        [
+          "c7",
+          "a8"
+        ]
+      ]
+    },
+    {
+      "san": "Rea1",
+      "note": "Torres dobladas. En cuanto el alfil se aparte, atacarán.",
+      "arrows": [
+        [
+          "a1",
+          "a7"
+        ]
+      ]
+    },
+    {
+      "san": "Qe7",
+      "note": "Las negras esperan: apenas pueden hacer otra cosa."
+    },
+    {
+      "san": "Bb1",
+      "note": "Kárpov tampoco corre. Su rival no puede hacerle daño."
+    },
+    {
+      "san": "Be8",
+      "note": "Hacen sitio a las piezas de atrás."
+    },
+    {
+      "san": "Ne2",
+      "note": "Prepara el avance f4."
+    },
+    {
+      "san": "Nd8",
+      "note": "El caballo vuelve a d8."
+    },
+    {
+      "san": "Nh2",
+      "note": "Despeja el camino del peón de f.",
+      "arrows": [
+        [
+          "f2",
+          "f4"
+        ]
+      ]
+    },
+    {
+      "san": "Bg7",
+      "note": "El alfil vigila el centro."
+    },
+    {
+      "san": "f4",
+      "note": "Segundo frente. Con las negras atadas en un lado, Kárpov abre el otro.",
+      "arrows": [
+        [
+          "f4",
+          "e5"
+        ]
+      ]
+    },
+    {
+      "san": "f6",
+      "mark": "?!",
+      "note": "Refuerzan e5 y encierran su propio alfil."
+    },
+    {
+      "san": "f5",
+      "note": "Más espacio. Las piezas negras ya se estorban unas a otras."
+    },
+    {
+      "san": "g5",
+      "mark": "?",
+      "note": "Cierran otra vez, pero las casillas blancas h5 y g6 quedan sin peones que las cuiden. Era mejor 31...Cf7.",
+      "arrows": [
+        [
+          "h5",
+          "g6"
+        ]
+      ]
+    },
+    {
+      "san": "Bc2",
+      "note": "El alfil va a h5, pasando por d1.",
+      "arrows": [
+        [
+          "c2",
+          "d1"
+        ],
+        [
+          "d1",
+          "h5"
+        ]
+      ]
+    },
+    {
+      "san": "Bf7",
+      "note": "Cuidan esas casillas con el alfil."
+    },
+    {
+      "san": "Ng3",
+      "note": "Otra pieza que apunta a h5.",
+      "arrows": [
+        [
+          "g3",
+          "h5"
+        ]
+      ]
+    },
+    {
+      "san": "Nb7",
+      "note": "Ida y vuelta: no hay nada mejor."
+    },
+    {
+      "san": "Bd1",
+      "note": "Un paso más hacia h5.",
+      "arrows": [
+        [
+          "d1",
+          "h5"
+        ]
+      ]
+    },
+    {
+      "san": "h6",
+      "note": "Protegen g5."
+    },
+    {
+      "san": "Bh5",
+      "note": "Quiere cambiar el único defensor de las casillas blancas.",
+      "arrows": [
+        [
+          "h5",
+          "f7"
+        ]
+      ]
+    },
+    {
+      "san": "Qe8",
+      "note": "Defienden el alfil otra vez."
+    },
+    {
+      "san": "Qd1",
+      "note": "La dama también se dirige hacia h5.",
+      "arrows": [
+        [
+          "d1",
+          "h5"
+        ]
+      ]
+    },
+    {
+      "san": "Nd8",
+      "note": "Más defensas en f7.",
+      "arrows": [
+        [
+          "d8",
+          "f7"
+        ]
+      ]
+    },
+    {
+      "san": "Ra3",
+      "note": "Kárpov mejora cada pieza antes de actuar."
+    },
+    {
+      "san": "Kf8",
+      "note": "El rey no sabe dónde ponerse."
+    },
+    {
+      "san": "R1a2",
+      "note": "Protege las torres y sigue esperando."
+    },
+    {
+      "san": "Kg8",
+      "note": "Las negras solo pueden ir y volver."
+    },
+    {
+      "san": "Ng4",
+      "note": "El caballo busca la mejor ruta.",
+      "arrows": [
+        [
+          "g4",
+          "h6"
+        ]
+      ]
+    },
+    {
+      "san": "Kf8",
+      "note": "Esperan de nuevo."
+    },
+    {
+      "san": "Ne3",
+      "note": "Retrocede y despeja el camino de la dama hacia h5.",
+      "arrows": [
+        [
+          "d1",
+          "h5"
+        ]
+      ]
+    },
+    {
+      "san": "Kg8",
+      "note": "Sin jugadas útiles."
+    },
+    {
+      "san": "Bxf7+",
+      "note": "Llega el momento: cambia al defensor de las casillas blancas."
+    },
+    {
+      "san": "Nxf7",
+      "note": "Recapturan con el caballo."
+    },
+    {
+      "san": "Qh5",
+      "note": "La dama entra por el hueco.",
+      "arrows": [
+        [
+          "h5",
+          "g6"
+        ]
+      ]
+    },
+    {
+      "san": "Nd8",
+      "note": "Abren la diagonal de su dama y ofrecen el cambio.",
+      "arrows": [
+        [
+          "e8",
+          "h5"
+        ]
+      ]
+    },
+    {
+      "san": "Qg6",
+      "note": "Dentro del campo negro. Si cambian damas, el peón blanco que llega a g6 ahoga todavía más al rey.",
+      "arrows": [
+        [
+          "g6",
+          "g7"
+        ],
+        [
+          "g6",
+          "h6"
+        ]
+      ]
+    },
+    {
+      "san": "Kf8",
+      "note": "El rey se aparta."
+    },
+    {
+      "san": "Nh5",
+      "note": "Unzicker se rinde con el material igualado. No ha perdido ni un peón: se ha quedado sin jugadas.",
+      "arrows": [
+        [
+          "h5",
+          "g7"
+        ],
+        [
+          "h5",
+          "f6"
+        ]
+      ]
+    }
+  ]
+}

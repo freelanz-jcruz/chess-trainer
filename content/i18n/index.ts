@@ -36,6 +36,10 @@ import enGBotvinnikTal from './en/games/botvinnik-tal.json';
 import enGLaskerThomas from './en/games/lasker-thomas.json';
 import enGRetiTartakower from './en/games/reti-tartakower.json';
 import enGRotlewiRubinstein from './en/games/rotlewi-rubinstein.json';
+import enGSpasskyBronstein from './en/games/spassky-bronstein.json';
+import enGByrneFischer from './en/games/byrne-fischer.json';
+import enGKarpovUnzicker from './en/games/karpov-unzicker.json';
+import enGKasparovTopalov from './en/games/kasparov-topalov.json';
 import enGMorphyOpera from './en/games/morphy-opera.json';
 import enPlayers from './en/players.json';
 
@@ -86,6 +90,10 @@ export const CONTENT_TRANSLATIONS: Partial<Record<Locale, ContentTranslations>> 
       'lasker-thomas': enGLaskerThomas,
       'reti-tartakower': enGRetiTartakower,
       'rotlewi-rubinstein': enGRotlewiRubinstein,
+      'spassky-bronstein': enGSpasskyBronstein,
+      'byrne-fischer': enGByrneFischer,
+      'karpov-unzicker': enGKarpovUnzicker,
+      'kasparov-topalov': enGKasparovTopalov,
       'morphy-opera': enGMorphyOpera,
     },
     players: enPlayers,

@@ -1,0 +1,366 @@
+{
+  "id": "spassky-bronstein",
+  "title": "La partida de James Bond",
+  "white": {
+    "name": "Borís Spassky",
+    "player": "spassky"
+  },
+  "black": {
+    "name": "David Bronstein"
+  },
+  "place": "Leningrado, 1960",
+  "year": 1960,
+  "result": "1-0",
+  "eco": "C36",
+  "opening": "Gambito de Rey",
+  "summary": "Spassky deja que le coman una torre para lanzar sus caballos contra el rey. El cine copió esta partida al comienzo de «Desde Rusia con amor».",
+  "steps": [
+    {
+      "san": "e4",
+      "note": "Peón al centro. El joven Spassky lleva las blancas contra uno de los jugadores más creativos de su época."
+    },
+    {
+      "san": "e5",
+      "note": "Las negras responden igual."
+    },
+    {
+      "san": "f4",
+      "note": "El Gambito de Rey: ofrece un peón para abrir la columna f. Es valiente, porque también debilita al propio rey.",
+      "arrows": [
+        [
+          "f4",
+          "e5"
+        ]
+      ]
+    },
+    {
+      "san": "exf4",
+      "note": "Aceptan el peón."
+    },
+    {
+      "san": "Nf3",
+      "note": "Desarrolla y evita el jaque de la dama en h4.",
+      "arrows": [
+        [
+          "d8",
+          "h4"
+        ]
+      ]
+    },
+    {
+      "san": "d5",
+      "note": "Devuelven un peón para sacar las piezas deprisa."
+    },
+    {
+      "san": "exd5",
+      "note": "Captura y abre el centro."
+    },
+    {
+      "san": "Bd6",
+      "note": "El alfil defiende el peón de f4.",
+      "arrows": [
+        [
+          "d6",
+          "f4"
+        ]
+      ]
+    },
+    {
+      "san": "Nc3",
+      "note": "Desarrolla y defiende d5.",
+      "arrows": [
+        [
+          "c3",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "Ne7",
+      "note": "El caballo mira a d5 y prepara el enroque.",
+      "arrows": [
+        [
+          "e7",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "d4",
+      "note": "Más centro, y camino libre para el alfil de c1."
+    },
+    {
+      "san": "O-O",
+      "note": "Las negras ponen el rey a salvo."
+    },
+    {
+      "san": "Bd3",
+      "note": "El alfil apunta a h7, junto al rey negro.",
+      "arrows": [
+        [
+          "d3",
+          "h7"
+        ]
+      ]
+    },
+    {
+      "san": "Nd7",
+      "note": "Otra pieza en juego. Este caballo quiere ir a f6."
+    },
+    {
+      "san": "O-O",
+      "note": "Enroque, y la torre se coloca en la columna f."
+    },
+    {
+      "san": "h6",
+      "mark": "?!",
+      "note": "Un paso lento. Era mejor 8...Cf6, que desarrolla y pelea por d5."
+    },
+    {
+      "san": "Ne4",
+      "note": "El caballo va al centro y ataca el alfil de d6.",
+      "arrows": [
+        [
+          "e4",
+          "d6"
+        ]
+      ]
+    },
+    {
+      "san": "Nxd5",
+      "note": "Recuperan el peón."
+    },
+    {
+      "san": "c4",
+      "note": "Echa al caballo y gana espacio.",
+      "arrows": [
+        [
+          "c4",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "Ne3",
+      "note": "El caballo salta a e3 y ataca a la vez la dama y la torre.",
+      "arrows": [
+        [
+          "e3",
+          "d1"
+        ],
+        [
+          "e3",
+          "f1"
+        ]
+      ]
+    },
+    {
+      "san": "Bxe3",
+      "note": "No queda otra que cambiarlo."
+    },
+    {
+      "san": "fxe3",
+      "note": "Queda un peón negro muy adelantado. Parece una molestia, pero también está solo."
+    },
+    {
+      "san": "c5",
+      "note": "Echa al alfil de su buena diagonal.",
+      "arrows": [
+        [
+          "c5",
+          "d6"
+        ]
+      ]
+    },
+    {
+      "san": "Be7",
+      "note": "El alfil se retira."
+    },
+    {
+      "san": "Bc2",
+      "note": "Deja sitio a la dama en d3. Alfil y dama juntos van a apuntar a h7.",
+      "arrows": [
+        [
+          "c2",
+          "h7"
+        ]
+      ]
+    },
+    {
+      "san": "Re8",
+      "mark": "?!",
+      "note": "La torre deja sola la casilla f7. Era mejor 13...Cf6, para defender h7.",
+      "arrows": [
+        [
+          "f1",
+          "f7"
+        ]
+      ]
+    },
+    {
+      "san": "Qd3",
+      "note": "Batería preparada: hay que contar con Dh7+.",
+      "arrows": [
+        [
+          "d3",
+          "h7"
+        ]
+      ]
+    },
+    {
+      "san": "e2",
+      "mark": "?!",
+      "note": "El peón ataca la torre, pero con esto las negras pierden un tiempo que necesitan para defenderse.",
+      "arrows": [
+        [
+          "e2",
+          "f1"
+        ]
+      ]
+    },
+    {
+      "san": "Nd6",
+      "mark": "!?",
+      "note": "¡Spassky deja la torre en el aire! No era lo más exacto, bastaba con 15.Dxe2, pero plantea un problema enorme.",
+      "arrows": [
+        [
+          "d3",
+          "h7"
+        ],
+        [
+          "d6",
+          "f7"
+        ]
+      ]
+    },
+    {
+      "san": "Nf8",
+      "mark": "??",
+      "note": "Defiende h7 y descuida f7. Con 15...Axd6 16.Dh7+ Rf8 las negras seguían vivas.",
+      "arrows": [
+        [
+          "f8",
+          "h7"
+        ]
+      ]
+    },
+    {
+      "san": "Nxf7",
+      "mark": "!",
+      "note": "El caballo entra en f7 y ataca la dama. El rey no puede comérselo.",
+      "arrows": [
+        [
+          "f7",
+          "d8"
+        ]
+      ]
+    },
+    {
+      "san": "exf1=Q+",
+      "note": "Capturan la torre con jaque. Veamos qué pasaba al comer el caballo.",
+      "variation": {
+        "name": "¿Y si 16...Rxf7?",
+        "moves": [
+          "Kxf7",
+          "Ne5+",
+          "Kg8",
+          "Qh7+",
+          "Nxh7",
+          "Bb3+",
+          "Kh8",
+          "Ng6#"
+        ],
+        "note": "Las blancas entregan la dama y dan mate con un caballo y un alfil."
+      }
+    },
+    {
+      "san": "Rxf1",
+      "note": "Recaptura, y la otra torre llega a la columna f.",
+      "arrows": [
+        [
+          "f1",
+          "f7"
+        ]
+      ]
+    },
+    {
+      "san": "Bf5",
+      "note": "Entregan un alfil para frenar el ataque por un momento."
+    },
+    {
+      "san": "Qxf5",
+      "note": "La dama lo captura sin problemas."
+    },
+    {
+      "san": "Qd7",
+      "note": "Ofrecen el cambio de damas: con menos piezas, el ataque sería menos peligroso.",
+      "arrows": [
+        [
+          "d7",
+          "f5"
+        ]
+      ]
+    },
+    {
+      "san": "Qf4",
+      "note": "Spassky no cambia. Cuando atacas, conviene conservar la dama."
+    },
+    {
+      "san": "Bf6",
+      "note": "Tapan la columna f."
+    },
+    {
+      "san": "N3e5",
+      "note": "El segundo caballo llega al ataque y toca la dama.",
+      "arrows": [
+        [
+          "e5",
+          "d7"
+        ]
+      ]
+    },
+    {
+      "san": "Qe7",
+      "note": "La dama se aparta."
+    },
+    {
+      "san": "Bb3",
+      "note": "El alfil toma la diagonal del rey. En cuanto se mueva el caballo de f7, habrá jaque.",
+      "arrows": [
+        [
+          "b3",
+          "g8"
+        ]
+      ]
+    },
+    {
+      "san": "Bxe5",
+      "note": "Eliminan uno de los caballos."
+    },
+    {
+      "san": "Nxe5+",
+      "note": "El otro recaptura y descubre el jaque del alfil.",
+      "arrows": [
+        [
+          "b3",
+          "g8"
+        ]
+      ]
+    },
+    {
+      "san": "Kh7",
+      "note": "El rey se esconde en la esquina."
+    },
+    {
+      "san": "Qe4+",
+      "mark": "!",
+      "note": "Bronstein se rinde. Si 23...g6, 24.Tf7+ gana la dama. Y si 23...Rh8, 24.Txf8+ lleva al mate.",
+      "arrows": [
+        [
+          "e4",
+          "h7"
+        ]
+      ]
+    }
+  ]
+}

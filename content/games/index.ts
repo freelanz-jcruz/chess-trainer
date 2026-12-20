@@ -16,6 +16,14 @@ import alekhineNimzowitsch from './alekhine-nimzowitsch.json';
 import alekhineNimzowitschAnalysis from './analysis/alekhine-nimzowitsch.json';
 import botvinnikTal from './botvinnik-tal.json';
 import botvinnikTalAnalysis from './analysis/botvinnik-tal.json';
+import spasskyBronstein from './spassky-bronstein.json';
+import spasskyBronsteinAnalysis from './analysis/spassky-bronstein.json';
+import byrneFischer from './byrne-fischer.json';
+import byrneFischerAnalysis from './analysis/byrne-fischer.json';
+import karpovUnzicker from './karpov-unzicker.json';
+import karpovUnzickerAnalysis from './analysis/karpov-unzicker.json';
+import kasparovTopalov from './kasparov-topalov.json';
+import kasparovTopalovAnalysis from './analysis/kasparov-topalov.json';
 
 /**
  * Registro de partidas famosas. Para añadir una: analizarla con `npm run games -- --new <id> "<PGN>"`,
@@ -32,4 +40,8 @@ export const GAME_FILES: { game: unknown; analysis: unknown }[] = [
   { game: bernsteinCapablanca, analysis: bernsteinCapablancaAnalysis },
   { game: alekhineNimzowitsch, analysis: alekhineNimzowitschAnalysis },
   { game: botvinnikTal, analysis: botvinnikTalAnalysis },
+  { game: spasskyBronstein, analysis: spasskyBronsteinAnalysis },
+  { game: byrneFischer, analysis: byrneFischerAnalysis },
+  { game: karpovUnzicker, analysis: karpovUnzickerAnalysis },
+  { game: kasparovTopalov, analysis: kasparovTopalovAnalysis },
 ];

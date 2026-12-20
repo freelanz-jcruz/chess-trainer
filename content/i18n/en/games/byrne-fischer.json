@@ -1,0 +1,370 @@
+{
+  "title": {
+    "from": "La partida del siglo",
+    "to": "The Game of the Century"
+  },
+  "place": {
+    "from": "Nueva York, 1956",
+    "to": "New York, 1956"
+  },
+  "opening": {
+    "from": "Defensa Grünfeld",
+    "to": "Grünfeld Defence"
+  },
+  "summary": {
+    "from": "Un chico de 13 años entrega la dama a un maestro y lo caza con las demás piezas. Una de las partidas más famosas de todos los tiempos.",
+    "to": "A 13-year-old boy gives up his queen to a master and hunts him down with the other pieces. One of the most famous games of all time."
+  },
+  "white.name": {
+    "from": "Donald Byrne",
+    "to": "Donald Byrne"
+  },
+  "black.name": {
+    "from": "Bobby Fischer",
+    "to": "Bobby Fischer"
+  },
+  "steps.0.note": {
+    "from": "Las blancas empiezan con un caballo. El maestro Donald Byrne se enfrenta a un chico de 13 años: Bobby Fischer.",
+    "to": "White starts with a knight. The master Donald Byrne is facing a 13-year-old boy: Bobby Fischer."
+  },
+  "steps.1.note": {
+    "from": "Fischer también saca un caballo y espera.",
+    "to": "Fischer brings out a knight too and waits."
+  },
+  "steps.2.note": {
+    "from": "Gana espacio y vigila d5.",
+    "to": "Gains space and watches d5."
+  },
+  "steps.3.note": {
+    "from": "Prepara el alfil en g7, desde donde mirará todo el centro.",
+    "to": "Prepares the bishop for g7, where it will look across the whole centre."
+  },
+  "steps.4.note": {
+    "from": "Otra pieza hacia el centro.",
+    "to": "Another piece towards the centre."
+  },
+  "steps.5.note": {
+    "from": "El alfil ocupa la gran diagonal. Será decisivo al final.",
+    "to": "The bishop takes the long diagonal. It will be decisive in the end."
+  },
+  "steps.6.note": {
+    "from": "Las blancas toman el centro.",
+    "to": "White takes the centre."
+  },
+  "steps.7.note": {
+    "from": "El rey negro ya está a salvo. El blanco tardará demasiado.",
+    "to": "The black king is already safe. The white one will take too long."
+  },
+  "steps.8.note": {
+    "from": "Desarrolla el alfil antes de mover el peón de e.",
+    "to": "Develops the bishop before moving the e-pawn."
+  },
+  "steps.9.note": {
+    "from": "Golpe en el centro: es la Defensa Grünfeld.",
+    "to": "A strike in the centre: this is the Grünfeld Defence."
+  },
+  "steps.10.note": {
+    "from": "La dama presiona d5, pero sale pronto y se la podrá molestar.",
+    "to": "The queen puts pressure on d5, but she is out early and can be harassed."
+  },
+  "steps.11.note": {
+    "from": "Cambia el peón para atraer la dama.",
+    "to": "Trades the pawn to draw the queen out."
+  },
+  "steps.12.note": {
+    "from": "La dama recaptura y queda en el centro del tablero.",
+    "to": "The queen recaptures and ends up in the middle of the board."
+  },
+  "steps.13.note": {
+    "from": "Cubre d5 y b5.",
+    "to": "Covers d5 and b5."
+  },
+  "steps.14.note": {
+    "from": "Centro perfecto de peones. Pero el rey blanco sigue sin enrocar.",
+    "to": "A perfect pawn centre. But the white king has still not castled."
+  },
+  "steps.15.note": {
+    "from": "El caballo se dirige a b6 para atacar la dama.",
+    "to": "The knight is on its way to b6 to attack the queen."
+  },
+  "steps.16.note": {
+    "from": "La torre apoya d4. Aún faltan por salir el alfil de f1 y el rey.",
+    "to": "The rook supports d4. The f1 bishop and the king have yet to move."
+  },
+  "steps.17.note": {
+    "from": "Primer ataque a la dama.",
+    "to": "The first attack on the queen."
+  },
+  "steps.18.note": {
+    "from": "La dama se adelanta todavía más.",
+    "to": "The queen steps even further forward."
+  },
+  "steps.19.note": {
+    "from": "Ataca el caballo que defiende d4.",
+    "to": "Attacks the knight that defends d4."
+  },
+  "steps.20.note": {
+    "from": "Mueve dos veces la misma pieza con el rey en el centro. Había que jugar 11.Ae2 y enrocar.",
+    "to": "Moves the same piece twice with the king in the centre. White had to play 11.Be2 and castle."
+  },
+  "steps.21.note": {
+    "from": "Primera sorpresa. Ataca la dama y ofrece el caballo, que parece gratis.",
+    "to": "The first surprise. It attacks the queen and offers the knight, which seems to be free."
+  },
+  "steps.22.note": {
+    "from": "Byrne se aparta. Había visto la idea.",
+    "to": "Byrne steps aside. He had seen the idea."
+  },
+  "steps.22.variation.name": {
+    "from": "¿Y si 12.Cxa4?",
+    "to": "What about 12.Nxa4?"
+  },
+  "steps.22.variation.note": {
+    "from": "El caballo ataca a la vez la dama de c5 y el alfil de g5. Las negras recuperan la pieza con ventaja.",
+    "to": "The knight attacks the c5 queen and the g5 bishop at once. Black wins the piece back with an advantage."
+  },
+  "steps.23.note": {
+    "from": "Elimina el caballo que defendía e4.",
+    "to": "Removes the knight that defended e4."
+  },
+  "steps.24.note": {
+    "from": "Recaptura.",
+    "to": "Recaptures."
+  },
+  "steps.25.note": {
+    "from": "Gana el peón del centro y ataca el alfil de g5. El rey blanco sigue sin enrocar.",
+    "to": "Wins the centre pawn and attacks the g5 bishop. The white king has still not castled."
+  },
+  "steps.26.note": {
+    "from": "Ataca a la vez la dama y la torre.",
+    "to": "Attacks the queen and the rook at the same time."
+  },
+  "steps.27.note": {
+    "from": "La dama se aparta. A Fischer no le preocupa perder la torre por el alfil: el rey blanco vale más.",
+    "to": "The queen moves away. Fischer does not mind losing rook for bishop: the white king matters more."
+  },
+  "steps.28.note": {
+    "from": "Byrne no captura la torre y trata de enrocar por fin.",
+    "to": "Byrne does not take the rook and tries to castle at last."
+  },
+  "steps.29.note": {
+    "from": "Otro peón. Si 16.Dxc3, 16...Tfe8 clava el alfil de e7 contra el rey.",
+    "to": "Another pawn. On 16.Qxc3, 16...Rfe8 pins the e7 bishop to the king."
+  },
+  "steps.30.note": {
+    "from": "Ataca la dama y protege la suya. Parece que Byrne sale del apuro.",
+    "to": "Attacks the queen and shields his own. Byrne seems to be getting out of trouble."
+  },
+  "steps.31.note": {
+    "from": "Jaque: se acabó el enroque.",
+    "to": "Check: no more castling."
+  },
+  "steps.32.note": {
+    "from": "El rey se aparta y encierra su propia torre de h1.",
+    "to": "The king steps aside and shuts in its own h1 rook."
+  },
+  "steps.33.note": {
+    "from": "La jugada de la partida. Fischer deja que le coman la dama y ataca el alfil de c4.",
+    "to": "The move of the game. Fischer lets his queen be taken and attacks the c4 bishop."
+  },
+  "steps.34.note": {
+    "from": "Acepta la dama. La otra captura acababa todavía peor.",
+    "to": "He takes the queen. The other capture ended even worse."
+  },
+  "steps.34.variation.name": {
+    "from": "¿Y si 18.Axe6?",
+    "to": "What about 18.Bxe6?"
+  },
+  "steps.34.variation.note": {
+    "from": "El «mate de la coz»: el caballo remata a un rey encerrado por sus propias piezas.",
+    "to": "Smothered mate: the knight finishes off a king boxed in by its own pieces."
+  },
+  "steps.35.note": {
+    "from": "Empieza el «molino»: jaque, captura y jaque otra vez.",
+    "to": "The “windmill” begins: check, capture and check again."
+  },
+  "steps.36.note": {
+    "from": "Única casilla.",
+    "to": "The only square."
+  },
+  "steps.37.note": {
+    "from": "Jaque de caballo.",
+    "to": "Knight check."
+  },
+  "steps.38.note": {
+    "from": "El rey vuelve.",
+    "to": "The king goes back."
+  },
+  "steps.39.note": {
+    "from": "El caballo captura y descubre el jaque del alfil.",
+    "to": "The knight captures and uncovers the bishop’s check."
+  },
+  "steps.40.note": {
+    "from": "Otra vez la única.",
+    "to": "Once more the only move."
+  },
+  "steps.41.note": {
+    "from": "Y vuelta a empezar.",
+    "to": "And round we go again."
+  },
+  "steps.42.note": {
+    "from": "El rey no tiene más que dos casillas.",
+    "to": "The king has just two squares."
+  },
+  "steps.43.note": {
+    "from": "El caballo se va con jaque y apunta a la torre de d1.",
+    "to": "The knight leaves with check and aims at the d1 rook."
+  },
+  "steps.44.note": {
+    "from": "El molino ha terminado.",
+    "to": "The windmill is over."
+  },
+  "steps.45.note": {
+    "from": "Ahora captura el alfil y abre la torre de a8 contra la dama.",
+    "to": "Now he takes the bishop and opens the a8 rook onto the queen."
+  },
+  "steps.46.note": {
+    "from": "La dama escapa y ataca el alfil de c4 y el caballo.",
+    "to": "The queen escapes and hits the c4 bishop and the knight."
+  },
+  "steps.47.note": {
+    "from": "Defiende el alfil y ataca la dama. Todas las piezas negras se protegen entre sí.",
+    "to": "Defends the bishop and attacks the queen. All the black pieces protect one another."
+  },
+  "steps.48.note": {
+    "from": "La dama se come un peón.",
+    "to": "The queen grabs a pawn."
+  },
+  "steps.49.note": {
+    "from": "Y Fischer, la torre. Tiene torre, dos alfiles y un peón por la dama: más que suficiente.",
+    "to": "And Fischer, the rook. He has a rook, two bishops and a pawn for the queen: more than enough."
+  },
+  "steps.50.note": {
+    "from": "Abre una salida para el rey. La torre de h1 sigue encerrada.",
+    "to": "Opens an exit for the king. The h1 rook is still shut in."
+  },
+  "steps.51.note": {
+    "from": "Otro peón, y la torre entra en la segunda fila.",
+    "to": "Another pawn, and the rook reaches the second rank."
+  },
+  "steps.52.note": {
+    "from": "Por fin libera la torre.",
+    "to": "At last the rook is freed."
+  },
+  "steps.53.note": {
+    "from": "Cae un peón más.",
+    "to": "One more pawn falls."
+  },
+  "steps.54.note": {
+    "from": "Ofrece el cambio de torres para aliviar el ataque.",
+    "to": "Offers a rook trade to relieve the attack."
+  },
+  "steps.55.note": {
+    "from": "Fischer acepta: aún le queda otra.",
+    "to": "Fischer accepts: he still has another."
+  },
+  "steps.56.note": {
+    "from": "Un jaque antes de recapturar.",
+    "to": "A check before recapturing."
+  },
+  "steps.57.note": {
+    "from": "El alfil tapa.",
+    "to": "The bishop blocks."
+  },
+  "steps.58.note": {
+    "from": "Ahora sí, recupera la torre.",
+    "to": "Now he takes the rook back."
+  },
+  "steps.59.note": {
+    "from": "El alfil apunta a g2, junto al rey.",
+    "to": "The bishop points at g2, next to the king."
+  },
+  "steps.60.note": {
+    "from": "Tapa la diagonal.",
+    "to": "Blocks the diagonal."
+  },
+  "steps.61.note": {
+    "from": "El caballo vuelve al centro del ataque. Con la dama sola, Byrne no puede con cuatro piezas.",
+    "to": "The knight returns to the heart of the attack. Alone, Byrne’s queen cannot cope with four pieces."
+  },
+  "steps.62.note": {
+    "from": "Busca algún peón.",
+    "to": "Looks for a pawn to take."
+  },
+  "steps.63.note": {
+    "from": "Lo avanza, protegido por el de c6.",
+    "to": "It advances, protected by the c6 pawn."
+  },
+  "steps.64.note": {
+    "from": "Intenta crear algo en el otro lado.",
+    "to": "Tries to create something on the other side."
+  },
+  "steps.65.note": {
+    "from": "Lo frena en seco.",
+    "to": "Stops it dead."
+  },
+  "steps.66.note": {
+    "from": "El caballo deja la defensa del rey.",
+    "to": "The knight leaves the king’s defence."
+  },
+  "steps.67.note": {
+    "from": "El rey desclava el alfil de f8, que entra en el ataque.",
+    "to": "The king unpins the f8 bishop, which joins the attack."
+  },
+  "steps.68.note": {
+    "from": "El rey intenta huir, pero va al encuentro del mate.",
+    "to": "The king tries to flee, but walks into the mate."
+  },
+  "steps.69.note": {
+    "from": "Comienza la cacería final.",
+    "to": "The final hunt begins."
+  },
+  "steps.70.note": {
+    "from": "Hacia el centro.",
+    "to": "Towards the centre."
+  },
+  "steps.71.note": {
+    "from": "Jaque.",
+    "to": "Check."
+  },
+  "steps.72.note": {
+    "from": "Sigue corriendo.",
+    "to": "Keeps running."
+  },
+  "steps.73.note": {
+    "from": "Otro jaque.",
+    "to": "Another check."
+  },
+  "steps.74.note": {
+    "from": "Un paso más.",
+    "to": "One more step."
+  },
+  "steps.75.note": {
+    "from": "Los dos alfiles cortan las salidas.",
+    "to": "The two bishops cut off the exits."
+  },
+  "steps.76.note": {
+    "from": "Queda muy poco espacio.",
+    "to": "There is very little room left."
+  },
+  "steps.77.note": {
+    "from": "El caballo se suma.",
+    "to": "The knight joins in."
+  },
+  "steps.78.note": {
+    "from": "El rey ha cruzado todo el tablero.",
+    "to": "The king has crossed the whole board."
+  },
+  "steps.79.note": {
+    "from": "Lo obliga a volver.",
+    "to": "Forces it back."
+  },
+  "steps.80.note": {
+    "from": "No hay otra casilla.",
+    "to": "There is no other square."
+  },
+  "steps.81.note": {
+    "from": "Mate. La dama blanca lo mira desde b8, sin poder ayudar. Cuatro piezas unidas valen más que una dama sola.",
+    "to": "Checkmate. The white queen looks on from b8, unable to help. Four pieces working together beat a lone queen."
+  }
+}

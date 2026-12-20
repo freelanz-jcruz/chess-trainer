@@ -1,0 +1,214 @@
+{
+  "title": {
+    "from": "La partida de James Bond",
+    "to": "The James Bond Game"
+  },
+  "place": {
+    "from": "Leningrado, 1960",
+    "to": "Leningrad, 1960"
+  },
+  "opening": {
+    "from": "Gambito de Rey",
+    "to": "King’s Gambit"
+  },
+  "summary": {
+    "from": "Spassky deja que le coman una torre para lanzar sus caballos contra el rey. El cine copió esta partida al comienzo de «Desde Rusia con amor».",
+    "to": "Spassky lets a rook be taken so that his knights can go for the king. The cinema borrowed this game for the start of “From Russia with Love”."
+  },
+  "white.name": {
+    "from": "Borís Spassky",
+    "to": "Boris Spassky"
+  },
+  "black.name": {
+    "from": "David Bronstein",
+    "to": "David Bronstein"
+  },
+  "steps.0.note": {
+    "from": "Peón al centro. El joven Spassky lleva las blancas contra uno de los jugadores más creativos de su época.",
+    "to": "Pawn to the centre. The young Spassky has White against one of the most creative players of his day."
+  },
+  "steps.1.note": {
+    "from": "Las negras responden igual.",
+    "to": "Black replies in kind."
+  },
+  "steps.2.note": {
+    "from": "El Gambito de Rey: ofrece un peón para abrir la columna f. Es valiente, porque también debilita al propio rey.",
+    "to": "The King’s Gambit: it offers a pawn to open the f-file. It is brave, because it also weakens White’s own king."
+  },
+  "steps.3.note": {
+    "from": "Aceptan el peón.",
+    "to": "Black takes the pawn."
+  },
+  "steps.4.note": {
+    "from": "Desarrolla y evita el jaque de la dama en h4.",
+    "to": "Develops and prevents the queen check on h4."
+  },
+  "steps.5.note": {
+    "from": "Devuelven un peón para sacar las piezas deprisa.",
+    "to": "Black gives a pawn back to bring the pieces out fast."
+  },
+  "steps.6.note": {
+    "from": "Captura y abre el centro.",
+    "to": "Captures and opens the centre."
+  },
+  "steps.7.note": {
+    "from": "El alfil defiende el peón de f4.",
+    "to": "The bishop defends the f4 pawn."
+  },
+  "steps.8.note": {
+    "from": "Desarrolla y defiende d5.",
+    "to": "Develops and defends d5."
+  },
+  "steps.9.note": {
+    "from": "El caballo mira a d5 y prepara el enroque.",
+    "to": "The knight eyes d5 and gets ready for castling."
+  },
+  "steps.10.note": {
+    "from": "Más centro, y camino libre para el alfil de c1.",
+    "to": "More of the centre, and a clear path for the c1 bishop."
+  },
+  "steps.11.note": {
+    "from": "Las negras ponen el rey a salvo.",
+    "to": "Black brings the king to safety."
+  },
+  "steps.12.note": {
+    "from": "El alfil apunta a h7, junto al rey negro.",
+    "to": "The bishop points at h7, next to the black king."
+  },
+  "steps.13.note": {
+    "from": "Otra pieza en juego. Este caballo quiere ir a f6.",
+    "to": "Another piece joins in. This knight wants to go to f6."
+  },
+  "steps.14.note": {
+    "from": "Enroque, y la torre se coloca en la columna f.",
+    "to": "White castles, and the rook takes its place on the f-file."
+  },
+  "steps.15.note": {
+    "from": "Un paso lento. Era mejor 8...Cf6, que desarrolla y pelea por d5.",
+    "to": "A slow step. Better was 8...Nf6, which develops and fights for d5."
+  },
+  "steps.16.note": {
+    "from": "El caballo va al centro y ataca el alfil de d6.",
+    "to": "The knight heads for the centre and attacks the d6 bishop."
+  },
+  "steps.17.note": {
+    "from": "Recuperan el peón.",
+    "to": "Black wins the pawn back."
+  },
+  "steps.18.note": {
+    "from": "Echa al caballo y gana espacio.",
+    "to": "Chases the knight away and gains space."
+  },
+  "steps.19.note": {
+    "from": "El caballo salta a e3 y ataca a la vez la dama y la torre.",
+    "to": "The knight jumps to e3 and attacks the queen and the rook at once."
+  },
+  "steps.20.note": {
+    "from": "No queda otra que cambiarlo.",
+    "to": "White has to trade it off."
+  },
+  "steps.21.note": {
+    "from": "Queda un peón negro muy adelantado. Parece una molestia, pero también está solo.",
+    "to": "This leaves a black pawn far up the board. It looks annoying, but it is also on its own."
+  },
+  "steps.22.note": {
+    "from": "Echa al alfil de su buena diagonal.",
+    "to": "Drives the bishop off its good diagonal."
+  },
+  "steps.23.note": {
+    "from": "El alfil se retira.",
+    "to": "The bishop retreats."
+  },
+  "steps.24.note": {
+    "from": "Deja sitio a la dama en d3. Alfil y dama juntos van a apuntar a h7.",
+    "to": "Makes room for the queen on d3. Bishop and queen together will aim at h7."
+  },
+  "steps.25.note": {
+    "from": "La torre deja sola la casilla f7. Era mejor 13...Cf6, para defender h7.",
+    "to": "The rook leaves the f7 square on its own. Better was 13...Nf6, to defend h7."
+  },
+  "steps.26.note": {
+    "from": "Batería preparada: hay que contar con Dh7+.",
+    "to": "The battery is ready: Qh7+ is now in the air."
+  },
+  "steps.27.note": {
+    "from": "El peón ataca la torre, pero con esto las negras pierden un tiempo que necesitan para defenderse.",
+    "to": "The pawn attacks the rook, but it costs Black time that is needed for defence."
+  },
+  "steps.28.note": {
+    "from": "¡Spassky deja la torre en el aire! No era lo más exacto, bastaba con 15.Dxe2, pero plantea un problema enorme.",
+    "to": "Spassky leaves the rook hanging! It was not the most accurate, as 15.Qxe2 was enough, but it sets a huge problem."
+  },
+  "steps.29.note": {
+    "from": "Defiende h7 y descuida f7. Con 15...Axd6 16.Dh7+ Rf8 las negras seguían vivas.",
+    "to": "It covers h7 and neglects f7. With 15...Bxd6 16.Qh7+ Kf8 Black was still alive."
+  },
+  "steps.30.note": {
+    "from": "El caballo entra en f7 y ataca la dama. El rey no puede comérselo.",
+    "to": "The knight crashes in on f7 and attacks the queen. The king cannot take it."
+  },
+  "steps.31.note": {
+    "from": "Capturan la torre con jaque. Veamos qué pasaba al comer el caballo.",
+    "to": "Black takes the rook with check. Let’s see what happened if the knight was taken."
+  },
+  "steps.31.variation.name": {
+    "from": "¿Y si 16...Rxf7?",
+    "to": "What about 16...Kxf7?"
+  },
+  "steps.31.variation.note": {
+    "from": "Las blancas entregan la dama y dan mate con un caballo y un alfil.",
+    "to": "White gives up the queen and mates with a knight and a bishop."
+  },
+  "steps.32.note": {
+    "from": "Recaptura, y la otra torre llega a la columna f.",
+    "to": "Recaptures, and the other rook reaches the f-file."
+  },
+  "steps.33.note": {
+    "from": "Entregan un alfil para frenar el ataque por un momento.",
+    "to": "Black gives up a bishop to hold back the attack for a moment."
+  },
+  "steps.34.note": {
+    "from": "La dama lo captura sin problemas.",
+    "to": "The queen takes it without any trouble."
+  },
+  "steps.35.note": {
+    "from": "Ofrecen el cambio de damas: con menos piezas, el ataque sería menos peligroso.",
+    "to": "Black offers a queen trade: with fewer pieces, the attack would be less dangerous."
+  },
+  "steps.36.note": {
+    "from": "Spassky no cambia. Cuando atacas, conviene conservar la dama.",
+    "to": "Spassky says no. When you are attacking, it pays to keep your queen."
+  },
+  "steps.37.note": {
+    "from": "Tapan la columna f.",
+    "to": "Black blocks the f-file."
+  },
+  "steps.38.note": {
+    "from": "El segundo caballo llega al ataque y toca la dama.",
+    "to": "The second knight joins the attack and hits the queen."
+  },
+  "steps.39.note": {
+    "from": "La dama se aparta.",
+    "to": "The queen steps aside."
+  },
+  "steps.40.note": {
+    "from": "El alfil toma la diagonal del rey. En cuanto se mueva el caballo de f7, habrá jaque.",
+    "to": "The bishop takes the king’s diagonal. As soon as the f7 knight moves, it will be check."
+  },
+  "steps.41.note": {
+    "from": "Eliminan uno de los caballos.",
+    "to": "Black removes one of the knights."
+  },
+  "steps.42.note": {
+    "from": "El otro recaptura y descubre el jaque del alfil.",
+    "to": "The other one recaptures and uncovers the bishop’s check."
+  },
+  "steps.43.note": {
+    "from": "El rey se esconde en la esquina.",
+    "to": "The king hides near the corner."
+  },
+  "steps.44.note": {
+    "from": "Bronstein se rinde. Si 23...g6, 24.Tf7+ gana la dama. Y si 23...Rh8, 24.Txf8+ lleva al mate.",
+    "to": "Bronstein resigns. On 23...g6, 24.Rf7+ wins the queen. And on 23...Kh8, 24.Rxf8+ leads to mate."
+  }
+}

@@ -1,0 +1,660 @@
+{
+  "id": "kasparov-topalov",
+  "title": "La Inmortal de Kaspárov",
+  "white": {
+    "name": "Garri Kaspárov",
+    "player": "kasparov"
+  },
+  "black": {
+    "name": "Veselin Topalov"
+  },
+  "place": "Wijk aan Zee, 1999",
+  "year": 1999,
+  "result": "1-0",
+  "eco": "B07",
+  "opening": "Defensa Pirc",
+  "summary": "Kaspárov entrega una torre, ofrece la otra y persigue al rey negro de una punta a otra del tablero. Para muchos, la mejor partida de la historia.",
+  "steps": [
+    {
+      "san": "e4",
+      "note": "Peón al centro. Kaspárov, campeón del mundo, lleva las blancas."
+    },
+    {
+      "san": "d6",
+      "note": "Una respuesta modesta. Las negras dejan el centro para atacarlo después."
+    },
+    {
+      "san": "d4",
+      "note": "Las blancas lo ocupan con dos peones."
+    },
+    {
+      "san": "Nf6",
+      "note": "Atacan e4.",
+      "arrows": [
+        [
+          "f6",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "Nc3",
+      "note": "Lo defiende y desarrolla.",
+      "arrows": [
+        [
+          "c3",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "g6",
+      "note": "El alfil irá a g7: es la Defensa Pirc."
+    },
+    {
+      "san": "Be3",
+      "note": "Desarrolla y prepara la dama en d2."
+    },
+    {
+      "san": "Bg7",
+      "note": "El alfil mira al centro por la gran diagonal."
+    },
+    {
+      "san": "Qd2",
+      "note": "Dama y alfil apuntan a h6, para cambiar el alfil de g7.",
+      "arrows": [
+        [
+          "d2",
+          "h6"
+        ]
+      ]
+    },
+    {
+      "san": "c6",
+      "note": "Preparan el avance de los peones del flanco de dama."
+    },
+    {
+      "san": "f3",
+      "note": "Sujeta e4.",
+      "arrows": [
+        [
+          "f3",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "b5",
+      "note": "Ganan espacio donde las blancas piensan enrocar."
+    },
+    {
+      "san": "Nge2",
+      "note": "Desarrolla el último caballo."
+    },
+    {
+      "san": "Nbd7",
+      "note": "También las negras."
+    },
+    {
+      "san": "Bh6",
+      "note": "Ofrece el cambio de alfiles.",
+      "arrows": [
+        [
+          "h6",
+          "g7"
+        ]
+      ]
+    },
+    {
+      "san": "Bxh6",
+      "note": "Lo aceptan."
+    },
+    {
+      "san": "Qxh6",
+      "note": "La dama en h6 impide el enroque corto.",
+      "arrows": [
+        [
+          "h6",
+          "g7"
+        ]
+      ]
+    },
+    {
+      "san": "Bb7",
+      "note": "El alfil a la otra gran diagonal."
+    },
+    {
+      "san": "a3",
+      "note": "Frena el avance b4."
+    },
+    {
+      "san": "e5",
+      "note": "Golpe en el centro.",
+      "arrows": [
+        [
+          "e5",
+          "d4"
+        ]
+      ]
+    },
+    {
+      "san": "O-O-O",
+      "note": "Enroque largo: la torre llega a la columna d."
+    },
+    {
+      "san": "Qe7",
+      "note": "Dejan libre la octava fila para enrocar."
+    },
+    {
+      "san": "Kb1",
+      "note": "Una medida de seguridad, y deja c1 al caballo."
+    },
+    {
+      "san": "a6",
+      "note": "Protegen b5.",
+      "arrows": [
+        [
+          "a6",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "san": "Nc1",
+      "note": "Este caballo va hacia b3 y a5. ¡Será importante!",
+      "arrows": [
+        [
+          "c1",
+          "b3"
+        ],
+        [
+          "b3",
+          "a5"
+        ]
+      ]
+    },
+    {
+      "san": "O-O-O",
+      "note": "Las negras enrocan largo también."
+    },
+    {
+      "san": "Nb3",
+      "note": "Siguiente parada: a5.",
+      "arrows": [
+        [
+          "b3",
+          "a5"
+        ]
+      ]
+    },
+    {
+      "san": "exd4",
+      "note": "Cambian peones para abrir el juego."
+    },
+    {
+      "san": "Rxd4",
+      "note": "Recaptura con la torre."
+    },
+    {
+      "san": "c5",
+      "note": "Atacan la torre y ganan espacio.",
+      "arrows": [
+        [
+          "c5",
+          "d4"
+        ]
+      ]
+    },
+    {
+      "san": "Rd1",
+      "note": "La torre vuelve."
+    },
+    {
+      "san": "Nb6",
+      "note": "Quieren jugar d5.",
+      "arrows": [
+        [
+          "d6",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "g3",
+      "note": "Prepara el alfil en h3, con vistas al rey."
+    },
+    {
+      "san": "Kb8",
+      "note": "El rey sale de esa diagonal."
+    },
+    {
+      "san": "Na5",
+      "note": "El caballo molesta al rey y ataca el alfil.",
+      "arrows": [
+        [
+          "a5",
+          "b7"
+        ]
+      ]
+    },
+    {
+      "san": "Ba8",
+      "note": "El alfil se esconde en la esquina."
+    },
+    {
+      "san": "Bh3",
+      "note": "El alfil controla d7 y c8.",
+      "arrows": [
+        [
+          "h3",
+          "c8"
+        ]
+      ]
+    },
+    {
+      "san": "d5",
+      "note": "Topalov rompe en el centro.",
+      "arrows": [
+        [
+          "d5",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "Qf4+",
+      "note": "La dama vuelve al juego con jaque.",
+      "arrows": [
+        [
+          "f4",
+          "b8"
+        ]
+      ]
+    },
+    {
+      "san": "Ka7",
+      "note": "El rey se aparta. Mira qué cerca está el caballo de a5."
+    },
+    {
+      "san": "Rhe1",
+      "note": "La última pieza entra en juego, frente a la dama negra.",
+      "arrows": [
+        [
+          "e1",
+          "e7"
+        ]
+      ]
+    },
+    {
+      "san": "d4",
+      "note": "Atacan el caballo. Parece que las negras toman el mando.",
+      "arrows": [
+        [
+          "d4",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "Nd5",
+      "note": "En lugar de retirarse, ataca. Ofrece un peón para abrir la columna e.",
+      "arrows": [
+        [
+          "d5",
+          "e7"
+        ]
+      ]
+    },
+    {
+      "san": "Nbxd5",
+      "note": "Lo capturan."
+    },
+    {
+      "san": "exd5",
+      "note": "La torre de e1 ataca la dama.",
+      "arrows": [
+        [
+          "e1",
+          "e7"
+        ]
+      ]
+    },
+    {
+      "san": "Qd6",
+      "note": "La dama se aparta y propone el cambio. Todo parece en orden.",
+      "arrows": [
+        [
+          "d6",
+          "f4"
+        ]
+      ]
+    },
+    {
+      "san": "Rxd4",
+      "mark": "!!",
+      "note": "¡Una torre entera! Kaspárov calculó una persecución larguísima.",
+      "arrows": [
+        [
+          "f4",
+          "d4"
+        ]
+      ]
+    },
+    {
+      "san": "cxd4",
+      "mark": "?",
+      "note": "Topalov la acepta. Con 24...Rb6 la partida seguía igualada, pero nadie la recordaría."
+    },
+    {
+      "san": "Re7+",
+      "mark": "!!",
+      "note": "Y la segunda torre. Tampoco se puede tocar.",
+      "arrows": [
+        [
+          "e7",
+          "a7"
+        ]
+      ]
+    },
+    {
+      "san": "Kb6",
+      "note": "El rey sale a campo abierto. Comerse la torre era mate.",
+      "variation": {
+        "name": "¿Y si 25...Dxe7?",
+        "moves": [
+          "Qxe7",
+          "Qxd4+",
+          "Kb8",
+          "Qb6+",
+          "Bb7",
+          "Nc6+",
+          "Ka8",
+          "Qa7#"
+        ],
+        "note": "La dama y el caballo dan mate en la esquina."
+      }
+    },
+    {
+      "san": "Qxd4+",
+      "note": "Jaque. El caballo de a5 queda ofrecido.",
+      "arrows": [
+        [
+          "d4",
+          "b6"
+        ]
+      ]
+    },
+    {
+      "san": "Kxa5",
+      "note": "El rey lo captura. Es el camino que le han preparado."
+    },
+    {
+      "san": "b4+",
+      "note": "El peón lo empuja hacia delante.",
+      "arrows": [
+        [
+          "b4",
+          "a5"
+        ]
+      ]
+    },
+    {
+      "san": "Ka4",
+      "note": "Única casilla."
+    },
+    {
+      "san": "Qc3",
+      "note": "Amenaza mate en b3.",
+      "arrows": [
+        [
+          "c3",
+          "b3"
+        ]
+      ]
+    },
+    {
+      "san": "Qxd5",
+      "note": "La dama protege b3.",
+      "arrows": [
+        [
+          "d5",
+          "b3"
+        ]
+      ]
+    },
+    {
+      "san": "Ra7",
+      "mark": "!",
+      "note": "Nueva amenaza: Txa6 mate.",
+      "arrows": [
+        [
+          "a7",
+          "a6"
+        ]
+      ]
+    },
+    {
+      "san": "Bb7",
+      "note": "El alfil defiende a6.",
+      "arrows": [
+        [
+          "b7",
+          "a6"
+        ]
+      ]
+    },
+    {
+      "san": "Rxb7",
+      "note": "Lo captura. Si 30...Dxb7, 31.Db3 es mate.",
+      "arrows": [
+        [
+          "c3",
+          "b3"
+        ]
+      ]
+    },
+    {
+      "san": "Qc4",
+      "note": "Ofrecen el cambio de damas.",
+      "arrows": [
+        [
+          "c4",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "Qxf6",
+      "note": "Evita el cambio, gana un caballo y amenaza mate en a6.",
+      "arrows": [
+        [
+          "f6",
+          "a6"
+        ]
+      ]
+    },
+    {
+      "san": "Kxa3",
+      "note": "El rey escapa hacia delante."
+    },
+    {
+      "san": "Qxa6+",
+      "note": "La persecución sigue.",
+      "arrows": [
+        [
+          "a6",
+          "a3"
+        ]
+      ]
+    },
+    {
+      "san": "Kxb4",
+      "note": "El rey se come otro peón."
+    },
+    {
+      "san": "c3+",
+      "mark": "!",
+      "note": "Entrega otro más para llevarlo a su propio campo.",
+      "arrows": [
+        [
+          "c3",
+          "b4"
+        ]
+      ]
+    },
+    {
+      "san": "Kxc3",
+      "note": "El rey negro cruza el tablero."
+    },
+    {
+      "san": "Qa1+",
+      "note": "La dama llega a la esquina para atacar por detrás.",
+      "arrows": [
+        [
+          "a1",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "Kd2",
+      "note": "Sigue huyendo."
+    },
+    {
+      "san": "Qb2+",
+      "note": "Otro jaque.",
+      "arrows": [
+        [
+          "b2",
+          "d2"
+        ]
+      ]
+    },
+    {
+      "san": "Kd1",
+      "note": "¡El rey negro está en la primera fila de las blancas!"
+    },
+    {
+      "san": "Bf1",
+      "mark": "!!",
+      "note": "El golpe final. Ataca la dama, que no puede comerse el alfil.",
+      "arrows": [
+        [
+          "f1",
+          "c4"
+        ]
+      ]
+    },
+    {
+      "san": "Rd2",
+      "note": "La única defensa. La otra captura perdía al momento.",
+      "variation": {
+        "name": "¿Y si 36...Dxf1?",
+        "moves": [
+          "Qxf1",
+          "Qc2+",
+          "Ke1",
+          "Re7+",
+          "Qe2",
+          "Qxe2#"
+        ],
+        "note": "La dama y la torre dan mate."
+      }
+    },
+    {
+      "san": "Rd7",
+      "mark": "!!",
+      "note": "Otra torre ofrecida: aparta a la de d2 de la defensa.",
+      "arrows": [
+        [
+          "d7",
+          "d2"
+        ]
+      ],
+      "variation": {
+        "name": "¿Y si 37.Axc4?",
+        "moves": [
+          "Bxc4",
+          "Rxb2+",
+          "Kxb2",
+          "bxc4"
+        ],
+        "note": "Las negras devuelven la dama y el final es de tablas."
+      }
+    },
+    {
+      "san": "Rxd7",
+      "note": "Aceptan."
+    },
+    {
+      "san": "Bxc4",
+      "note": "Ahora sí, gana la dama."
+    },
+    {
+      "san": "bxc4",
+      "note": "Recapturan."
+    },
+    {
+      "san": "Qxh8",
+      "note": "Y la torre de h8. Con dama contra torre, la partida está decidida."
+    },
+    {
+      "san": "Rd3",
+      "note": "Las negras ponen su esperanza en el peón de c."
+    },
+    {
+      "san": "Qa8",
+      "note": "La dama vuelve a por el rey."
+    },
+    {
+      "san": "c3",
+      "note": "El peón avanza."
+    },
+    {
+      "san": "Qa4+",
+      "note": "Jaque, para controlar el avance.",
+      "arrows": [
+        [
+          "a4",
+          "d1"
+        ]
+      ]
+    },
+    {
+      "san": "Ke1",
+      "note": "El rey se aparta."
+    },
+    {
+      "san": "f4",
+      "note": "Asegura sus peones."
+    },
+    {
+      "san": "f5",
+      "note": "Intentan frenarlos."
+    },
+    {
+      "san": "Kc1",
+      "note": "El propio rey blanco ayuda a frenar el peón.",
+      "arrows": [
+        [
+          "c1",
+          "c2"
+        ]
+      ]
+    },
+    {
+      "san": "Rd2",
+      "note": "Última trampa."
+    },
+    {
+      "san": "Qa7",
+      "note": "Topalov se rinde. Su rey viajó de b8 a e1, y cada paso lo había preparado Kaspárov.",
+      "arrows": [
+        [
+          "a7",
+          "g1"
+        ]
+      ]
+    }
+  ]
+}

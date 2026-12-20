@@ -1,0 +1,398 @@
+{
+  "title": {
+    "from": "La Inmortal de Kaspárov",
+    "to": "Kasparov’s Immortal"
+  },
+  "place": {
+    "from": "Wijk aan Zee, 1999",
+    "to": "Wijk aan Zee, 1999"
+  },
+  "opening": {
+    "from": "Defensa Pirc",
+    "to": "Pirc Defence"
+  },
+  "summary": {
+    "from": "Kaspárov entrega una torre, ofrece la otra y persigue al rey negro de una punta a otra del tablero. Para muchos, la mejor partida de la historia.",
+    "to": "Kasparov gives up one rook, offers the other and chases the black king from one end of the board to the other. For many, the best game ever played."
+  },
+  "white.name": {
+    "from": "Garri Kaspárov",
+    "to": "Garry Kasparov"
+  },
+  "black.name": {
+    "from": "Veselin Topalov",
+    "to": "Veselin Topalov"
+  },
+  "steps.0.note": {
+    "from": "Peón al centro. Kaspárov, campeón del mundo, lleva las blancas.",
+    "to": "Pawn to the centre. Kasparov, the world champion, has White."
+  },
+  "steps.1.note": {
+    "from": "Una respuesta modesta. Las negras dejan el centro para atacarlo después.",
+    "to": "A modest reply. Black leaves the centre alone in order to attack it later."
+  },
+  "steps.2.note": {
+    "from": "Las blancas lo ocupan con dos peones.",
+    "to": "White occupies it with two pawns."
+  },
+  "steps.3.note": {
+    "from": "Atacan e4.",
+    "to": "Black attacks e4."
+  },
+  "steps.4.note": {
+    "from": "Lo defiende y desarrolla.",
+    "to": "Defends it and develops."
+  },
+  "steps.5.note": {
+    "from": "El alfil irá a g7: es la Defensa Pirc.",
+    "to": "The bishop will go to g7: this is the Pirc Defence."
+  },
+  "steps.6.note": {
+    "from": "Desarrolla y prepara la dama en d2.",
+    "to": "Develops and prepares the queen for d2."
+  },
+  "steps.7.note": {
+    "from": "El alfil mira al centro por la gran diagonal.",
+    "to": "The bishop looks at the centre along the long diagonal."
+  },
+  "steps.8.note": {
+    "from": "Dama y alfil apuntan a h6, para cambiar el alfil de g7.",
+    "to": "Queen and bishop aim at h6, to trade off the g7 bishop."
+  },
+  "steps.9.note": {
+    "from": "Preparan el avance de los peones del flanco de dama.",
+    "to": "Black prepares to advance the queenside pawns."
+  },
+  "steps.10.note": {
+    "from": "Sujeta e4.",
+    "to": "Holds e4 firm."
+  },
+  "steps.11.note": {
+    "from": "Ganan espacio donde las blancas piensan enrocar.",
+    "to": "Black gains space where White plans to castle."
+  },
+  "steps.12.note": {
+    "from": "Desarrolla el último caballo.",
+    "to": "Develops the last knight."
+  },
+  "steps.13.note": {
+    "from": "También las negras.",
+    "to": "So does Black."
+  },
+  "steps.14.note": {
+    "from": "Ofrece el cambio de alfiles.",
+    "to": "Offers a bishop trade."
+  },
+  "steps.15.note": {
+    "from": "Lo aceptan.",
+    "to": "Black accepts."
+  },
+  "steps.16.note": {
+    "from": "La dama en h6 impide el enroque corto.",
+    "to": "On h6 the queen prevents kingside castling."
+  },
+  "steps.17.note": {
+    "from": "El alfil a la otra gran diagonal.",
+    "to": "The bishop goes to the other long diagonal."
+  },
+  "steps.18.note": {
+    "from": "Frena el avance b4.",
+    "to": "Holds back the b4 advance."
+  },
+  "steps.19.note": {
+    "from": "Golpe en el centro.",
+    "to": "A strike in the centre."
+  },
+  "steps.20.note": {
+    "from": "Enroque largo: la torre llega a la columna d.",
+    "to": "Queenside castling: the rook reaches the d-file."
+  },
+  "steps.21.note": {
+    "from": "Dejan libre la octava fila para enrocar.",
+    "to": "Black clears the back rank in order to castle."
+  },
+  "steps.22.note": {
+    "from": "Una medida de seguridad, y deja c1 al caballo.",
+    "to": "A safety measure, and it leaves c1 for the knight."
+  },
+  "steps.23.note": {
+    "from": "Protegen b5.",
+    "to": "Black protects b5."
+  },
+  "steps.24.note": {
+    "from": "Este caballo va hacia b3 y a5. ¡Será importante!",
+    "to": "This knight is going to b3 and a5. It will matter!"
+  },
+  "steps.25.note": {
+    "from": "Las negras enrocan largo también.",
+    "to": "Black castles queenside too."
+  },
+  "steps.26.note": {
+    "from": "Siguiente parada: a5.",
+    "to": "Next stop: a5."
+  },
+  "steps.27.note": {
+    "from": "Cambian peones para abrir el juego.",
+    "to": "Black trades pawns to open the game."
+  },
+  "steps.28.note": {
+    "from": "Recaptura con la torre.",
+    "to": "Recaptures with the rook."
+  },
+  "steps.29.note": {
+    "from": "Atacan la torre y ganan espacio.",
+    "to": "Black attacks the rook and gains space."
+  },
+  "steps.30.note": {
+    "from": "La torre vuelve.",
+    "to": "The rook goes back."
+  },
+  "steps.31.note": {
+    "from": "Quieren jugar d5.",
+    "to": "Black wants to play d5."
+  },
+  "steps.32.note": {
+    "from": "Prepara el alfil en h3, con vistas al rey.",
+    "to": "Prepares the bishop for h3, with a view of the king."
+  },
+  "steps.33.note": {
+    "from": "El rey sale de esa diagonal.",
+    "to": "The king leaves that diagonal."
+  },
+  "steps.34.note": {
+    "from": "El caballo molesta al rey y ataca el alfil.",
+    "to": "The knight bothers the king and attacks the bishop."
+  },
+  "steps.35.note": {
+    "from": "El alfil se esconde en la esquina.",
+    "to": "The bishop hides in the corner."
+  },
+  "steps.36.note": {
+    "from": "El alfil controla d7 y c8.",
+    "to": "The bishop controls d7 and c8."
+  },
+  "steps.37.note": {
+    "from": "Topalov rompe en el centro.",
+    "to": "Topalov breaks in the centre."
+  },
+  "steps.38.note": {
+    "from": "La dama vuelve al juego con jaque.",
+    "to": "The queen returns to the game with check."
+  },
+  "steps.39.note": {
+    "from": "El rey se aparta. Mira qué cerca está el caballo de a5.",
+    "to": "The king moves aside. See how close the a5 knight is."
+  },
+  "steps.40.note": {
+    "from": "La última pieza entra en juego, frente a la dama negra.",
+    "to": "The last piece joins in, facing the black queen."
+  },
+  "steps.41.note": {
+    "from": "Atacan el caballo. Parece que las negras toman el mando.",
+    "to": "Black attacks the knight and seems to be taking charge."
+  },
+  "steps.42.note": {
+    "from": "En lugar de retirarse, ataca. Ofrece un peón para abrir la columna e.",
+    "to": "Instead of retreating, it attacks. It offers a pawn to open the e-file."
+  },
+  "steps.43.note": {
+    "from": "Lo capturan.",
+    "to": "Black takes it."
+  },
+  "steps.44.note": {
+    "from": "La torre de e1 ataca la dama.",
+    "to": "The e1 rook attacks the queen."
+  },
+  "steps.45.note": {
+    "from": "La dama se aparta y propone el cambio. Todo parece en orden.",
+    "to": "The queen moves away and offers a trade. All seems well."
+  },
+  "steps.46.note": {
+    "from": "¡Una torre entera! Kaspárov calculó una persecución larguísima.",
+    "to": "A whole rook! Kasparov calculated an enormously long chase."
+  },
+  "steps.47.note": {
+    "from": "Topalov la acepta. Con 24...Rb6 la partida seguía igualada, pero nadie la recordaría.",
+    "to": "Topalov accepts. With 24...Kb6 the game was still level, but nobody would remember it."
+  },
+  "steps.48.note": {
+    "from": "Y la segunda torre. Tampoco se puede tocar.",
+    "to": "And the second rook. This one cannot be touched either."
+  },
+  "steps.49.note": {
+    "from": "El rey sale a campo abierto. Comerse la torre era mate.",
+    "to": "The king comes out into the open. Taking the rook was mate."
+  },
+  "steps.49.variation.name": {
+    "from": "¿Y si 25...Dxe7?",
+    "to": "What about 25...Qxe7?"
+  },
+  "steps.49.variation.note": {
+    "from": "La dama y el caballo dan mate en la esquina.",
+    "to": "Queen and knight give mate in the corner."
+  },
+  "steps.50.note": {
+    "from": "Jaque. El caballo de a5 queda ofrecido.",
+    "to": "Check. The a5 knight is on offer."
+  },
+  "steps.51.note": {
+    "from": "El rey lo captura. Es el camino que le han preparado.",
+    "to": "The king takes it. It is the path laid out for him."
+  },
+  "steps.52.note": {
+    "from": "El peón lo empuja hacia delante.",
+    "to": "The pawn drives him forward."
+  },
+  "steps.53.note": {
+    "from": "Única casilla.",
+    "to": "The only square."
+  },
+  "steps.54.note": {
+    "from": "Amenaza mate en b3.",
+    "to": "Threatens mate on b3."
+  },
+  "steps.55.note": {
+    "from": "La dama protege b3.",
+    "to": "The queen protects b3."
+  },
+  "steps.56.note": {
+    "from": "Nueva amenaza: Txa6 mate.",
+    "to": "A new threat: Rxa6 mate."
+  },
+  "steps.57.note": {
+    "from": "El alfil defiende a6.",
+    "to": "The bishop defends a6."
+  },
+  "steps.58.note": {
+    "from": "Lo captura. Si 30...Dxb7, 31.Db3 es mate.",
+    "to": "White takes it. On 30...Qxb7, 31.Qb3 is mate."
+  },
+  "steps.59.note": {
+    "from": "Ofrecen el cambio de damas.",
+    "to": "Black offers a queen trade."
+  },
+  "steps.60.note": {
+    "from": "Evita el cambio, gana un caballo y amenaza mate en a6.",
+    "to": "Avoids the trade, wins a knight and threatens mate on a6."
+  },
+  "steps.61.note": {
+    "from": "El rey escapa hacia delante.",
+    "to": "The king escapes forward."
+  },
+  "steps.62.note": {
+    "from": "La persecución sigue.",
+    "to": "The chase goes on."
+  },
+  "steps.63.note": {
+    "from": "El rey se come otro peón.",
+    "to": "The king takes another pawn."
+  },
+  "steps.64.note": {
+    "from": "Entrega otro más para llevarlo a su propio campo.",
+    "to": "Gives up one more to lure him into White’s own camp."
+  },
+  "steps.65.note": {
+    "from": "El rey negro cruza el tablero.",
+    "to": "The black king is crossing the board."
+  },
+  "steps.66.note": {
+    "from": "La dama llega a la esquina para atacar por detrás.",
+    "to": "The queen reaches the corner to attack from behind."
+  },
+  "steps.67.note": {
+    "from": "Sigue huyendo.",
+    "to": "Still on the run."
+  },
+  "steps.68.note": {
+    "from": "Otro jaque.",
+    "to": "Another check."
+  },
+  "steps.69.note": {
+    "from": "¡El rey negro está en la primera fila de las blancas!",
+    "to": "The black king is on White’s first rank!"
+  },
+  "steps.70.note": {
+    "from": "El golpe final. Ataca la dama, que no puede comerse el alfil.",
+    "to": "The final blow. It attacks the queen, which cannot take the bishop."
+  },
+  "steps.71.note": {
+    "from": "La única defensa. La otra captura perdía al momento.",
+    "to": "The only defence. The capture lost on the spot."
+  },
+  "steps.71.variation.name": {
+    "from": "¿Y si 36...Dxf1?",
+    "to": "What about 36...Qxf1?"
+  },
+  "steps.71.variation.note": {
+    "from": "La dama y la torre dan mate.",
+    "to": "Queen and rook give mate."
+  },
+  "steps.72.note": {
+    "from": "Otra torre ofrecida: aparta a la de d2 de la defensa.",
+    "to": "Another rook on offer: it drags the one on d2 away from the defence."
+  },
+  "steps.72.variation.name": {
+    "from": "¿Y si 37.Axc4?",
+    "to": "What about 37.Bxc4?"
+  },
+  "steps.72.variation.note": {
+    "from": "Las negras devuelven la dama y el final es de tablas.",
+    "to": "Black gives the queen back and the ending is a draw."
+  },
+  "steps.73.note": {
+    "from": "Aceptan.",
+    "to": "Black accepts."
+  },
+  "steps.74.note": {
+    "from": "Ahora sí, gana la dama.",
+    "to": "Now he does win the queen."
+  },
+  "steps.75.note": {
+    "from": "Recapturan.",
+    "to": "Black recaptures."
+  },
+  "steps.76.note": {
+    "from": "Y la torre de h8. Con dama contra torre, la partida está decidida.",
+    "to": "And the h8 rook. With queen against rook, the game is decided."
+  },
+  "steps.77.note": {
+    "from": "Las negras ponen su esperanza en el peón de c.",
+    "to": "Black’s hopes rest on the c-pawn."
+  },
+  "steps.78.note": {
+    "from": "La dama vuelve a por el rey.",
+    "to": "The queen comes back for the king."
+  },
+  "steps.79.note": {
+    "from": "El peón avanza.",
+    "to": "The pawn advances."
+  },
+  "steps.80.note": {
+    "from": "Jaque, para controlar el avance.",
+    "to": "Check, to keep an eye on the pawn."
+  },
+  "steps.81.note": {
+    "from": "El rey se aparta.",
+    "to": "The king moves aside."
+  },
+  "steps.82.note": {
+    "from": "Asegura sus peones.",
+    "to": "Makes his pawns safe."
+  },
+  "steps.83.note": {
+    "from": "Intentan frenarlos.",
+    "to": "Black tries to hold them back."
+  },
+  "steps.84.note": {
+    "from": "El propio rey blanco ayuda a frenar el peón.",
+    "to": "Even the white king helps to stop the pawn."
+  },
+  "steps.85.note": {
+    "from": "Última trampa.",
+    "to": "One last try."
+  },
+  "steps.86.note": {
+    "from": "Topalov se rinde. Su rey viajó de b8 a e1, y cada paso lo había preparado Kaspárov.",
+    "to": "Topalov resigns. His king travelled from b8 to e1, and Kasparov had prepared every step."
+  }
+}

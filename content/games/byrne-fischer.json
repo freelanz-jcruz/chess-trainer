@@ -1,0 +1,597 @@
+{
+  "id": "byrne-fischer",
+  "title": "La partida del siglo",
+  "white": {
+    "name": "Donald Byrne"
+  },
+  "black": {
+    "name": "Bobby Fischer",
+    "player": "fischer"
+  },
+  "place": "Nueva York, 1956",
+  "year": 1956,
+  "result": "0-1",
+  "eco": "D92",
+  "opening": "Defensa Grünfeld",
+  "summary": "Un chico de 13 años entrega la dama a un maestro y lo caza con las demás piezas. Una de las partidas más famosas de todos los tiempos.",
+  "steps": [
+    {
+      "san": "Nf3",
+      "note": "Las blancas empiezan con un caballo. El maestro Donald Byrne se enfrenta a un chico de 13 años: Bobby Fischer."
+    },
+    {
+      "san": "Nf6",
+      "note": "Fischer también saca un caballo y espera."
+    },
+    {
+      "san": "c4",
+      "note": "Gana espacio y vigila d5.",
+      "arrows": [
+        [
+          "c4",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "g6",
+      "note": "Prepara el alfil en g7, desde donde mirará todo el centro."
+    },
+    {
+      "san": "Nc3",
+      "note": "Otra pieza hacia el centro."
+    },
+    {
+      "san": "Bg7",
+      "note": "El alfil ocupa la gran diagonal. Será decisivo al final.",
+      "arrows": [
+        [
+          "g7",
+          "d4"
+        ]
+      ]
+    },
+    {
+      "san": "d4",
+      "note": "Las blancas toman el centro."
+    },
+    {
+      "san": "O-O",
+      "note": "El rey negro ya está a salvo. El blanco tardará demasiado."
+    },
+    {
+      "san": "Bf4",
+      "note": "Desarrolla el alfil antes de mover el peón de e."
+    },
+    {
+      "san": "d5",
+      "note": "Golpe en el centro: es la Defensa Grünfeld.",
+      "arrows": [
+        [
+          "d5",
+          "c4"
+        ]
+      ]
+    },
+    {
+      "san": "Qb3",
+      "note": "La dama presiona d5, pero sale pronto y se la podrá molestar.",
+      "arrows": [
+        [
+          "b3",
+          "d5"
+        ]
+      ]
+    },
+    {
+      "san": "dxc4",
+      "note": "Cambia el peón para atraer la dama."
+    },
+    {
+      "san": "Qxc4",
+      "note": "La dama recaptura y queda en el centro del tablero."
+    },
+    {
+      "san": "c6",
+      "note": "Cubre d5 y b5."
+    },
+    {
+      "san": "e4",
+      "note": "Centro perfecto de peones. Pero el rey blanco sigue sin enrocar."
+    },
+    {
+      "san": "Nbd7",
+      "note": "El caballo se dirige a b6 para atacar la dama."
+    },
+    {
+      "san": "Rd1",
+      "note": "La torre apoya d4. Aún faltan por salir el alfil de f1 y el rey."
+    },
+    {
+      "san": "Nb6",
+      "note": "Primer ataque a la dama.",
+      "arrows": [
+        [
+          "b6",
+          "c4"
+        ]
+      ]
+    },
+    {
+      "san": "Qc5",
+      "note": "La dama se adelanta todavía más."
+    },
+    {
+      "san": "Bg4",
+      "note": "Ataca el caballo que defiende d4.",
+      "arrows": [
+        [
+          "g4",
+          "f3"
+        ]
+      ]
+    },
+    {
+      "san": "Bg5",
+      "mark": "?",
+      "note": "Mueve dos veces la misma pieza con el rey en el centro. Había que jugar 11.Ae2 y enrocar."
+    },
+    {
+      "san": "Na4",
+      "mark": "!!",
+      "note": "Primera sorpresa. Ataca la dama y ofrece el caballo, que parece gratis.",
+      "arrows": [
+        [
+          "a4",
+          "c5"
+        ],
+        [
+          "a4",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "Qa3",
+      "note": "Byrne se aparta. Había visto la idea.",
+      "variation": {
+        "name": "¿Y si 12.Cxa4?",
+        "moves": [
+          "Nxa4",
+          "Nxe4"
+        ],
+        "note": "El caballo ataca a la vez la dama de c5 y el alfil de g5. Las negras recuperan la pieza con ventaja."
+      }
+    },
+    {
+      "san": "Nxc3",
+      "note": "Elimina el caballo que defendía e4."
+    },
+    {
+      "san": "bxc3",
+      "note": "Recaptura."
+    },
+    {
+      "san": "Nxe4",
+      "mark": "!",
+      "note": "Gana el peón del centro y ataca el alfil de g5. El rey blanco sigue sin enrocar.",
+      "arrows": [
+        [
+          "e4",
+          "g5"
+        ]
+      ]
+    },
+    {
+      "san": "Bxe7",
+      "note": "Ataca a la vez la dama y la torre.",
+      "arrows": [
+        [
+          "e7",
+          "d8"
+        ],
+        [
+          "e7",
+          "f8"
+        ]
+      ]
+    },
+    {
+      "san": "Qb6",
+      "note": "La dama se aparta. A Fischer no le preocupa perder la torre por el alfil: el rey blanco vale más."
+    },
+    {
+      "san": "Bc4",
+      "note": "Byrne no captura la torre y trata de enrocar por fin.",
+      "arrows": [
+        [
+          "c4",
+          "f7"
+        ]
+      ]
+    },
+    {
+      "san": "Nxc3",
+      "mark": "!",
+      "note": "Otro peón. Si 16.Dxc3, 16...Tfe8 clava el alfil de e7 contra el rey.",
+      "arrows": [
+        [
+          "c3",
+          "d1"
+        ]
+      ]
+    },
+    {
+      "san": "Bc5",
+      "note": "Ataca la dama y protege la suya. Parece que Byrne sale del apuro.",
+      "arrows": [
+        [
+          "c5",
+          "b6"
+        ]
+      ]
+    },
+    {
+      "san": "Rfe8+",
+      "note": "Jaque: se acabó el enroque.",
+      "arrows": [
+        [
+          "e8",
+          "e1"
+        ]
+      ]
+    },
+    {
+      "san": "Kf1",
+      "note": "El rey se aparta y encierra su propia torre de h1."
+    },
+    {
+      "san": "Be6",
+      "mark": "!!",
+      "note": "La jugada de la partida. Fischer deja que le coman la dama y ataca el alfil de c4.",
+      "arrows": [
+        [
+          "e6",
+          "c4"
+        ]
+      ]
+    },
+    {
+      "san": "Bxb6",
+      "note": "Acepta la dama. La otra captura acababa todavía peor.",
+      "variation": {
+        "name": "¿Y si 18.Axe6?",
+        "moves": [
+          "Bxe6",
+          "Qb5+",
+          "Kg1",
+          "Ne2+",
+          "Kf1",
+          "Ng3+",
+          "Kg1",
+          "Qf1+",
+          "Rxf1",
+          "Ne2#"
+        ],
+        "note": "El «mate de la coz»: el caballo remata a un rey encerrado por sus propias piezas."
+      }
+    },
+    {
+      "san": "Bxc4+",
+      "note": "Empieza el «molino»: jaque, captura y jaque otra vez.",
+      "arrows": [
+        [
+          "c4",
+          "f1"
+        ]
+      ]
+    },
+    {
+      "san": "Kg1",
+      "note": "Única casilla."
+    },
+    {
+      "san": "Ne2+",
+      "note": "Jaque de caballo.",
+      "arrows": [
+        [
+          "e2",
+          "g1"
+        ]
+      ]
+    },
+    {
+      "san": "Kf1",
+      "note": "El rey vuelve."
+    },
+    {
+      "san": "Nxd4+",
+      "note": "El caballo captura y descubre el jaque del alfil.",
+      "arrows": [
+        [
+          "c4",
+          "f1"
+        ]
+      ]
+    },
+    {
+      "san": "Kg1",
+      "note": "Otra vez la única."
+    },
+    {
+      "san": "Ne2+",
+      "note": "Y vuelta a empezar.",
+      "arrows": [
+        [
+          "e2",
+          "g1"
+        ]
+      ]
+    },
+    {
+      "san": "Kf1",
+      "note": "El rey no tiene más que dos casillas."
+    },
+    {
+      "san": "Nc3+",
+      "note": "El caballo se va con jaque y apunta a la torre de d1.",
+      "arrows": [
+        [
+          "c4",
+          "f1"
+        ],
+        [
+          "c3",
+          "d1"
+        ]
+      ]
+    },
+    {
+      "san": "Kg1",
+      "note": "El molino ha terminado."
+    },
+    {
+      "san": "axb6",
+      "note": "Ahora captura el alfil y abre la torre de a8 contra la dama.",
+      "arrows": [
+        [
+          "a8",
+          "a3"
+        ]
+      ]
+    },
+    {
+      "san": "Qb4",
+      "note": "La dama escapa y ataca el alfil de c4 y el caballo.",
+      "arrows": [
+        [
+          "b4",
+          "c4"
+        ],
+        [
+          "b4",
+          "c3"
+        ]
+      ]
+    },
+    {
+      "san": "Ra4",
+      "mark": "!",
+      "note": "Defiende el alfil y ataca la dama. Todas las piezas negras se protegen entre sí.",
+      "arrows": [
+        [
+          "a4",
+          "b4"
+        ]
+      ]
+    },
+    {
+      "san": "Qxb6",
+      "note": "La dama se come un peón."
+    },
+    {
+      "san": "Nxd1",
+      "note": "Y Fischer, la torre. Tiene torre, dos alfiles y un peón por la dama: más que suficiente."
+    },
+    {
+      "san": "h3",
+      "note": "Abre una salida para el rey. La torre de h1 sigue encerrada."
+    },
+    {
+      "san": "Rxa2",
+      "note": "Otro peón, y la torre entra en la segunda fila.",
+      "arrows": [
+        [
+          "a2",
+          "f2"
+        ]
+      ]
+    },
+    {
+      "san": "Kh2",
+      "note": "Por fin libera la torre."
+    },
+    {
+      "san": "Nxf2",
+      "note": "Cae un peón más."
+    },
+    {
+      "san": "Re1",
+      "note": "Ofrece el cambio de torres para aliviar el ataque.",
+      "arrows": [
+        [
+          "e1",
+          "e8"
+        ]
+      ]
+    },
+    {
+      "san": "Rxe1",
+      "note": "Fischer acepta: aún le queda otra."
+    },
+    {
+      "san": "Qd8+",
+      "note": "Un jaque antes de recapturar.",
+      "arrows": [
+        [
+          "d8",
+          "g8"
+        ]
+      ]
+    },
+    {
+      "san": "Bf8",
+      "note": "El alfil tapa."
+    },
+    {
+      "san": "Nxe1",
+      "note": "Ahora sí, recupera la torre."
+    },
+    {
+      "san": "Bd5",
+      "note": "El alfil apunta a g2, junto al rey.",
+      "arrows": [
+        [
+          "d5",
+          "g2"
+        ]
+      ]
+    },
+    {
+      "san": "Nf3",
+      "note": "Tapa la diagonal."
+    },
+    {
+      "san": "Ne4",
+      "note": "El caballo vuelve al centro del ataque. Con la dama sola, Byrne no puede con cuatro piezas."
+    },
+    {
+      "san": "Qb8",
+      "note": "Busca algún peón.",
+      "arrows": [
+        [
+          "b8",
+          "b7"
+        ]
+      ]
+    },
+    {
+      "san": "b5",
+      "note": "Lo avanza, protegido por el de c6."
+    },
+    {
+      "san": "h4",
+      "note": "Intenta crear algo en el otro lado."
+    },
+    {
+      "san": "h5",
+      "note": "Lo frena en seco."
+    },
+    {
+      "san": "Ne5",
+      "note": "El caballo deja la defensa del rey."
+    },
+    {
+      "san": "Kg7",
+      "note": "El rey desclava el alfil de f8, que entra en el ataque."
+    },
+    {
+      "san": "Kg1",
+      "note": "El rey intenta huir, pero va al encuentro del mate."
+    },
+    {
+      "san": "Bc5+",
+      "note": "Comienza la cacería final.",
+      "arrows": [
+        [
+          "c5",
+          "g1"
+        ]
+      ]
+    },
+    {
+      "san": "Kf1",
+      "note": "Hacia el centro."
+    },
+    {
+      "san": "Ng3+",
+      "note": "Jaque.",
+      "arrows": [
+        [
+          "g3",
+          "f1"
+        ]
+      ]
+    },
+    {
+      "san": "Ke1",
+      "note": "Sigue corriendo."
+    },
+    {
+      "san": "Bb4+",
+      "note": "Otro jaque.",
+      "arrows": [
+        [
+          "b4",
+          "e1"
+        ]
+      ]
+    },
+    {
+      "san": "Kd1",
+      "note": "Un paso más."
+    },
+    {
+      "san": "Bb3+",
+      "note": "Los dos alfiles cortan las salidas.",
+      "arrows": [
+        [
+          "b3",
+          "d1"
+        ]
+      ]
+    },
+    {
+      "san": "Kc1",
+      "note": "Queda muy poco espacio."
+    },
+    {
+      "san": "Ne2+",
+      "note": "El caballo se suma.",
+      "arrows": [
+        [
+          "e2",
+          "c1"
+        ]
+      ]
+    },
+    {
+      "san": "Kb1",
+      "note": "El rey ha cruzado todo el tablero."
+    },
+    {
+      "san": "Nc3+",
+      "note": "Lo obliga a volver.",
+      "arrows": [
+        [
+          "c3",
+          "b1"
+        ]
+      ]
+    },
+    {
+      "san": "Kc1",
+      "note": "No hay otra casilla."
+    },
+    {
+      "san": "Rc2#",
+      "note": "Mate. La dama blanca lo mira desde b8, sin poder ayudar. Cuatro piezas unidas valen más que una dama sola.",
+      "arrows": [
+        [
+          "c2",
+          "c1"
+        ]
+      ]
+    }
+  ]
+}

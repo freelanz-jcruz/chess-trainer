@@ -62,5 +62,37 @@
   "7.summary": {
     "from": "Letón, conocido como «el mago de Riga». En 1960 fue campeón del mundo con 23 años, gracias a un ataque lleno de sacrificios.",
     "to": "Latvian, known as “the Magician from Riga”. In 1960 he became world champion at 23, with attacking play full of sacrifices."
+  },
+  "8.name": {
+    "from": "Borís Spassky",
+    "to": "Boris Spassky"
+  },
+  "8.summary": {
+    "from": "Nacido en Leningrado, campeón del mundo de 1969 a 1972. Sabía jugar cualquier tipo de posición y perdió el título ante Fischer.",
+    "to": "Born in Leningrad, world champion from 1969 to 1972. He could play any kind of position, and lost the title to Fischer."
+  },
+  "9.name": {
+    "from": "Bobby Fischer",
+    "to": "Bobby Fischer"
+  },
+  "9.summary": {
+    "from": "Estadounidense, campeón del mundo en 1972. Ganó el título a los soviéticos casi en solitario y dejó de competir en la cima.",
+    "to": "American, world champion in 1972. He took the title from the Soviets almost single-handed and stopped competing at the top."
+  },
+  "10.name": {
+    "from": "Anatoli Kárpov",
+    "to": "Anatoly Karpov"
+  },
+  "10.summary": {
+    "from": "Ruso, campeón del mundo de 1975 a 1985. Ganaba sin hacer ruido: quitaba espacio a su rival hasta dejarlo sin jugadas.",
+    "to": "Russian, world champion from 1975 to 1985. He won quietly: he took space away from his opponent until no moves were left."
+  },
+  "11.name": {
+    "from": "Garri Kaspárov",
+    "to": "Garry Kasparov"
+  },
+  "11.summary": {
+    "from": "Nacido en Bakú, campeón del mundo de 1985 a 2000. Fue el número uno durante dos décadas, con un juego de ataque muy bien preparado.",
+    "to": "Born in Baku, world champion from 1985 to 2000. He was number one for two decades, with deeply prepared attacking chess."
   }
 }

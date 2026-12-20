@@ -46,5 +46,29 @@
     "name": "Mijaíl Tal",
     "years": "1936–1992",
     "summary": "Letón, conocido como «el mago de Riga». En 1960 fue campeón del mundo con 23 años, gracias a un ataque lleno de sacrificios."
+  },
+  {
+    "id": "spassky",
+    "name": "Borís Spassky",
+    "years": "1937–2025",
+    "summary": "Nacido en Leningrado, campeón del mundo de 1969 a 1972. Sabía jugar cualquier tipo de posición y perdió el título ante Fischer."
+  },
+  {
+    "id": "fischer",
+    "name": "Bobby Fischer",
+    "years": "1943–2008",
+    "summary": "Estadounidense, campeón del mundo en 1972. Ganó el título a los soviéticos casi en solitario y dejó de competir en la cima."
+  },
+  {
+    "id": "karpov",
+    "name": "Anatoli Kárpov",
+    "years": "1951–",
+    "summary": "Ruso, campeón del mundo de 1975 a 1985. Ganaba sin hacer ruido: quitaba espacio a su rival hasta dejarlo sin jugadas."
+  },
+  {
+    "id": "kasparov",
+    "name": "Garri Kaspárov",
+    "years": "1963–",
+    "summary": "Nacido en Bakú, campeón del mundo de 1985 a 2000. Fue el número uno durante dos décadas, con un juego de ataque muy bien preparado."
   }
 ]

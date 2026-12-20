@@ -407,7 +407,7 @@ Todo acceso envuelto en `try/catch` (modo privado o almacenamiento bloqueado →
 | **9** ✅ | **Idiomas: inglés** (y otros más adelante). Interfaz y contenido traducidos, español en la raíz e inglés en `/en/`, notación con las letras de cada idioma, aviso para cambiar según el navegador y selector en la cabecera y en Ajustes; detalle en la sección 13. |
 
 | **10** | **Partidas famosas comentadas**, con índice por jugador; detalle en la sección 16. **10a** ✅ formato, visor y la partida de la Ópera (Morphy, París 1858), con el tono ya validado. **10b** ✅ la Inmortal y la Siempreviva (Anderssen). Siguiente: más partidas. |
-| **11** | **Blog**, con las biografías de los jugadores como primeros artículos; detalle en la sección 17. **11a** (hecha): sistema de artículos y biografías de Morphy y Anderssen. **11b**: biografías de Rubinstein, Edward Lasker y Réti, a la vez que sus partidas. **11c**: Capablanca, Alekhine y Tal, con sus partidas. Siguientes: Spassky, Fischer, Karpov y Kasparov. |
+| **11** | **Blog**, con las biografías de los jugadores como primeros artículos; detalle en la sección 17. **11a** (hecha): sistema de artículos y biografías de Morphy y Anderssen. **11b**: biografías de Rubinstein, Edward Lasker y Réti, a la vez que sus partidas. **11c**: Capablanca, Alekhine y Tal, con sus partidas. **11d**: Spassky, Fischer, Karpov y Kasparov, con sus partidas. |
 
 ---
 

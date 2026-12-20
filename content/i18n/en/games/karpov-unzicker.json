@@ -1,0 +1,374 @@
+{
+  "title": {
+    "from": "La anaconda",
+    "to": "The Anaconda"
+  },
+  "place": {
+    "from": "Niza, 1974",
+    "to": "Nice, 1974"
+  },
+  "opening": {
+    "from": "Apertura Española",
+    "to": "Ruy Lopez"
+  },
+  "summary": {
+    "from": "Kárpov no sacrifica nada: quita casillas al rival, una a una, hasta que no le queda ninguna jugada útil. Una lección sobre el espacio.",
+    "to": "Karpov sacrifices nothing: he takes squares away from his opponent, one by one, until there are no useful moves left. A lesson about space."
+  },
+  "white.name": {
+    "from": "Anatoli Kárpov",
+    "to": "Anatoly Karpov"
+  },
+  "black.name": {
+    "from": "Wolfgang Unzicker",
+    "to": "Wolfgang Unzicker"
+  },
+  "steps.0.note": {
+    "from": "Peón al centro. Kárpov, con 23 años, juega en el primer tablero de la Unión Soviética en la Olimpiada.",
+    "to": "Pawn to the centre. Karpov, aged 23, is playing on top board for the Soviet Union at the Olympiad."
+  },
+  "steps.1.note": {
+    "from": "El gran maestro alemán Unzicker responde igual.",
+    "to": "The German grandmaster Unzicker replies in kind."
+  },
+  "steps.2.note": {
+    "from": "Desarrolla y ataca e5.",
+    "to": "Develops and attacks e5."
+  },
+  "steps.3.note": {
+    "from": "Lo defiende.",
+    "to": "Defends it."
+  },
+  "steps.4.note": {
+    "from": "La Apertura Española: presiona al defensor de e5.",
+    "to": "The Ruy Lopez: it puts pressure on the defender of e5."
+  },
+  "steps.5.note": {
+    "from": "Pregunta al alfil qué quiere hacer.",
+    "to": "Asks the bishop what it wants to do."
+  },
+  "steps.6.note": {
+    "from": "Se retira y mantiene la presión.",
+    "to": "Retreats and keeps up the pressure."
+  },
+  "steps.7.note": {
+    "from": "Desarrollan y atacan e4.",
+    "to": "Black develops and attacks e4."
+  },
+  "steps.8.note": {
+    "from": "Primero, el rey a salvo.",
+    "to": "First, the king’s safety."
+  },
+  "steps.9.note": {
+    "from": "Preparan su enroque.",
+    "to": "Black gets ready to castle."
+  },
+  "steps.10.note": {
+    "from": "La torre defiende e4.",
+    "to": "The rook defends e4."
+  },
+  "steps.11.note": {
+    "from": "Ahora sí echan al alfil.",
+    "to": "Now Black does chase the bishop."
+  },
+  "steps.12.note": {
+    "from": "El alfil mira a f7.",
+    "to": "The bishop looks at f7."
+  },
+  "steps.13.note": {
+    "from": "Aseguran e5 y abren paso al alfil de c8.",
+    "to": "Black secures e5 and opens the way for the c8 bishop."
+  },
+  "steps.14.note": {
+    "from": "Prepara d4 y guarda una casilla para el alfil.",
+    "to": "Prepares d4 and keeps a square for the bishop."
+  },
+  "steps.15.note": {
+    "from": "Las negras enrocan.",
+    "to": "Black castles."
+  },
+  "steps.16.note": {
+    "from": "Evita que un alfil en g4 clave el caballo.",
+    "to": "Stops a bishop on g4 from pinning the knight."
+  },
+  "steps.17.note": {
+    "from": "Atacan el alfil y dejan avanzar el peón de c.",
+    "to": "Black attacks the bishop and lets the c-pawn advance."
+  },
+  "steps.18.note": {
+    "from": "Kárpov conserva el alfil.",
+    "to": "Karpov keeps his bishop."
+  },
+  "steps.19.note": {
+    "from": "Ganan espacio en el flanco de dama.",
+    "to": "Black gains space on the queenside."
+  },
+  "steps.20.note": {
+    "from": "Las blancas completan su centro.",
+    "to": "White completes the centre."
+  },
+  "steps.21.note": {
+    "from": "Apoyan e5.",
+    "to": "Black supports e5."
+  },
+  "steps.22.note": {
+    "from": "El caballo emprende un viaje clásico: f1 y luego g3.",
+    "to": "The knight sets off on a classic trip: f1 and then g3."
+  },
+  "steps.23.note": {
+    "from": "Vuelven a presionar d4.",
+    "to": "Black puts pressure on d4 again."
+  },
+  "steps.24.note": {
+    "from": "Cierra el centro. Con el centro cerrado, manda quien tiene más espacio: las blancas.",
+    "to": "Closes the centre. When the centre is closed, whoever has more space is in charge: White."
+  },
+  "steps.25.note": {
+    "from": "El caballo se retira. Le costará encontrar un buen sitio.",
+    "to": "The knight retreats. It will struggle to find a good square."
+  },
+  "steps.26.note": {
+    "from": "Abre la lucha por la columna a.",
+    "to": "Opens the fight for the a-file."
+  },
+  "steps.27.note": {
+    "from": "Defienden b5, pero dejan la columna a.",
+    "to": "Black defends b5, but leaves the a-file."
+  },
+  "steps.28.note": {
+    "from": "Abre la columna.",
+    "to": "Opens the file."
+  },
+  "steps.29.note": {
+    "from": "Recapturan. La única columna abierta del tablero será la clave.",
+    "to": "Black recaptures. The only open file on the board will be the key."
+  },
+  "steps.30.note": {
+    "from": "Frena los peones negros y quita casillas al caballo.",
+    "to": "Holds back the black pawns and takes squares away from the knight."
+  },
+  "steps.31.note": {
+    "from": "Otra casilla incómoda. Desde aquí apenas tiene salidas.",
+    "to": "Another awkward square. It has hardly any way out from here."
+  },
+  "steps.32.note": {
+    "from": "Sigue su camino hacia g3.",
+    "to": "Continues on its way to g3."
+  },
+  "steps.33.note": {
+    "from": "Conectan las torres.",
+    "to": "Black connects the rooks."
+  },
+  "steps.34.note": {
+    "from": "Desarrolla y presiona c5.",
+    "to": "Develops and puts pressure on c5."
+  },
+  "steps.35.note": {
+    "from": "Vuelven a disputar la columna a.",
+    "to": "Black goes back to contest the a-file."
+  },
+  "steps.36.note": {
+    "from": "Conecta las torres.",
+    "to": "Connects the rooks."
+  },
+  "steps.37.note": {
+    "from": "La otra torre apoya el flanco de dama.",
+    "to": "The other rook supports the queenside."
+  },
+  "steps.38.note": {
+    "from": "Presiona b5.",
+    "to": "Puts pressure on b5."
+  },
+  "steps.39.note": {
+    "from": "Controlan f5, para que no entre el caballo.",
+    "to": "Black controls f5, to keep the knight out."
+  },
+  "steps.40.note": {
+    "from": "El caballo llega a su puesto.",
+    "to": "The knight reaches its post."
+  },
+  "steps.41.note": {
+    "from": "Recolocan el alfil.",
+    "to": "Black repositions the bishop."
+  },
+  "steps.42.note": {
+    "from": "Prepara doblar las torres en la columna a.",
+    "to": "Gets ready to double rooks on the a-file."
+  },
+  "steps.43.note": {
+    "from": "Cierran también este flanco. Las negras casi no tienen rupturas.",
+    "to": "Black closes this side too. Now there are almost no pawn breaks left."
+  },
+  "steps.44.note": {
+    "from": "El alfil se retira sin prisa.",
+    "to": "The bishop withdraws without any hurry."
+  },
+  "steps.45.note": {
+    "from": "Apoyan la torre de a8 para cambiarlas todas.",
+    "to": "Black supports the a8 rook in order to trade them all."
+  },
+  "steps.46.note": {
+    "from": "La jugada famosa. El alfil tapa la columna: las negras no pueden cambiar torres y Kárpov dobla las suyas detrás.",
+    "to": "The famous move. The bishop plugs the file: Black cannot trade rooks, and Karpov doubles his own behind it."
+  },
+  "steps.47.note": {
+    "from": "Buscan la casilla c7.",
+    "to": "Black heads for the c7 square."
+  },
+  "steps.48.note": {
+    "from": "Deja paso a la torre de e1.",
+    "to": "Clears the way for the e1 rook."
+  },
+  "steps.49.note": {
+    "from": "Defienden la torre de a8.",
+    "to": "Black defends the a8 rook."
+  },
+  "steps.50.note": {
+    "from": "Torres dobladas. En cuanto el alfil se aparte, atacarán.",
+    "to": "The rooks are doubled. As soon as the bishop moves away, they will attack."
+  },
+  "steps.51.note": {
+    "from": "Las negras esperan: apenas pueden hacer otra cosa.",
+    "to": "Black waits: there is little else to do."
+  },
+  "steps.52.note": {
+    "from": "Kárpov tampoco corre. Su rival no puede hacerle daño.",
+    "to": "Karpov is in no hurry either. His opponent cannot hurt him."
+  },
+  "steps.53.note": {
+    "from": "Hacen sitio a las piezas de atrás.",
+    "to": "Black makes room for the pieces behind."
+  },
+  "steps.54.note": {
+    "from": "Prepara el avance f4.",
+    "to": "Prepares the f4 advance."
+  },
+  "steps.55.note": {
+    "from": "El caballo vuelve a d8.",
+    "to": "The knight goes back to d8."
+  },
+  "steps.56.note": {
+    "from": "Despeja el camino del peón de f.",
+    "to": "Clears the f-pawn’s path."
+  },
+  "steps.57.note": {
+    "from": "El alfil vigila el centro.",
+    "to": "The bishop watches the centre."
+  },
+  "steps.58.note": {
+    "from": "Segundo frente. Con las negras atadas en un lado, Kárpov abre el otro.",
+    "to": "A second front. With Black tied up on one side, Karpov opens the other."
+  },
+  "steps.59.note": {
+    "from": "Refuerzan e5 y encierran su propio alfil.",
+    "to": "Black props up e5 and shuts in the bishop."
+  },
+  "steps.60.note": {
+    "from": "Más espacio. Las piezas negras ya se estorban unas a otras.",
+    "to": "More space. The black pieces are already in each other’s way."
+  },
+  "steps.61.note": {
+    "from": "Cierran otra vez, pero las casillas blancas h5 y g6 quedan sin peones que las cuiden. Era mejor 31...Cf7.",
+    "to": "Black closes things again, but the light squares h5 and g6 lose their pawn cover. Better was 31...Nf7."
+  },
+  "steps.62.note": {
+    "from": "El alfil va a h5, pasando por d1.",
+    "to": "The bishop is going to h5, by way of d1."
+  },
+  "steps.63.note": {
+    "from": "Cuidan esas casillas con el alfil.",
+    "to": "Black guards those squares with the bishop."
+  },
+  "steps.64.note": {
+    "from": "Otra pieza que apunta a h5.",
+    "to": "Another piece aiming at h5."
+  },
+  "steps.65.note": {
+    "from": "Ida y vuelta: no hay nada mejor.",
+    "to": "Back and forth: there is nothing better."
+  },
+  "steps.66.note": {
+    "from": "Un paso más hacia h5.",
+    "to": "One step closer to h5."
+  },
+  "steps.67.note": {
+    "from": "Protegen g5.",
+    "to": "Black protects g5."
+  },
+  "steps.68.note": {
+    "from": "Quiere cambiar el único defensor de las casillas blancas.",
+    "to": "He wants to trade the only defender of the light squares."
+  },
+  "steps.69.note": {
+    "from": "Defienden el alfil otra vez.",
+    "to": "Black defends the bishop once more."
+  },
+  "steps.70.note": {
+    "from": "La dama también se dirige hacia h5.",
+    "to": "The queen is heading for h5 too."
+  },
+  "steps.71.note": {
+    "from": "Más defensas en f7.",
+    "to": "More cover for f7."
+  },
+  "steps.72.note": {
+    "from": "Kárpov mejora cada pieza antes de actuar.",
+    "to": "Karpov improves every piece before he acts."
+  },
+  "steps.73.note": {
+    "from": "El rey no sabe dónde ponerse.",
+    "to": "The king does not know where to go."
+  },
+  "steps.74.note": {
+    "from": "Protege las torres y sigue esperando.",
+    "to": "Protects the rooks and goes on waiting."
+  },
+  "steps.75.note": {
+    "from": "Las negras solo pueden ir y volver.",
+    "to": "Black can only shuffle back and forth."
+  },
+  "steps.76.note": {
+    "from": "El caballo busca la mejor ruta.",
+    "to": "The knight looks for the best route."
+  },
+  "steps.77.note": {
+    "from": "Esperan de nuevo.",
+    "to": "Black waits again."
+  },
+  "steps.78.note": {
+    "from": "Retrocede y despeja el camino de la dama hacia h5.",
+    "to": "It steps back and clears the queen’s path to h5."
+  },
+  "steps.79.note": {
+    "from": "Sin jugadas útiles.",
+    "to": "No useful moves."
+  },
+  "steps.80.note": {
+    "from": "Llega el momento: cambia al defensor de las casillas blancas.",
+    "to": "The moment has come: he trades off the defender of the light squares."
+  },
+  "steps.81.note": {
+    "from": "Recapturan con el caballo.",
+    "to": "Black recaptures with the knight."
+  },
+  "steps.82.note": {
+    "from": "La dama entra por el hueco.",
+    "to": "The queen comes in through the gap."
+  },
+  "steps.83.note": {
+    "from": "Abren la diagonal de su dama y ofrecen el cambio.",
+    "to": "Black opens the queen’s diagonal and offers a trade."
+  },
+  "steps.84.note": {
+    "from": "Dentro del campo negro. Si cambian damas, el peón blanco que llega a g6 ahoga todavía más al rey.",
+    "to": "Inside Black’s camp. If queens are traded, the white pawn landing on g6 smothers the king even more."
+  },
+  "steps.85.note": {
+    "from": "El rey se aparta.",
+    "to": "The king steps aside."
+  },
+  "steps.86.note": {
+    "from": "Unzicker se rinde con el material igualado. No ha perdido ni un peón: se ha quedado sin jugadas.",
+    "to": "Unzicker resigns with material level. He has not lost even a pawn: he has simply run out of moves."
+  }
+}
