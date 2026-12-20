@@ -27,9 +27,10 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Switch } from '@/components/ui/switch';
 import { useMoveEvaluator } from '@/lib/engine/use-engine';
 import type { Assessment } from '@/lib/engine/evaluate';
+import { confirmExplanation, explainMove, type Explanation } from '@/lib/engine/explain';
 import { playUci, toUci, uciToSquares, type Color } from '@/lib/chess/game';
 import { getEngine } from '@/lib/engine/browser';
-import { useSan, useT } from '@/lib/i18n/react';
+import { useExplain, useSan, useT } from '@/lib/i18n/react';
 import { continueFrom, fenAt, gameEnd, guessColor, parsePgn, replay, toPgn, type GameEnd, type SavedGame } from '@/lib/play/game';
 import { getMessages, LOCALES } from '@/lib/i18n';
 import { chooseMove, LEVEL_COUNT, levelElo } from '@/lib/play/levels';
@@ -139,12 +140,27 @@ function Setup() {
   );
 }
 
+/**
+ * Jugada propia en espera en el modo entrenamiento. `best`: la que prefería Stockfish, que se enseña a petición
+ * (`showBest`) sobre la posición de antes. `explanation`: por qué es un error, si se sabe.
+ */
+type Tentative = {
+  uci: string;
+  fenAfter: string;
+  san: string;
+  assessment?: Assessment;
+  best?: string | null;
+  explanation?: Explanation | null;
+  showBest?: boolean;
+};
+
 /** Partida en curso o terminada. */
 function GameView({ game }: { game: SavedGame }) {
   const { progress, update } = useProgress();
   const t = useT();
   const tp = t.play;
   const { san } = useSan();
+  const explain = useExplain();
   const chess = useMemo(() => replay(game.moves), [game.moves]);
   // Memorizado: el efecto que hace jugar al rival depende de él y no debe repetirse en cada render.
   const end = useMemo(() => gameEnd(chess, { color: game.color, resigned: game.resigned, imported: game.imported }), [chess, game.color, game.resigned, game.imported]);
@@ -246,8 +262,6 @@ function GameView({ game }: { game: SavedGame }) {
 
   // Modo entrenamiento: la jugada propia se comprueba antes de guardarla; si es un error grave, queda en
   // espera (`tentative`) hasta que se repita o se juegue igualmente. La posición de antes se analiza mientras se piensa.
-  // `best`: la jugada que prefería Stockfish, que se enseña a petición (`showBest`) sobre la posición de antes.
-  type Tentative = { uci: string; fenAfter: string; san: string; assessment?: Assessment; best?: string | null; showBest?: boolean };
   const [tentative, setTentative] = useState<Tentative | null>(null);
   const checkingFor = useRef<number | null>(null);
   useEffect(() => {
@@ -272,8 +286,18 @@ function GameView({ game }: { game: SavedGame }) {
       try {
         const assessment = await evaluate(fen, played.fenAfter);
         if (checkingFor.current !== n) return; // la partida cambió mientras se comprobaba
-        if (assessment.verdict === 'blunder') setTentative({ uci, fenAfter: played.fenAfter, san: played.san, assessment, best: assessment.best.bestMove });
-        else {
+        if (assessment.verdict === 'blunder') {
+          const explanation = explainMove(fen, uci, assessment.best, assessment.after);
+          const warned: Tentative = { uci, fenAfter: played.fenAfter, san: played.san, assessment, best: assessment.best.bestMove };
+          // El aviso sale enseguida; la explicación, cuando se confirma (solo si sigue siendo el mismo aviso).
+          setTentative(warned);
+          // Sin esperarla: si tarda o falla, no debe afectar a esta jugada ni a la siguiente.
+          if (explanation) {
+            confirmExplanation(getEngine(), fen, uci, explanation, { movetime: progress.settings.engineTimeMs })
+              .then((ok) => ok && setTentative((t) => (t?.assessment === assessment ? { ...t, explanation } : t)))
+              .catch(() => {});
+          }
+        } else {
           setTentative(null);
           append(uci, n);
         }
@@ -285,7 +309,7 @@ function GameView({ game }: { game: SavedGame }) {
         if (checkingFor.current === n) checkingFor.current = null;
       }
     },
-    [myTurn, view, tentative, fen, game.moves.length, game.training, append, evaluate],
+    [myTurn, view, tentative, fen, game.moves.length, game.training, append, evaluate, progress.settings.engineTimeMs],
   );
   const retry = () => {
     setTentative(null);
@@ -440,7 +464,7 @@ function GameView({ game }: { game: SavedGame }) {
         orientation={game.color}
         movable={myTurn && view === null && !tentative ? game.color : null}
         lastMove={tentative?.showBest ? null : tentative ? uciToSquares(tentative.uci) : focused ? null : lastMove}
-        arrows={tentative?.showBest && tentative.best ? [{ ...squares(tentative.best), brush: 'green' }, { ...squares(tentative.uci), brush: 'red' }] : arrows}
+        arrows={tentative ? tentativeArrows(tentative) : arrows}
         coordinates={progress.settings.showCoordinates}
         onMove={onMove}
       />
@@ -459,6 +483,7 @@ function GameView({ game }: { game: SavedGame }) {
                   san: san(tentative.san),
                   loss: tentative.assessment.loss,
                   reason: tentative.assessment.reason,
+                  explanation: tentative.explanation && explain(tentative.explanation, fen, tentative.uci),
                   text: tentative.showBest && tentative.best ? tp.training.bestWas(bestLabel(tentative.best, fen, san)) : tp.training.warning,
                 }}
               />
@@ -525,6 +550,7 @@ function GameView({ game }: { game: SavedGame }) {
               san: moveLabel(focused.ply),
               loss: focused.loss,
               reason: focused.reason,
+              explanation: focused.explanation && explain(focused.explanation, fen, game.moves[focused.ply]),
               text: !focused.best || focused.best === game.moves[focused.ply] ? tp.review.wasBest : tp.review.bestWas(bestLabel(focused.best, fen, san)),
             }}
           />
@@ -560,6 +586,13 @@ const squares = (uci: string) => {
   const [from, to] = uciToSquares(uci);
   return { from, to };
 };
+
+/** Con la mejor jugada a la vista, esa y la hecha; si no, la respuesta del rival que castiga el error. */
+function tentativeArrows({ uci, best, explanation, showBest }: Tentative): Arrow[] {
+  if (showBest && best) return [{ ...squares(best), brush: 'green' }, { ...squares(uci), brush: 'red' }];
+  const reply = explanation && 'line' in explanation ? explanation.line[0] : undefined;
+  return reply ? [{ ...squares(reply), brush: 'red' }] : [];
+}
 
 /** La mejor jugada en notación del idioma, con su número, a partir de la posición de antes (`fen`). */
 function bestLabel(best: string, fen: string, san: (s: string) => string): string {

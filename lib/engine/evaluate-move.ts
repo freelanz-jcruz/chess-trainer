@@ -11,14 +11,15 @@ export function scoreForMover(after: Analysis): Score {
 
 /**
  * Valora la jugada que lleva de `before` a `fenAfter`.
- * `before` puede venir ya calculado (análisis lanzado mientras el usuario pensaba).
+ * `before` puede venir ya calculado (análisis lanzado mientras el usuario pensaba). Devuelve también los dos
+ * análisis, que es lo que necesita `explainMove` para decir por qué es un error.
  */
 export async function evaluateMove(
   engine: Engine,
   before: Analysis,
   fenAfter: string,
   opts: AnalyzeOptions,
-): Promise<Assessment & { best: Analysis }> {
+): Promise<Assessment & { best: Analysis; after: Analysis }> {
   const after = await engine.analyze(fenAfter, opts);
-  return { ...assessMove(before.score, scoreForMover(after)), best: before };
+  return { ...assessMove(before.score, scoreForMover(after)), best: before, after };
 }

@@ -1,6 +1,8 @@
 'use client';
 import { createContext, useCallback, useContext } from 'react';
 import { formatMoveList, formatSan } from '@/lib/chess/notation';
+import type { Explanation } from '@/lib/engine/explain';
+import { explainText } from './explain';
 import { getMessages, type Messages } from './index';
 import { DEFAULT_LOCALE, type Locale } from './locales';
 import { routeHref, type Route } from './routes';
@@ -30,6 +32,12 @@ export function useSan() {
   const san = useCallback((s: string) => formatSan(s, locale), [locale]);
   const moveList = useCallback((sans: string[], startPly = 0) => formatMoveList(sans, startPly, locale), [locale]);
   return { san, moveList };
+}
+
+/** Frase que explica un error, en el idioma de la página (ver explainMove). */
+export function useExplain() {
+  const locale = useLocale();
+  return useCallback((e: Explanation, fen: string, uci: string) => explainText(e, fen, uci, locale), [locale]);
 }
 
 /** Enlaces internos en el idioma de la página: `href({ name: 'lesson', id })`. */

@@ -403,7 +403,7 @@ Todo acceso envuelto en `try/catch` (modo privado o almacenamiento bloqueado →
 | **5** ✅ | Bloques 6–7: más temas tácticos (`pin`, `discoveredAttack`: 96 y 100 problemas nuevos; los 400 anteriores se mantienen), finales de rey y peón (regla del cuadrado, rey delante del peón, peón de torre) y oposición (tomarla, desbordar y defender), con partidas contra Stockfish hasta coronar. |
 | **6** ✅ | Repaso espaciado de aperturas y problemas fallados y exportar/importar progreso (sección 10), con página de ajustes. Repositorio público en GitHub (GPL-3) hecho. **Pospuesto:** el despliegue; en lugar de GitHub Pages irá a un hosting propio con dominio (es un sitio estático: basta con subir `out/`, y `BASE_PATH` sirve si va en un subdirectorio). |
 | **7** | **Niveles superiores.** Por partes: **7a** ✅ ajuste «Nivel» en Ajustes (principiante, intermedio, avanzado; por defecto principiante) que filtra el temario y las variantes de las aperturas (se muestra el nivel elegido y los anteriores; una rama sin `level` hereda el de la que la contiene; `lib/content/levels.ts`); las lecciones de nivel superior llevan su etiqueta y cada bloque indica cuántas quedan ocultas, con enlace para cambiar el nivel. Los enlaces directos y el repaso no se filtran. **7b** ✅ ejercicios por nivel: cada conjunto del temario usa el tramo de rating de su nivel (principiante hasta 1400, los 596 de siempre; intermedio 1401–1900; avanzado desde 1901; `LEVEL_RATING`). 11 conjuntos nuevos de 60 problemas (660 en total): intermedio, Mate en 3, Mate en la última fila, Enfilada, Desviación, Atracción y Táctica intermedia; avanzado, Mates en 3 y 4, Rayos X, Interferencia, Jugada tranquila y Táctica avanzada. `npm run puzzles -- --add` añade los de los conjuntos de nivel superior del temario sin tocar los existentes. Los temas de Ejercicios se filtran por nivel y «Todos» se limita al nivel elegido. **7c** ✅ aperturas: **Española con blancas** (intermedio; Cerrada con la Chigorin, y como ramas la Berlinesa con 4.d3 y la Abierta; avanzado, el Gambito Marshall y la Breyer) y **Española del cambio** aparte (intermedio; las ramas son solo jugadas del rival, así que una elección propia como 4.Axc6 va en su propia apertura). Con negras, en 1...e5: Gambito Evans (4.b4) y Giuoco Piano con 5.d4 (intermedio), con 6.e5 y el ataque Møller (avanzado). En el Gambito de Dama rehusado: 5.Axf6, 7.Ad3 y 4.Cf3 con 5.e3 (intermedio), y el plan Cge2 y f3 en el cambio (avanzado). Todo validado con Stockfish y `npm run eco`. **7d** ✅ lecciones de nivel intermedio: «Enfilada, desviación y rayos X» (bloque 6; las posiciones de práctica son problemas sencillos de Lichess que no están en Ejercicios) y «Finales de torre: Lucena y Philidor» (bloque 7: construir el puente, contra Stockfish incluido, y la defensa con la torre en la sexta fila). Cada respuesta se comprobó con Stockfish jugada a jugada. El validador comprueba que el nivel de cada lección del temario coincida con el de su contenido. |
-| **8** | **Partida libre contra Stockfish** (petición de jugadores con experiencia). Nueva sección «Jugar» con partidas completas desde la posición inicial; detalle en la sección 12. Por partes: **8a** ✅ partida con niveles, elección de color, reglas completas, abandonar, guardar la partida en curso y exportar PGN; **8b** ✅ revisión al terminar, con la valoración de cada jugada propia y salto a los errores; **8c** ✅ modo entrenamiento (aviso antes de un error grave) y deshacer jugada; quedan fuera, para más adelante, el reloj, las tablas por acuerdo y el historial de partidas. |
+| **8** | **Partida libre contra Stockfish** (petición de jugadores con experiencia). Nueva sección «Jugar» con partidas completas desde la posición inicial; detalle en la sección 12. Por partes: **8a** ✅ partida con niveles, elección de color, reglas completas, abandonar, guardar la partida en curso y exportar PGN; **8b** ✅ revisión al terminar, con la valoración de cada jugada propia y salto a los errores; **8c** ✅ modo entrenamiento (aviso antes de un error grave) y deshacer jugada; quedan fuera, para más adelante, el reloj, las tablas por acuerdo y el historial de partidas; **8d** ✅ explicar por qué una jugada es un error, con reglas propias (sección 12.5). |
 | **9** ✅ | **Idiomas: inglés** (y otros más adelante). Interfaz y contenido traducidos, español en la raíz e inglés en `/en/`, notación con las letras de cada idioma, aviso para cambiar según el navegador y selector en la cabecera y en Ajustes; detalle en la sección 13. |
 
 ---
@@ -454,6 +454,51 @@ Todo acceso envuelto en `try/catch` (modo privado o almacenamiento bloqueado →
 - **Modo entrenamiento:** interruptor en la pantalla de nueva partida (`settings.playTraining`); se guarda con la partida (`game.training`) y se conserva al continuar desde una posición. Antes de que responda Stockfish, la jugada propia se valora con el mismo evaluador que los ejercicios (con el análisis previo de la posición). Si es un error grave, se muestra la valoración y se elige entre «Repetir jugada» y «Jugarla igualmente», y «Ver la mejor jugada» enseña la que prefería Stockfish (flecha verde sobre la posición de antes; la tuya, en rojo); el resto de jugadas pasan sin aviso. Las que dan mate no se comprueban.
 - **Deshacer jugada:** quita la última jugada propia y la respuesta de Stockfish (con `continueFrom`), también mientras el motor piensa. Si la partida estaba revisada, la revisión se descarta.
 - **Fuera de la 8c, pendientes de decidir:** reloj, tablas por acuerdo, historial de partidas y estadísticas por nivel.
+
+### 12.5 Explicar los errores (8d) ✅
+
+**Objetivo:** que el aviso diga por qué la jugada es mala («Pierdes el alfil: 12...Dxf4»), no solo cuánto pierde. Sin IA ni textos por partida: reglas propias sobre lo que Stockfish ya calcula, así que sirve para cualquier partida, en los dos idiomas y sin conexión.
+
+**Casos (se muestra solo el primero que se cumpla):**
+
+| Caso | Regla | Ejemplo de texto |
+|------|-------|------------------|
+| Permite mate | El rival tiene mate forzado y antes no. | «Permite mate en 2: 22...Ce2+ 23.Rh1 Txf1#» (si es más largo, solo la primera jugada) |
+| Ahogado | La jugada ahoga al rival y la partida no estaba para tablas. | «Ahogas al rival: la partida queda en tablas.» |
+| Deja escapar un mate | Había mate en 5 o menos y se pierde. | «Tenías mate en 3.» |
+| El rival corona | Corona en la línea y la pieza coronada sobrevive. | «El rival corona un peón: 46...f3 47.c6 f2 48.Cxf2 e1=D» |
+| Pierde material | Siguiendo la línea de Stockfish hasta una posición tranquila se pierden al menos 2 puntos, y al menos 2 más que con la mejor jugada. | «Pierdes la dama a cambio de un peón: 3...Rxf7» |
+| Ninguno | Error de posición, de rey o de final, o una duda. | Se queda como antes: valoración y pérdida. **No se inventa una explicación.** |
+
+**Cuándo calla aunque se pierda material** (cada caso salió de leer las muestras):
+
+- Stockfish ve una pérdida bastante menor que el recuento de piezas (menos del 75 %).
+- Al final de la línea se puede recapturar, o la pieza perdida la entrega su dueño más adelante para evitar algo peor.
+- La línea necesita más de 5 medias jugadas (3 si solo se pierden peones).
+- El cambio es tan mezclado que no se puede nombrar lo que se pierde. Si solo se duda entre alfil y caballo, dice «una pieza».
+- **No se confirma:** `confirmExplanation` analiza además la posición final de la línea y descarta la explicación si el material se recupera.
+
+**Reglas probadas y quitadas** por dar frases falsas: «Podías ganar material» y «Pierdes material» sin nombrar qué.
+
+**Cómo está hecho:**
+
+- `lib/engine/explain.ts`: `explainMove(fen, uci, before, after)` es pura y devuelve datos, nunca texto; `confirmExplanation` usa el motor. El texto lo pone `lib/i18n/explain.ts` (`useExplain()` en los componentes) con las frases de `es.ts` y `en.ts`.
+- **Modo entrenamiento:** el aviso sale enseguida y la explicación se añade al confirmarse, con una flecha roja para la respuesta del rival.
+- **Revisión:** `game.review` guarda la explicación como campo opcional y validado; las revisiones anteriores siguen valiendo, sin explicación. Aquí no hay flecha del rival, porque el tablero muestra la posición de antes de la jugada.
+- **Muestras:** `npm run explain -- --seed N` escribe 100 frases en `tools/.cache/explain-sample.md` y marca con ✗ las que no aguantan un análisis más profundo.
+
+**Se da por buena si** en una muestra de 100 explicaciones revisadas a mano ninguna dice algo falso. Si una regla falla, se quita antes de publicar: es preferible no explicar a confundir.
+
+**Resultado** (20-12-2026, octava muestra, con posiciones nuevas tras el último cambio de reglas): ninguna frase falsa en 100, 42 de ellas sobre mates. El análisis más profundo marcó 3, que se miraron aparte (profundidad 24) y son correctas. Las siete muestras anteriores sí tenían fallos, y de ahí salieron las reglas de arriba.
+
+| Errores probados | Errores graves con explicación | Errores (1–3 peones) con explicación |
+|---|---|---|
+| Problemas de la app | 50 de 73 (68 %) | 0 de 2 |
+| Partidas entre los dos niveles más flojos | 42 de 127 (33 %) | 8 de 343 (2 %) |
+
+Las muestras usan profundidad 14; en un móvil lento el análisis puede ser menos profundo y fallar algo más.
+
+**Después, si convence:** ejercicios y práctica de aperturas, y nombrar el motivo (ataque doble, clavada, pieza indefensa), que exige reglas más delicadas.
 
 **Riesgos:** calibrar niveles que fallen de forma creíble (no regalar piezas al azar a cada jugada); consumo de batería con análisis largos en el móvil (tiempos cortos para el rival y la revisión, a petición); y que la quinta pestaña quepa bien en pantallas estrechas.
 

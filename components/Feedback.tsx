@@ -8,7 +8,7 @@ import { useLocale, useT } from '@/lib/i18n/react';
 export type FeedbackState =
   | { kind: 'idle'; text?: string }
   | { kind: 'thinking' }
-  | { kind: 'verdict'; verdict: Verdict; san: string; loss?: number | null; reason?: 'missesMate' | 'allowsMate'; text?: string }
+  | { kind: 'verdict'; verdict: Verdict; san: string; loss?: number | null; reason?: 'missesMate' | 'allowsMate'; explanation?: string | null; text?: string }
   | { kind: 'done'; text: string };
 
 const ICON: Record<Verdict, string> = {
@@ -38,7 +38,8 @@ export default function Feedback({ state, ref }: { state: FeedbackState; ref?: R
         {ICON[state.verdict]}
       </span>
       <strong>{state.san}</strong> · {t.verdict[state.verdict]}
-      {state.verdict !== 'correct' && <Detail loss={state.loss} reason={state.reason} />}
+      {state.verdict !== 'correct' && <Detail loss={state.loss} reason={state.explanation ? undefined : state.reason} />}
+      {state.explanation && <div className="mt-1 font-medium">{state.explanation}</div>}
       {state.text && <div className="mt-1 text-[0.95rem]">{state.text}</div>}
     </Callout>
   );

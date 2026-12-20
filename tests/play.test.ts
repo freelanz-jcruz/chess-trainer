@@ -146,6 +146,30 @@ describe('revisión de la partida', () => {
     expect(normalizeGame(game([], { review: [{ ply: 0, verdict: 'good', loss: 0.1, best: 'e2e4' }] }))?.review).toHaveLength(1);
     expect(normalizeGame({ ...game([]), review: [{ ply: 0, verdict: 'meh' }] })?.review).toBeUndefined();
   });
+
+  it('explica los errores con la respuesta del rival', async () => {
+    const moves = ['f2f3', 'e7e5', 'g2g4', 'd8h4'];
+    const fens = positions(moves);
+    const engine = {
+      analyze: async (fen: string): Promise<Analysis> =>
+        fen === fens[3]
+          ? { bestMove: 'd8h4', score: { type: 'mate', value: 1 }, pv: ['d8h4'], depth: 1 }
+          : { bestMove: 'e2e4', score: cp(0), pv: ['e2e4'], depth: 1 },
+    } as unknown as Engine;
+    const review = await reviewGame(engine, game(moves));
+    expect(review?.map((r) => r.explanation)).toEqual([undefined, { kind: 'allowsMate', mateIn: 1, line: ['d8h4'] }]);
+    expect(normalizeGame(game(moves, { review: review! }))?.review).toEqual(review);
+  });
+
+  it('una explicación guardada que no se entiende se quita sin perder la revisión', () => {
+    const moves = ['f2f3', 'e7e5', 'g2g4', 'd8h4'];
+    const saved = (explanation: unknown) =>
+      normalizeGame({ ...game(moves), review: [{ ply: 2, verdict: 'blunder', loss: null, best: 'e2e4', explanation }] })?.review;
+    const clean = [{ ply: 2, verdict: 'blunder', loss: null, best: 'e2e4' }];
+    expect(saved({ kind: 'otra' })).toEqual(clean);
+    expect(saved({ kind: 'allowsMate', mateIn: 1, line: ['d8h5', 'a1a8'] })).toEqual(clean); // jugada ilegal
+    expect(saved({ kind: 'losesMaterial', loss: { type: 'piece', piece: 'x' }, line: ['d8h4'] })).toEqual(clean);
+  });
 });
 
 describe('cargar un PGN', () => {

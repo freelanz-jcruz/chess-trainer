@@ -157,6 +157,7 @@ export function normalizeGame(data: unknown): SavedGame | null {
   const g = data as Partial<SavedGame>;
   if (g.color !== 'white' && g.color !== 'black') return null;
   if (typeof g.level !== 'number' || !Array.isArray(g.moves) || !g.moves.every((m) => typeof m === 'string')) return null;
+  const review = normalizeReview(g.review, g.moves);
   return {
     color: g.color,
     level: g.level,
@@ -164,7 +165,7 @@ export function normalizeGame(data: unknown): SavedGame | null {
     date: typeof g.date === 'string' ? g.date : '',
     ...(g.resigned && { resigned: true }),
     ...(g.training === true && { training: true }),
-    ...(normalizeReview(g.review) && { review: normalizeReview(g.review) }),
+    ...(review && { review }),
     ...(g.imported && {
       imported: {
         white: String(g.imported.white ?? ''),

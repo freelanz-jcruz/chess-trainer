@@ -1,6 +1,8 @@
 import type { Analysis, Engine } from '@/lib/engine/engine';
 import { assessMove, type Verdict } from '@/lib/engine/evaluate';
 import { scoreForMover } from '@/lib/engine/evaluate-move';
+import { confirmExplanation, explainMove, type Explanation, type MaterialLoss } from '@/lib/engine/explain';
+import { playUci } from '@/lib/chess/game';
 import { gameEnd, replay, type SavedGame } from './game';
 
 /** Valoración de una jugada propia en la revisión de la partida (fase 8b). */
@@ -13,6 +15,8 @@ export type MoveReview = {
   reason?: 'missesMate' | 'allowsMate';
   /** Mejor jugada según Stockfish (UCI), para dibujarla como flecha. */
   best: string | null;
+  /** Por qué es un error, si alguna regla lo explica (fase 8d). Las revisiones anteriores no lo tienen. */
+  explanation?: Explanation;
 };
 
 /** Tiempo de análisis por posición: unos 30 s en una partida de 40 jugadas. */
@@ -69,7 +73,10 @@ export async function reviewGame(
       continue;
     }
     const { verdict, loss, reason } = assessMove(before.score, scoreForMover(analyses[ply + 1]));
-    reviews.push({ ply, verdict, loss, ...(reason && { reason }), best });
+    let explanation = explainMove(fens[ply], game.moves[ply], before, analyses[ply + 1]);
+    if (explanation && !(await confirmExplanation(engine, fens[ply], game.moves[ply], explanation, { movetime }))) explanation = null;
+    if (cancelled()) return null;
+    reviews.push({ ply, verdict, loss, ...(reason && { reason }), best, ...(explanation && { explanation }) });
   }
   return reviews;
 }
@@ -83,11 +90,44 @@ export function countVerdicts(reviews: MoveReview[]): Record<Verdict, number> {
 
 const VERDICTS: readonly Verdict[] = ['correct', 'good', 'inaccuracy', 'mistake', 'blunder'];
 
+const isNumber = (x: unknown): x is number => typeof x === 'number';
+const PIECES: readonly unknown[] = ['n', 'b', 'r', 'q'];
+
+function validLoss(data: unknown): data is MaterialLoss {
+  if (typeof data !== 'object' || data === null) return false;
+  const l = data as Record<string, unknown>;
+  const forOk = l.for === undefined || l.for === 'p' || PIECES.includes(l.for);
+  if (l.type === 'piece') return PIECES.includes(l.piece) && forOk;
+  if (l.type === 'minor') return forOk;
+  if (l.type === 'pawns') return isNumber(l.count);
+  return l.type === 'exchange';
+}
+
+/** ¿Es una explicación que esta versión sabe mostrar, con una línea legal desde `fen` (tras la jugada explicada)? */
+function validExplanation(data: unknown, fen: string | undefined): data is Explanation {
+  if (typeof data !== 'object' || data === null) return false;
+  const e = data as Record<string, unknown>;
+  if (e.kind === 'stalemate') return true;
+  if (e.kind === 'missesMate') return isNumber(e.mateIn);
+  if (!Array.isArray(e.line) || !e.line.length || !e.line.every((u) => typeof u === 'string')) return false;
+  let at = fen;
+  for (const uci of e.line as string[]) {
+    at = at && playUci(at, uci)?.fenAfter;
+    if (!at) return false;
+  }
+  return (e.kind === 'allowsMate' && isNumber(e.mateIn)) || e.kind === 'allowsPromotion' || (e.kind === 'losesMaterial' && validLoss(e.loss));
+}
+
 /** Valida la revisión leída del progreso guardado; se descarta entera si algo no cuadra. */
-export function normalizeReview(data: unknown): MoveReview[] | undefined {
+export function normalizeReview(data: unknown, moves: string[]): MoveReview[] | undefined {
   if (!Array.isArray(data)) return undefined;
   const ok = data.every(
     (r) => typeof r === 'object' && r !== null && typeof r.ply === 'number' && VERDICTS.includes(r.verdict) && (r.best === null || typeof r.best === 'string'),
   );
-  return ok ? (data as MoveReview[]) : undefined;
+  if (!ok) return undefined;
+  // Una explicación que no se entienda se quita; el resto de la revisión sigue sirviendo.
+  const fens = positions(moves);
+  return (data as MoveReview[]).map(({ explanation, ...r }) =>
+    validExplanation(explanation, fens[r.ply + 1]) ? { ...r, explanation } : r,
+  );
 }
