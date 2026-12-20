@@ -10,5 +10,23 @@
     "name": "Adolf Anderssen",
     "years": "1818–1879",
     "summary": "Alemán, profesor de matemáticas en Breslavia. Ganó el primer gran torneo internacional, el de Londres de 1851, y es recordado por sus ataques llenos de sacrificios."
+  },
+  {
+    "id": "rubinstein",
+    "name": "Akiba Rubinstein",
+    "years": "1880–1961",
+    "summary": "Polaco, uno de los mejores jugadores que nunca llegó a ser campeón del mundo. Era un maestro de los finales y en 1912 ganó cinco grandes torneos."
+  },
+  {
+    "id": "lasker",
+    "name": "Edward Lasker",
+    "years": "1885–1981",
+    "summary": "Ingeniero alemán que emigró a Estados Unidos. Jugaba como aficionado, se midió con los mejores de su época y ayudó a difundir el go en su país de adopción."
+  },
+  {
+    "id": "reti",
+    "name": "Richard Réti",
+    "years": "1889–1929",
+    "summary": "Nacido en la actual Eslovaquia y formado en Viena. Renovó la forma de jugar las aperturas y compuso algunos de los finales más bellos que existen."
   }
 ]

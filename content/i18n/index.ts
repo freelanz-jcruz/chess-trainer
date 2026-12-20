@@ -30,6 +30,9 @@ import enOItalianaTranquila from './en/openings/italiana-tranquila.json';
 import enOLegal from './en/openings/legal.json';
 import enGAnderssenInmortal from './en/games/anderssen-inmortal.json';
 import enGAnderssenSiempreviva from './en/games/anderssen-siempreviva.json';
+import enGLaskerThomas from './en/games/lasker-thomas.json';
+import enGRetiTartakower from './en/games/reti-tartakower.json';
+import enGRotlewiRubinstein from './en/games/rotlewi-rubinstein.json';
 import enGMorphyOpera from './en/games/morphy-opera.json';
 import enPlayers from './en/players.json';
 
@@ -74,6 +77,9 @@ export const CONTENT_TRANSLATIONS: Partial<Record<Locale, ContentTranslations>> 
     games: {
       'anderssen-inmortal': enGAnderssenInmortal,
       'anderssen-siempreviva': enGAnderssenSiempreviva,
+      'lasker-thomas': enGLaskerThomas,
+      'reti-tartakower': enGRetiTartakower,
+      'rotlewi-rubinstein': enGRotlewiRubinstein,
       'morphy-opera': enGMorphyOpera,
     },
     players: enPlayers,

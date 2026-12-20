@@ -1,0 +1,305 @@
+{
+  "id": "lasker-thomas",
+  "title": "La caza del rey",
+  "white": {
+    "name": "Edward Lasker",
+    "player": "lasker"
+  },
+  "black": {
+    "name": "George Thomas"
+  },
+  "place": "Londres, 1912",
+  "year": 1912,
+  "result": "1-0",
+  "eco": "A80",
+  "opening": "Defensa Holandesa",
+  "summary": "Lasker entrega la dama y obliga al rey negro a cruzar el tablero entero, hasta recibir mate en la primera fila.",
+  "steps": [
+    {
+      "san": "d4",
+      "note": "Peón al centro. Juega Edward Lasker, un ingeniero alemán recién llegado a Londres, contra George Thomas, campeón del club que visita."
+    },
+    {
+      "san": "e6",
+      "note": "Abren paso al alfil de f8 sin mostrar todavía su plan."
+    },
+    {
+      "san": "Nf3",
+      "note": "Desarrolla el caballo y controla e5."
+    },
+    {
+      "san": "f5",
+      "note": "Es la Defensa Holandesa. El peón controla e4, pero debilita un poco al rey.",
+      "arrows": [
+        [
+          "f5",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "Nc3",
+      "note": "Desarrolla y apoya el avance e4.",
+      "arrows": [
+        [
+          "c3",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "Nf6",
+      "note": "Otra pieza que vigila e4.",
+      "arrows": [
+        [
+          "f6",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "Bg5",
+      "note": "Clava el caballo contra la dama.",
+      "arrows": [
+        [
+          "g5",
+          "d8"
+        ]
+      ]
+    },
+    {
+      "san": "Be7",
+      "note": "Deshacen la clavada y preparan el enroque."
+    },
+    {
+      "san": "Bxf6",
+      "note": "Cambia el alfil por el caballo: era una de las piezas que impedían jugar e4."
+    },
+    {
+      "san": "Bxf6",
+      "note": "Recapturan con el alfil, que apunta a d4.",
+      "arrows": [
+        [
+          "f6",
+          "d4"
+        ]
+      ]
+    },
+    {
+      "san": "e4",
+      "note": "El avance que buscaba: abre el centro para sus piezas."
+    },
+    {
+      "san": "fxe4",
+      "note": "Capturan, y la columna f queda abierta para la torre."
+    },
+    {
+      "san": "Nxe4",
+      "note": "El caballo ocupa el centro y ataca el alfil de f6.",
+      "arrows": [
+        [
+          "e4",
+          "f6"
+        ]
+      ]
+    },
+    {
+      "san": "b6",
+      "note": "Preparan Ab7. Stockfish prefería retirar el alfil con 7...Ae7 para conservarlo."
+    },
+    {
+      "san": "Ne5",
+      "note": "El segundo caballo salta al centro y despeja el camino de la dama hacia h5.",
+      "arrows": [
+        [
+          "d1",
+          "h5"
+        ]
+      ]
+    },
+    {
+      "san": "O-O",
+      "note": "El rey se pone a salvo, o eso parece."
+    },
+    {
+      "san": "Bd3",
+      "mark": "?!",
+      "note": "Apunta a h7, junto al rey. Pero permitía 9...Axe5, y las negras quedaban mejor.",
+      "arrows": [
+        [
+          "d3",
+          "h7"
+        ]
+      ]
+    },
+    {
+      "san": "Bb7",
+      "note": "Desarrollan y atacan el caballo de e4, pero dejan pasar la oportunidad de cambiar en e5.",
+      "arrows": [
+        [
+          "b7",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "Qh5",
+      "note": "La dama se suma al ataque. Amenaza Cxf6+ y después Dxh7 mate.",
+      "arrows": [
+        [
+          "h5",
+          "h7"
+        ],
+        [
+          "d3",
+          "h7"
+        ]
+      ]
+    },
+    {
+      "san": "Qe7",
+      "mark": "??",
+      "note": "Quieren defender h7 por la séptima fila, pero ya no basta: hay un mate forzado. Había que jugar 10...Axe5."
+    },
+    {
+      "san": "Qxh7+",
+      "mark": "!!",
+      "note": "¡Sacrificio de dama! Saca al rey de su refugio, y ya no podrá volver.",
+      "arrows": [
+        [
+          "h7",
+          "g8"
+        ]
+      ]
+    },
+    {
+      "san": "Kxh7",
+      "note": "Es la única jugada legal."
+    },
+    {
+      "san": "Nxf6+",
+      "mark": "!",
+      "note": "Jaque doble: del caballo y del alfil de d3, que estaba detrás de él.",
+      "arrows": [
+        [
+          "f6",
+          "h7"
+        ],
+        [
+          "d3",
+          "h7"
+        ]
+      ]
+    },
+    {
+      "san": "Kh6",
+      "note": "El rey sale a campo abierto, porque volver a la esquina era peor.",
+      "variation": {
+        "name": "¿Y si 12...Rh8?",
+        "moves": [
+          "Kh8",
+          "Ng6#"
+        ],
+        "note": "Mate con el otro caballo: el de f6 vigila g8 y h7."
+      }
+    },
+    {
+      "san": "Neg4+",
+      "note": "Los caballos trabajan juntos: uno da jaque y el otro lo defiende.",
+      "arrows": [
+        [
+          "g4",
+          "h6"
+        ],
+        [
+          "f6",
+          "g4"
+        ]
+      ]
+    },
+    {
+      "san": "Kg5",
+      "note": "Única jugada. Desde aquí, el rey negro no tendrá ni una sola elección."
+    },
+    {
+      "san": "h4+",
+      "note": "Hasta los peones participan en la caza.",
+      "arrows": [
+        [
+          "h4",
+          "g5"
+        ]
+      ]
+    },
+    {
+      "san": "Kf4",
+      "note": "Otra vez obligada. El rey ya está en campo blanco."
+    },
+    {
+      "san": "g3+",
+      "note": "Otro peón lo empuja un poco más lejos de casa.",
+      "arrows": [
+        [
+          "g3",
+          "f4"
+        ]
+      ]
+    },
+    {
+      "san": "Kf3",
+      "note": "Única jugada. El rey camina entre las piezas blancas."
+    },
+    {
+      "san": "Be2+",
+      "note": "El jaque obliga al rey a seguir bajando. Había un mate aún más rápido, que Alekhine encontró después.",
+      "arrows": [
+        [
+          "e2",
+          "f3"
+        ]
+      ],
+      "variation": {
+        "name": "¿Y si 16.O-O?",
+        "moves": [
+          "O-O",
+          "gxf6",
+          "Nh2#"
+        ],
+        "note": "Sin dar jaque: el rey negro está encerrado y no puede evitar Ch2 mate."
+      }
+    },
+    {
+      "san": "Kg2",
+      "note": "Única jugada. Ya está en la segunda fila."
+    },
+    {
+      "san": "Rh2+",
+      "note": "La torre entra en juego con jaque, defendida por el caballo de g4.",
+      "arrows": [
+        [
+          "h2",
+          "g2"
+        ],
+        [
+          "g4",
+          "h2"
+        ]
+      ]
+    },
+    {
+      "san": "Kg1",
+      "note": "El rey negro ha llegado a la casilla donde debería estar enrocado el blanco."
+    },
+    {
+      "san": "Kd2#",
+      "mark": "!!",
+      "note": "Mate: el rey se aparta y descubre la torre de a1. Enrocar largo también era mate, pero Lasker prefirió mover una sola pieza.",
+      "arrows": [
+        [
+          "a1",
+          "g1"
+        ]
+      ]
+    }
+  ]
+}

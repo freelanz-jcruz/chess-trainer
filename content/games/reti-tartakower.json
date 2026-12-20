@@ -1,0 +1,199 @@
+{
+  "id": "reti-tartakower",
+  "title": "El jaque doble de Réti",
+  "white": {
+    "name": "Richard Réti",
+    "player": "reti"
+  },
+  "black": {
+    "name": "Savielly Tartakower"
+  },
+  "place": "Viena, 1910",
+  "year": 1910,
+  "result": "1-0",
+  "eco": "B15",
+  "opening": "Defensa Caro-Kann",
+  "summary": "Réti entrega la dama para dar un jaque doble y gana en once jugadas. Una lección corta sobre el peligro de dejar el rey en el centro.",
+  "steps": [
+    {
+      "san": "e4",
+      "note": "Peón al centro. Juega Richard Réti, de 20 años, contra Savielly Tartakower, otro de los jóvenes talentos de Viena."
+    },
+    {
+      "san": "c6",
+      "note": "Es la Defensa Caro-Kann: prepara el avance d5 con el apoyo de un peón."
+    },
+    {
+      "san": "d4",
+      "note": "Ocupa el centro con dos peones y abre paso a sus dos alfiles."
+    },
+    {
+      "san": "d5",
+      "note": "Las negras atacan el centro, como tenían previsto.",
+      "arrows": [
+        [
+          "d5",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "Nc3",
+      "note": "Desarrolla un caballo y defiende e4.",
+      "arrows": [
+        [
+          "c3",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "dxe4",
+      "note": "Cambian los peones del centro."
+    },
+    {
+      "san": "Nxe4",
+      "note": "Recupera el peón y deja el caballo muy bien situado."
+    },
+    {
+      "san": "Nf6",
+      "note": "Desarrollan y retan al caballo de e4.",
+      "arrows": [
+        [
+          "f6",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "Qd3",
+      "note": "Defiende el caballo con la dama para poder enrocar pronto por el lado largo. Lo más habitual es cambiar los caballos.",
+      "arrows": [
+        [
+          "d3",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "e5",
+      "mark": "?!",
+      "note": "Abren el centro, pero su rey sigue ahí y tienen una sola pieza fuera. Stockfish prefería 5...Cxe4."
+    },
+    {
+      "san": "dxe5",
+      "note": "Acepta el peón. La columna d queda abierta, y será la clave de la partida."
+    },
+    {
+      "san": "Qa5+",
+      "note": "Jaque para recuperar el peón de e5. Cambiar las damas era más seguro.",
+      "arrows": [
+        [
+          "a5",
+          "e1"
+        ],
+        [
+          "a5",
+          "e5"
+        ]
+      ]
+    },
+    {
+      "san": "Bd2",
+      "note": "Tapa el jaque, ataca a la dama y deja todo listo para enrocar.",
+      "arrows": [
+        [
+          "d2",
+          "a5"
+        ]
+      ]
+    },
+    {
+      "san": "Qxe5",
+      "note": "Recuperan el peón. El caballo de e4 está clavado contra el rey y atacado dos veces.",
+      "arrows": [
+        [
+          "e5",
+          "e1"
+        ],
+        [
+          "f6",
+          "e4"
+        ]
+      ]
+    },
+    {
+      "san": "O-O-O",
+      "mark": "!",
+      "note": "Réti ofrece el caballo. A cambio, su torre llega a la columna d, justo detrás de la dama.",
+      "arrows": [
+        [
+          "d1",
+          "d8"
+        ]
+      ]
+    },
+    {
+      "san": "Nxe4",
+      "mark": "??",
+      "note": "Aceptan el regalo y pierden. Era el momento de desarrollar y proteger el rey con 8...Ae7."
+    },
+    {
+      "san": "Qd8+",
+      "mark": "!!",
+      "note": "¡Entrega la dama! Solo busca atraer al rey a d8, delante de la torre y del alfil.",
+      "arrows": [
+        [
+          "d8",
+          "e8"
+        ]
+      ]
+    },
+    {
+      "san": "Kxd8",
+      "note": "Es la única jugada legal."
+    },
+    {
+      "san": "Bg5+",
+      "mark": "!!",
+      "note": "Jaque doble: de la torre y del alfil a la vez. Solo se puede mover el rey. Según las crónicas de la época, Tartakower se rindió aquí.",
+      "arrows": [
+        [
+          "d1",
+          "d8"
+        ],
+        [
+          "g5",
+          "d8"
+        ]
+      ]
+    },
+    {
+      "san": "Kc7",
+      "note": "El rey tiene dos casillas, y en las dos le espera el mate.",
+      "variation": {
+        "name": "¿Y si 10...Re8?",
+        "moves": [
+          "Ke8",
+          "Rd8#"
+        ],
+        "note": "Aquí el mate lo da la torre, defendida por el alfil de g5."
+      }
+    },
+    {
+      "san": "Bd8#",
+      "mark": "!!",
+      "note": "Mate. La torre defiende al alfil y vigila d6 y d7; las demás salidas las tapan el alfil y las propias piezas negras.",
+      "arrows": [
+        [
+          "d8",
+          "c7"
+        ],
+        [
+          "d1",
+          "d8"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "title": {
+    "from": "El jaque doble de Réti",
+    "to": "Réti’s Double Check"
+  },
+  "place": {
+    "from": "Viena, 1910",
+    "to": "Vienna, 1910"
+  },
+  "opening": {
+    "from": "Defensa Caro-Kann",
+    "to": "Caro-Kann Defence"
+  },
+  "summary": {
+    "from": "Réti entrega la dama para dar un jaque doble y gana en once jugadas. Una lección corta sobre el peligro de dejar el rey en el centro.",
+    "to": "Réti gives up his queen to deliver a double check and wins in eleven moves. A short lesson on the danger of leaving the king in the centre."
+  },
+  "white.name": {
+    "from": "Richard Réti",
+    "to": "Richard Réti"
+  },
+  "black.name": {
+    "from": "Savielly Tartakower",
+    "to": "Savielly Tartakower"
+  },
+  "steps.0.note": {
+    "from": "Peón al centro. Juega Richard Réti, de 20 años, contra Savielly Tartakower, otro de los jóvenes talentos de Viena.",
+    "to": "Pawn to the centre. Richard Réti, aged 20, plays Savielly Tartakower, another of Vienna’s young talents."
+  },
+  "steps.1.note": {
+    "from": "Es la Defensa Caro-Kann: prepara el avance d5 con el apoyo de un peón.",
+    "to": "This is the Caro-Kann Defence: it prepares the d5 advance with a pawn’s support."
+  },
+  "steps.2.note": {
+    "from": "Ocupa el centro con dos peones y abre paso a sus dos alfiles.",
+    "to": "Takes the centre with two pawns and opens the way for both bishops."
+  },
+  "steps.3.note": {
+    "from": "Las negras atacan el centro, como tenían previsto.",
+    "to": "Black strikes at the centre, as planned."
+  },
+  "steps.4.note": {
+    "from": "Desarrolla un caballo y defiende e4.",
+    "to": "Develops a knight and defends e4."
+  },
+  "steps.5.note": {
+    "from": "Cambian los peones del centro.",
+    "to": "Black trades the central pawns."
+  },
+  "steps.6.note": {
+    "from": "Recupera el peón y deja el caballo muy bien situado.",
+    "to": "Wins the pawn back and leaves the knight very well placed."
+  },
+  "steps.7.note": {
+    "from": "Desarrollan y retan al caballo de e4.",
+    "to": "Black develops and challenges the e4 knight."
+  },
+  "steps.8.note": {
+    "from": "Defiende el caballo con la dama para poder enrocar pronto por el lado largo. Lo más habitual es cambiar los caballos.",
+    "to": "Defends the knight with the queen, to castle long soon. The usual choice is to trade knights."
+  },
+  "steps.9.note": {
+    "from": "Abren el centro, pero su rey sigue ahí y tienen una sola pieza fuera. Stockfish prefería 5...Cxe4.",
+    "to": "Black opens the centre, but the king is still there and only one piece is out. Stockfish preferred 5...Nxe4."
+  },
+  "steps.10.note": {
+    "from": "Acepta el peón. La columna d queda abierta, y será la clave de la partida.",
+    "to": "Accepts the pawn. The d-file is now open, and it will be the key to the game."
+  },
+  "steps.11.note": {
+    "from": "Jaque para recuperar el peón de e5. Cambiar las damas era más seguro.",
+    "to": "A check to win back the e5 pawn. Trading queens was safer."
+  },
+  "steps.12.note": {
+    "from": "Tapa el jaque, ataca a la dama y deja todo listo para enrocar.",
+    "to": "Blocks the check, attacks the queen and gets everything ready to castle."
+  },
+  "steps.13.note": {
+    "from": "Recuperan el peón. El caballo de e4 está clavado contra el rey y atacado dos veces.",
+    "to": "Black regains the pawn. The e4 knight is pinned to the king and attacked twice."
+  },
+  "steps.14.note": {
+    "from": "Réti ofrece el caballo. A cambio, su torre llega a la columna d, justo detrás de la dama.",
+    "to": "Réti offers the knight. In return, his rook reaches the d-file, right behind the queen."
+  },
+  "steps.15.note": {
+    "from": "Aceptan el regalo y pierden. Era el momento de desarrollar y proteger el rey con 8...Ae7.",
+    "to": "Black accepts the gift and loses. It was time to develop and protect the king with 8...Be7."
+  },
+  "steps.16.note": {
+    "from": "¡Entrega la dama! Solo busca atraer al rey a d8, delante de la torre y del alfil.",
+    "to": "He gives up the queen! The only aim is to lure the king to d8, in front of the rook and bishop."
+  },
+  "steps.17.note": {
+    "from": "Es la única jugada legal.",
+    "to": "It is the only legal move."
+  },
+  "steps.18.note": {
+    "from": "Jaque doble: de la torre y del alfil a la vez. Solo se puede mover el rey. Según las crónicas de la época, Tartakower se rindió aquí.",
+    "to": "Double check: from the rook and the bishop at once. Only the king can move. According to reports of the time, Tartakower resigned here."
+  },
+  "steps.19.note": {
+    "from": "El rey tiene dos casillas, y en las dos le espera el mate.",
+    "to": "The king has two squares, and mate awaits on both."
+  },
+  "steps.19.variation.name": {
+    "from": "¿Y si 10...Re8?",
+    "to": "What about 10...Ke8?"
+  },
+  "steps.19.variation.note": {
+    "from": "Aquí el mate lo da la torre, defendida por el alfil de g5.",
+    "to": "Here the rook gives mate, defended by the g5 bishop."
+  },
+  "steps.20.note": {
+    "from": "Mate. La torre defiende al alfil y vigila d6 y d7; las demás salidas las tapan el alfil y las propias piezas negras.",
+    "to": "Checkmate. The rook defends the bishop and watches d6 and d7; the bishop and Black’s own pieces block every other way out."
+  }
+}

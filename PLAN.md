@@ -407,7 +407,7 @@ Todo acceso envuelto en `try/catch` (modo privado o almacenamiento bloqueado →
 | **9** ✅ | **Idiomas: inglés** (y otros más adelante). Interfaz y contenido traducidos, español en la raíz e inglés en `/en/`, notación con las letras de cada idioma, aviso para cambiar según el navegador y selector en la cabecera y en Ajustes; detalle en la sección 13. |
 
 | **10** | **Partidas famosas comentadas**, con índice por jugador; detalle en la sección 16. **10a** ✅ formato, visor y la partida de la Ópera (Morphy, París 1858), con el tono ya validado. **10b** ✅ la Inmortal y la Siempreviva (Anderssen). Siguiente: más partidas. |
-| **11** | **Blog**, con las biografías de los jugadores como primeros artículos; detalle en la sección 17. **11a** (en curso): sistema de artículos y biografía de Morphy, para validar diseño y tono. **11b**: Anderssen y siguientes. |
+| **11** | **Blog**, con las biografías de los jugadores como primeros artículos; detalle en la sección 17. **11a** (hecha): sistema de artículos y biografías de Morphy y Anderssen. **11b**: biografías de Rubinstein, Edward Lasker y Réti, a la vez que sus partidas. |
 
 ---
 
@@ -582,6 +582,7 @@ Partidas históricas para ver jugada a jugada, con una explicación de cada movi
 - **Validación:** `npm run validate` comprueba que jugadas y variantes son legales, que cada jugada tiene nota (máx. 170 caracteres), que el resultado cuadra y que el análisis corresponde a la partida.
 - **Tono:** notas breves, una idea por jugada, pensadas para quien empieza; `morphy-opera.json` es el modelo.
 - **Datos dudosos:** la Inmortal pudo acabar antes del mate (lo dice su nota); la Siempreviva va sin lugar, porque no está demostrado que se jugara en Berlín.
+- **Datos dudosos (segunda tanda):** en Réti–Tartakower, las crónicas de 1910 acaban en 10.Ag5+, con abandono; lo dice su nota. El orden de jugadas de Lasker–Thomas varía según la fuente: se usa el que Edward Winter considera más probable.
 - **Siguientes:** más partidas de Morphy y otros jugadores clásicos.
 
 ---

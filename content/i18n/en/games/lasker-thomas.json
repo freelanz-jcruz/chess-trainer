@@ -1,0 +1,182 @@
+{
+  "title": {
+    "from": "La caza del rey",
+    "to": "The King Hunt"
+  },
+  "place": {
+    "from": "Londres, 1912",
+    "to": "London, 1912"
+  },
+  "opening": {
+    "from": "Defensa Holandesa",
+    "to": "Dutch Defence"
+  },
+  "summary": {
+    "from": "Lasker entrega la dama y obliga al rey negro a cruzar el tablero entero, hasta recibir mate en la primera fila.",
+    "to": "Lasker gives up his queen and forces the black king to cross the whole board, until it is mated on the first rank."
+  },
+  "white.name": {
+    "from": "Edward Lasker",
+    "to": "Edward Lasker"
+  },
+  "black.name": {
+    "from": "George Thomas",
+    "to": "George Thomas"
+  },
+  "steps.0.note": {
+    "from": "Peón al centro. Juega Edward Lasker, un ingeniero alemán recién llegado a Londres, contra George Thomas, campeón del club que visita.",
+    "to": "Pawn to the centre. Edward Lasker, a German engineer newly arrived in London, plays George Thomas, champion of the club he is visiting."
+  },
+  "steps.1.note": {
+    "from": "Abren paso al alfil de f8 sin mostrar todavía su plan.",
+    "to": "Black opens the way for the f8 bishop without revealing a plan yet."
+  },
+  "steps.2.note": {
+    "from": "Desarrolla el caballo y controla e5.",
+    "to": "Develops the knight and controls e5."
+  },
+  "steps.3.note": {
+    "from": "Es la Defensa Holandesa. El peón controla e4, pero debilita un poco al rey.",
+    "to": "This is the Dutch Defence. The pawn controls e4, but weakens the king a little."
+  },
+  "steps.4.note": {
+    "from": "Desarrolla y apoya el avance e4.",
+    "to": "Develops and supports the e4 advance."
+  },
+  "steps.5.note": {
+    "from": "Otra pieza que vigila e4.",
+    "to": "Another piece guarding e4."
+  },
+  "steps.6.note": {
+    "from": "Clava el caballo contra la dama.",
+    "to": "Pins the knight to the queen."
+  },
+  "steps.7.note": {
+    "from": "Deshacen la clavada y preparan el enroque.",
+    "to": "Black breaks the pin and prepares to castle."
+  },
+  "steps.8.note": {
+    "from": "Cambia el alfil por el caballo: era una de las piezas que impedían jugar e4.",
+    "to": "Trades the bishop for the knight, one of the pieces that was stopping e4."
+  },
+  "steps.9.note": {
+    "from": "Recapturan con el alfil, que apunta a d4.",
+    "to": "Black recaptures with the bishop, which aims at d4."
+  },
+  "steps.10.note": {
+    "from": "El avance que buscaba: abre el centro para sus piezas.",
+    "to": "The advance White wanted: it opens the centre for the pieces."
+  },
+  "steps.11.note": {
+    "from": "Capturan, y la columna f queda abierta para la torre.",
+    "to": "Black captures, and the f-file opens for the rook."
+  },
+  "steps.12.note": {
+    "from": "El caballo ocupa el centro y ataca el alfil de f6.",
+    "to": "The knight takes the centre and attacks the f6 bishop."
+  },
+  "steps.13.note": {
+    "from": "Preparan Ab7. Stockfish prefería retirar el alfil con 7...Ae7 para conservarlo.",
+    "to": "Black prepares Bb7. Stockfish preferred to keep the bishop with 7...Be7."
+  },
+  "steps.14.note": {
+    "from": "El segundo caballo salta al centro y despeja el camino de la dama hacia h5.",
+    "to": "The second knight jumps to the centre and clears the queen’s path to h5."
+  },
+  "steps.15.note": {
+    "from": "El rey se pone a salvo, o eso parece.",
+    "to": "The king gets to safety, or so it seems."
+  },
+  "steps.16.note": {
+    "from": "Apunta a h7, junto al rey. Pero permitía 9...Axe5, y las negras quedaban mejor.",
+    "to": "Aims at h7, next to the king. But it allowed 9...Bxe5, with the better game for Black."
+  },
+  "steps.17.note": {
+    "from": "Desarrollan y atacan el caballo de e4, pero dejan pasar la oportunidad de cambiar en e5.",
+    "to": "Black develops and attacks the e4 knight, but misses the chance to trade on e5."
+  },
+  "steps.18.note": {
+    "from": "La dama se suma al ataque. Amenaza Cxf6+ y después Dxh7 mate.",
+    "to": "The queen joins the attack. White threatens Nxf6+ followed by Qxh7 mate."
+  },
+  "steps.19.note": {
+    "from": "Quieren defender h7 por la séptima fila, pero ya no basta: hay un mate forzado. Había que jugar 10...Axe5.",
+    "to": "Black wants to defend h7 along the seventh rank, but that is no longer enough: there is a forced mate. 10...Bxe5 was necessary."
+  },
+  "steps.20.note": {
+    "from": "¡Sacrificio de dama! Saca al rey de su refugio, y ya no podrá volver.",
+    "to": "A queen sacrifice! It drags the king out of its shelter, and it will never get back."
+  },
+  "steps.21.note": {
+    "from": "Es la única jugada legal.",
+    "to": "It is the only legal move."
+  },
+  "steps.22.note": {
+    "from": "Jaque doble: del caballo y del alfil de d3, que estaba detrás de él.",
+    "to": "Double check: from the knight and from the d3 bishop, which was hidden behind it."
+  },
+  "steps.23.note": {
+    "from": "El rey sale a campo abierto, porque volver a la esquina era peor.",
+    "to": "The king steps into the open, because going back to the corner was worse."
+  },
+  "steps.23.variation.name": {
+    "from": "¿Y si 12...Rh8?",
+    "to": "What about 12...Kh8?"
+  },
+  "steps.23.variation.note": {
+    "from": "Mate con el otro caballo: el de f6 vigila g8 y h7.",
+    "to": "Mate with the other knight: the one on f6 watches g8 and h7."
+  },
+  "steps.24.note": {
+    "from": "Los caballos trabajan juntos: uno da jaque y el otro lo defiende.",
+    "to": "The knights work together: one gives check and the other defends it."
+  },
+  "steps.25.note": {
+    "from": "Única jugada. Desde aquí, el rey negro no tendrá ni una sola elección.",
+    "to": "The only move. From here on, the black king will not have a single choice."
+  },
+  "steps.26.note": {
+    "from": "Hasta los peones participan en la caza.",
+    "to": "Even the pawns join the hunt."
+  },
+  "steps.27.note": {
+    "from": "Otra vez obligada. El rey ya está en campo blanco.",
+    "to": "Forced again. The king is now in White’s half of the board."
+  },
+  "steps.28.note": {
+    "from": "Otro peón lo empuja un poco más lejos de casa.",
+    "to": "Another pawn pushes it a little further from home."
+  },
+  "steps.29.note": {
+    "from": "Única jugada. El rey camina entre las piezas blancas.",
+    "to": "The only move. The king walks among the white pieces."
+  },
+  "steps.30.note": {
+    "from": "El jaque obliga al rey a seguir bajando. Había un mate aún más rápido, que Alekhine encontró después.",
+    "to": "The check forces the king further down. There was an even faster mate, which Alekhine found later."
+  },
+  "steps.30.variation.name": {
+    "from": "¿Y si 16.O-O?",
+    "to": "What about 16.O-O?"
+  },
+  "steps.30.variation.note": {
+    "from": "Sin dar jaque: el rey negro está encerrado y no puede evitar Ch2 mate.",
+    "to": "Without giving check: the black king is trapped and cannot avoid Nh2 mate."
+  },
+  "steps.31.note": {
+    "from": "Única jugada. Ya está en la segunda fila.",
+    "to": "The only move. It is already on the second rank."
+  },
+  "steps.32.note": {
+    "from": "La torre entra en juego con jaque, defendida por el caballo de g4.",
+    "to": "The rook comes into play with check, defended by the g4 knight."
+  },
+  "steps.33.note": {
+    "from": "El rey negro ha llegado a la casilla donde debería estar enrocado el blanco.",
+    "to": "The black king has reached the square where White’s castled king would normally stand."
+  },
+  "steps.34.note": {
+    "from": "Mate: el rey se aparta y descubre la torre de a1. Enrocar largo también era mate, pero Lasker prefirió mover una sola pieza.",
+    "to": "Checkmate: the king steps aside and uncovers the a1 rook. Castling long was also mate, but Lasker preferred to move just one piece."
+  }
+}

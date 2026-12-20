@@ -1,0 +1,250 @@
+{
+  "title": {
+    "from": "La Inmortal de Rubinstein",
+    "to": "Rubinstein’s Immortal"
+  },
+  "place": {
+    "from": "Łódź, 1907",
+    "to": "Łódź, 1907"
+  },
+  "opening": {
+    "from": "Defensa Semi-Tarrasch",
+    "to": "Semi-Tarrasch Defence"
+  },
+  "summary": {
+    "from": "Rubinstein gana tiempo jugada a jugada, coloca todas sus piezas y remata con una combinación en la que entrega la dama y una torre.",
+    "to": "Rubinstein gains time move by move, places all his pieces and finishes with a combination in which he gives up his queen and a rook."
+  },
+  "white.name": {
+    "from": "Gersz Rotlewi",
+    "to": "Gersz Rotlewi"
+  },
+  "black.name": {
+    "from": "Akiba Rubinstein",
+    "to": "Akiba Rubinstein"
+  },
+  "steps.0.note": {
+    "from": "Peón al centro. Las blancas las lleva Gersz Rotlewi; el protagonista, Akiba Rubinstein, juega esta vez con negras.",
+    "to": "Pawn to the centre. Gersz Rotlewi has White; our hero, Akiba Rubinstein, plays Black this time."
+  },
+  "steps.1.note": {
+    "from": "Las negras ocupan también el centro.",
+    "to": "Black also takes a share of the centre."
+  },
+  "steps.2.note": {
+    "from": "Desarrolla el caballo y controla e5.",
+    "to": "Develops the knight and controls e5."
+  },
+  "steps.3.note": {
+    "from": "Apoyan el peón de d5 y abren paso al alfil de f8.",
+    "to": "Supports the d5 pawn and opens the way for the f8 bishop."
+  },
+  "steps.4.note": {
+    "from": "Sólida, pero encierra al alfil de c1, que tendrá que salir por b2.",
+    "to": "Solid, but it shuts in the c1 bishop, which will have to come out via b2."
+  },
+  "steps.5.note": {
+    "from": "Atacan el centro blanco.",
+    "to": "Attacks White’s centre."
+  },
+  "steps.6.note": {
+    "from": "Las blancas hacen lo mismo en el otro lado.",
+    "to": "White does the same on the other side."
+  },
+  "steps.7.note": {
+    "from": "Desarrollan y presionan d4.",
+    "to": "Develops and puts pressure on d4."
+  },
+  "steps.8.note": {
+    "from": "Desarrolla y presiona d5.",
+    "to": "Develops and puts pressure on d5."
+  },
+  "steps.9.note": {
+    "from": "Mira el tablero: las dos posiciones son idénticas. A partir de aquí, cada jugada perdida se notará.",
+    "to": "Look at the board: the two positions are identical. From here on, every wasted move will show."
+  },
+  "steps.10.note": {
+    "from": "Deshace la tensión del centro, pero ayuda a las negras a sacar su alfil.",
+    "to": "Releases the tension in the centre, but helps Black bring out the bishop."
+  },
+  "steps.11.note": {
+    "from": "Recuperan el peón y desarrollan a la vez.",
+    "to": "Black regains the pawn and develops at the same time."
+  },
+  "steps.12.note": {
+    "from": "Prepara b4 para ganar espacio.",
+    "to": "Prepares b4 to gain space."
+  },
+  "steps.13.note": {
+    "from": "Rubinstein prepara lo mismo: b5.",
+    "to": "Rubinstein prepares the same thing: b5."
+  },
+  "steps.14.note": {
+    "from": "Gana espacio atacando el alfil.",
+    "to": "Gains space by attacking the bishop."
+  },
+  "steps.15.note": {
+    "from": "El alfil se retira a una buena casilla, desde la que mira a h2.",
+    "to": "The bishop retreats to a good square, from where it looks at h2."
+  },
+  "steps.16.note": {
+    "from": "El alfil sale por fin a la gran diagonal.",
+    "to": "The bishop finally comes out to the long diagonal."
+  },
+  "steps.17.note": {
+    "from": "El rey, a salvo. El blanco sigue en el centro.",
+    "to": "The king is safe. White’s is still in the centre."
+  },
+  "steps.18.note": {
+    "from": "La dama no está bien aquí: en la columna d estará expuesta a una torre y tendrá que volver a mover.",
+    "to": "The queen is not well placed here: on the d-file it will be exposed to a rook and will have to move again."
+  },
+  "steps.19.note": {
+    "from": "La dama negra sí elige una buena casilla, y deja d8 libre para la torre.",
+    "to": "Black’s queen does choose a good square, and leaves d8 free for the rook."
+  },
+  "steps.20.note": {
+    "from": "Desarrolla, pero pierde un tiempo: ahora las negras capturarán en c4 y el alfil tendrá que mover otra vez.",
+    "to": "Develops, but loses a tempo: now Black will take on c4 and the bishop will have to move again."
+  },
+  "steps.21.note": {
+    "from": "Rubinstein ha esperado a que el alfil se moviera para capturar.",
+    "to": "Rubinstein waited for the bishop to move before taking."
+  },
+  "steps.22.note": {
+    "from": "Recupera el peón con su segunda jugada de alfil.",
+    "to": "Regains the pawn with a second bishop move."
+  },
+  "steps.23.note": {
+    "from": "Otro tiempo ganado: ataca el alfil y prepara Ab7.",
+    "to": "Another tempo gained: it attacks the bishop and prepares Bb7."
+  },
+  "steps.24.note": {
+    "from": "Es la tercera jugada de este alfil.",
+    "to": "This is the bishop’s third move."
+  },
+  "steps.25.note": {
+    "from": "La torre se coloca frente a la dama blanca. Hay piezas en medio, pero la amenaza está en el aire.",
+    "to": "The rook lines up against the white queen. There are pieces in between, but the threat is in the air."
+  },
+  "steps.26.note": {
+    "from": "La dama tiene que apartarse: otra jugada perdida.",
+    "to": "The queen has to step aside: another lost move."
+  },
+  "steps.27.note": {
+    "from": "El segundo alfil toma la gran diagonal. Los dos apuntan ya hacia el rey blanco.",
+    "to": "The second bishop takes the long diagonal. Both now point towards White’s king."
+  },
+  "steps.28.note": {
+    "from": "Compara otra vez: las posiciones son casi iguales, pero la torre negra ya está en d8 y además mueven las negras.",
+    "to": "Compare again: the positions are almost the same, but Black’s rook is already on d8 and it is Black’s move too."
+  },
+  "steps.29.note": {
+    "from": "Despeja la diagonal del alfil de b7 y ofrece cambiarse por el caballo que protege al rey blanco.",
+    "to": "Clears the b7 bishop’s diagonal and offers to trade off the knight that protects White’s king."
+  },
+  "steps.30.note": {
+    "from": "Cambia los caballos, y el rey pierde a su mejor defensor.",
+    "to": "Trades knights, and the king loses its best defender."
+  },
+  "steps.31.note": {
+    "from": "Amenazan 17...Axh2+: si el rey captura, Dd6+ recupera la pieza de d3 y gana un peón.",
+    "to": "Black threatens 17...Bxh2+: if the king takes, Qd6+ wins back the piece on d3, with an extra pawn."
+  },
+  "steps.32.note": {
+    "from": "Echa al alfil y evita la amenaza, pero debilita las casillas junto al rey. Stockfish prefería 17.h3 o 17.Tfd1.",
+    "to": "Drives the bishop away and stops the threat, but weakens the squares around the king. Stockfish preferred 17.h3 or 17.Rfd1."
+  },
+  "steps.33.note": {
+    "from": "Retroceden un paso para volver por b6, en dirección al rey.",
+    "to": "Steps back in order to return via b6, towards the king."
+  },
+  "steps.34.note": {
+    "from": "Busca espacio, pero abre la diagonal que va de b6 a g1, justo hacia su rey.",
+    "to": "Looks for space, but opens the diagonal from b6 to g1, straight towards the king."
+  },
+  "steps.35.note": {
+    "from": "La última pieza entra en juego. Todas las negras están ya bien colocadas.",
+    "to": "The last piece comes into play. All of Black’s are now well placed."
+  },
+  "steps.36.note": {
+    "from": "Ataca el caballo, pero es un error: despeja del todo la gran diagonal del alfil de b7.",
+    "to": "Attacks the knight, but it is a mistake: it completely clears the b7 bishop’s long diagonal."
+  },
+  "steps.37.note": {
+    "from": "Antes de salvar el caballo, jaque. El alfil se apodera de la diagonal abierta.",
+    "to": "Before saving the knight, a check. The bishop seizes the open diagonal."
+  },
+  "steps.38.note": {
+    "from": "El rey se esconde en la esquina, pero allí tendrá muy pocas casillas.",
+    "to": "The king hides in the corner, but it will have very few squares there."
+  },
+  "steps.39.note": {
+    "from": "El caballo no se retira: salta hacia el rey y apunta a h2.",
+    "to": "The knight does not retreat: it jumps towards the king and aims at h2."
+  },
+  "steps.40.note": {
+    "from": "Tapa la gran diagonal y ataca el alfil de b7. Capturar el caballo tampoco salvaba a las blancas.",
+    "to": "Blocks the long diagonal and attacks the b7 bishop. Taking the knight would not have saved White either."
+  },
+  "steps.40.variation.name": {
+    "from": "¿Y si 21.Dxg4?",
+    "to": "What about 21.Qxg4?"
+  },
+  "steps.40.variation.note": {
+    "from": "Las negras recuperan la pieza, y sus torres y alfiles dominan el tablero.",
+    "to": "Black wins the piece back, and the rooks and bishops dominate the board."
+  },
+  "steps.41.note": {
+    "from": "La dama se une al ataque y amenaza mate en h2.",
+    "to": "The queen joins the attack and threatens mate on h2."
+  },
+  "steps.42.note": {
+    "from": "Para el mate y ataca a la dama. Parece que las negras tienen que retirarse…",
+    "to": "Stops the mate and attacks the queen. It looks as if Black has to retreat…"
+  },
+  "steps.43.note": {
+    "from": "¡Deja la dama atacada! La torre elimina al caballo que defendía el alfil de e4.",
+    "to": "Black leaves the queen under attack! The rook removes the knight that was defending the e4 bishop."
+  },
+  "steps.44.note": {
+    "from": "Aceptan la dama. Capturar la torre llevaba al mate enseguida.",
+    "to": "White accepts the queen. Taking the rook led to mate at once."
+  },
+  "steps.44.variation.name": {
+    "from": "¿Y si 23.Axc3?",
+    "to": "What about 23.Bxc3?"
+  },
+  "steps.44.variation.note": {
+    "from": "La dama blanca no puede defender e4 y h2 a la vez.",
+    "to": "The white queen cannot defend e4 and h2 at the same time."
+  },
+  "steps.45.note": {
+    "from": "¡Y ahora una torre! La dama blanca defiende e4 y h2, y esta jugada la obliga a abandonar una de las dos.",
+    "to": "And now a rook! The white queen defends e4 and h2, and this move forces it to abandon one of them."
+  },
+  "steps.46.note": {
+    "from": "Capturan la torre. Ya no hay defensa: cualquier otra jugada también pierde.",
+    "to": "White takes the rook. There is no defence any more: every other move loses too."
+  },
+  "steps.46.variation.name": {
+    "from": "¿Y si 24.De1?",
+    "to": "What about 24.Qe1?"
+  },
+  "steps.46.variation.note": {
+    "from": "La torre da mate con ayuda del caballo, y el alfil de b6 vigila g1.",
+    "to": "The rook gives mate with the knight’s help, and the b6 bishop watches g1."
+  },
+  "steps.47.note": {
+    "from": "Con la dama desviada, el alfil captura en e4 y da jaque por la gran diagonal.",
+    "to": "With the queen lured away, the bishop takes on e4 and gives check along the long diagonal."
+  },
+  "steps.48.note": {
+    "from": "La dama se interpone, pero queda clavada contra el rey.",
+    "to": "The queen steps in between, but it is now pinned to the king."
+  },
+  "steps.49.note": {
+    "from": "Amenaza Txh2 mate, y la dama clavada no puede defender. Rotlewi se rindió: solo podía retrasarlo unas jugadas.",
+    "to": "Black threatens Rxh2 mate, and the pinned queen cannot defend. Rotlewi resigned: he could only delay it for a few moves."
+  }
+}
