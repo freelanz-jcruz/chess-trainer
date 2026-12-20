@@ -18,7 +18,8 @@ import LandingBoard from '@/components/landing/LandingBoard';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { withBase } from '@/lib/base-path';
-import { curriculum, curriculumIn, openings, puzzles } from '@/lib/content/load';
+import { articleForPlayer, thumbUrl } from '@/lib/content/blog';
+import { curriculum, curriculumIn, famousGames, gamesByPlayerIn, openings, puzzles } from '@/lib/content/load';
 import { absoluteUrl, pageMetadata } from '@/lib/site';
 import { getMessages, type Locale } from '@/lib/i18n';
 import { routeHref } from '@/lib/i18n/routes';
@@ -37,34 +38,36 @@ const FEATURE_ICONS: React.ElementType[] = [GraduationCap, Route, Puzzle, Cpu, H
 
 /**
  * Datos estructurados (schema.org) para los buscadores: la app como aplicación web educativa y gratuita,
- * y las preguntas frecuentes.
+ * y las preguntas frecuentes. Van en un solo objeto con `@graph`, no en una lista: algunos lectores de
+ * JSON-LD (p. ej. extensiones de Safari) esperan un objeto con `@context` y fallan con una lista.
  */
 function structuredData(locale: Locale) {
   const t = getMessages(locale);
   const ti = t.info;
-  return [
-  {
+  return {
     '@context': 'https://schema.org',
-    '@type': 'WebApplication',
-    name: t.appName,
-    url: absoluteUrl(routeHref(locale, { name: 'home' })),
-    description: ti.description,
-    image: absoluteUrl('/icons/icon-512.png'),
-    inLanguage: locale,
-    applicationCategory: 'EducationalApplication',
-    operatingSystem: 'Any',
-    browserRequirements: ti.browserRequirements,
-    isAccessibleForFree: true,
-    offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
-    license: 'https://www.gnu.org/licenses/gpl-3.0.html',
-    author: { '@type': 'Organization', name: 'freelanz.es', url: 'https://freelanz.es' },
-  },
-  {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: ti.faq.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
-  },
-  ];
+    '@graph': [
+      {
+        '@type': 'WebApplication',
+        name: t.appName,
+        url: absoluteUrl(routeHref(locale, { name: 'home' })),
+        description: ti.description,
+        image: absoluteUrl('/icons/icon-512.png'),
+        inLanguage: locale,
+        applicationCategory: 'EducationalApplication',
+        operatingSystem: 'Any',
+        browserRequirements: ti.browserRequirements,
+        isAccessibleForFree: true,
+        offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+        license: 'https://www.gnu.org/licenses/gpl-3.0.html',
+        author: { '@type': 'Organization', name: 'freelanz.es', url: 'https://freelanz.es' },
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: ti.faq.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+      },
+    ],
+  };
 }
 
 /** Encabezado de sección: antetítulo, título y entradilla. */
@@ -85,13 +88,14 @@ export default function InfoPage({ locale }: { locale: Locale }) {
   const curriculumHere = curriculumIn(locale);
   const home = routeHref(locale, { name: 'home' });
   const STATS = [
-    { value: curriculum.blocks.length, label: ti.stats.blocks },
     { value: available.filter((l) => l.type === 'lesson').length, label: ti.stats.lessons },
     { value: openings.length, label: ti.stats.openings },
     { value: puzzles.length, label: ti.stats.puzzles },
+    { value: famousGames.length, label: ti.stats.games },
   ];
   const FEATURES = ti.features.map((f, i) => ({ ...f, icon: FEATURE_ICONS[i] }));
   const FAQ = ti.faq;
+  const players = gamesByPlayerIn(locale).map((p) => ({ ...p, bio: articleForPlayer(p.player.id, locale) }));
   return (
     <div className="grid gap-20 pb-8 trainer:gap-28">
       <script
@@ -194,6 +198,56 @@ export default function InfoPage({ locale }: { locale: Locale }) {
             </li>
           ))}
         </ul>
+      </section>
+
+      {/* Partidas famosas y sus protagonistas: la lista crece sola con cada jugador nuevo. */}
+      <section>
+        <SectionHeading eyebrow={ti.gamesEyebrow} title={ti.gamesTitle}>
+          {ti.gamesText}
+        </SectionHeading>
+        <ul className="m-0 grid list-none gap-3 p-0 sm:grid-cols-2 trainer:grid-cols-3">
+          {players.map(({ player, games, bio }) => (
+            <li key={player.id} className="flex items-center gap-4 rounded-xl border border-border bg-card p-4">
+              {bio?.foto && (
+                <img
+                  src={thumbUrl(bio)}
+                  alt=""
+                  loading="lazy"
+                  width={56}
+                  height={56}
+                  className="size-14 shrink-0 rounded-full object-cover object-top"
+                />
+              )}
+              <div className="grid min-w-0 gap-0.5">
+                <h3 className="m-0 text-base font-semibold">
+                  {player.name} <span className="text-sm font-normal text-muted-foreground">{player.years}</span>
+                </h3>
+                {/* Sin precarga: lo que no está instalado se descarga solo al abrirlo. */}
+                {games.map((g) => (
+                  <Link key={g.id} href={routeHref(locale, { name: 'game', id: g.id })} prefetch={false} className="text-sm">
+                    {g.title}
+                  </Link>
+                ))}
+                {bio && (
+                  <Link
+                    href={routeHref(locale, { name: 'article', id: bio.id })}
+                    prefetch={false}
+                    className="text-sm text-muted-foreground"
+                  >
+                    {t.blog.biography(player.name)}
+                  </Link>
+                )}
+              </div>
+            </li>
+          ))}
+        </ul>
+        <div className="mt-6 flex justify-center">
+          <Button variant="outline" asChild>
+            <Link href={routeHref(locale, { name: 'games' })}>
+              {ti.gamesAll} <ChevronRight />
+            </Link>
+          </Button>
+        </div>
       </section>
 
       {/* Instalar */}

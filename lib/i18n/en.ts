@@ -491,10 +491,10 @@ export const en: Messages = {
   info: {
     title: 'Ajedrez Tutor · Learn chess from scratch, for free',
     description:
-      'Learn chess from scratch on your phone: guided lessons, step-by-step openings, real puzzles and spaced review. Free, no accounts, and offline too.',
+      'Learn chess from scratch on your phone: guided lessons, step-by-step openings, real puzzles, games against Stockfish and famous games explained. Free, no accounts, and offline too.',
     browserRequirements: 'Requires an up-to-date browser with JavaScript.',
     stats: {
-      blocks: 'course blocks',
+      games: 'famous games explained',
       lessons: 'guided lessons',
       openings: 'openings and traps',
       puzzles: 'real puzzles',
@@ -514,8 +514,8 @@ export const en: Messages = {
         text: 'Puzzles from the Lichess database sorted by difficulty: mates, hanging pieces, forks, pins…',
       },
       {
-        title: 'Stockfish evaluates your moves',
-        text: 'The strongest chess engine in the world, inside your phone, tells you whether a move is good, an inaccuracy or a mistake.',
+        title: 'Stockfish, opponent and teacher',
+        text: 'The strongest engine in the world, inside your phone: play it at eight levels, and it tells you whether each move is good, an inaccuracy or a mistake.',
       },
       {
         title: 'Spaced review',
@@ -555,13 +555,18 @@ export const en: Messages = {
     badges: ['Free', 'No accounts', 'Offline', 'Free software'],
     heroTitle: 'Learn chess from scratch, **at your own pace**',
     heroText:
-      'Ajedrez Tutor takes you from moving the pieces to playing with purpose: short lessons, openings explained move by move, and exercises where Stockfish evaluates every move. Made for spare moments on your phone.',
+      'Ajedrez Tutor takes you from moving the pieces to playing with purpose: short lessons, openings explained move by move, exercises where Stockfish evaluates every move, and the great games of history, explained. Made for spare moments on your phone.',
     seeCurriculum: 'See the course',
     offline: 'On your phone or computer, offline too.',
     curriculumEyebrow: 'The course',
     curriculumTitle: 'What you will learn',
     curriculumText:
       'Seven blocks in order, from the very basics to your first repertoire. Follow them one after another or jump to whatever interests you.',
+    gamesEyebrow: 'Famous games',
+    gamesTitle: 'Learn from the great champions',
+    gamesText:
+      'Their most celebrated games, explained move by move for beginners, and each player’s story on the blog.',
+    gamesAll: 'See all the games',
     howEyebrow: 'How it works',
     howTitle: 'Learn by playing, not by reading',
     howText: 'Every concept is practised on the board right away, and the app tells you how you did.',

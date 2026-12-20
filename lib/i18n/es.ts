@@ -514,10 +514,10 @@ export const es = {
   info: {
     title: 'Ajedrez Tutor · Aprende ajedrez desde cero, gratis',
     description:
-      'Aprende ajedrez desde cero en el móvil: lecciones guiadas, aperturas paso a paso, ejercicios reales y repaso espaciado. Gratis, sin cuentas y también sin conexión.',
+      'Aprende ajedrez desde cero en el móvil: lecciones guiadas, aperturas paso a paso, ejercicios reales, partidas contra Stockfish y partidas famosas comentadas. Gratis, sin cuentas y también sin conexión.',
     browserRequirements: 'Requiere un navegador actual con JavaScript.',
     stats: {
-      blocks: 'bloques de temario',
+      games: 'partidas famosas comentadas',
       lessons: 'lecciones guiadas',
       openings: 'aperturas y trampas',
       puzzles: 'ejercicios reales',
@@ -537,8 +537,8 @@ export const es = {
         text: 'Problemas de la base de datos de Lichess ordenados por dificultad: mates, piezas colgadas, ataques dobles, clavadas…',
       },
       {
-        title: 'Stockfish valora tus jugadas',
-        text: 'El motor de ajedrez más fuerte del mundo, dentro de tu móvil, te dice si una jugada es buena, una imprecisión o un error.',
+        title: 'Stockfish, rival y profesor',
+        text: 'El motor más fuerte del mundo, dentro de tu móvil: juega contra él en ocho niveles y te dirá si cada jugada es buena, una imprecisión o un error.',
       },
       {
         title: 'Repaso espaciado',
@@ -580,13 +580,18 @@ export const es = {
     // El texto en ** va resaltado.
     heroTitle: 'Aprende ajedrez desde cero, **a tu ritmo**',
     heroText:
-      'Ajedrez Tutor te lleva de mover las piezas a jugar con criterio: lecciones cortas, aperturas explicadas jugada a jugada y ejercicios en los que Stockfish valora cada movimiento. Pensada para ratos sueltos en el móvil.',
+      'Ajedrez Tutor te lleva de mover las piezas a jugar con criterio: lecciones cortas, aperturas explicadas jugada a jugada, ejercicios en los que Stockfish valora cada movimiento y las grandes partidas de la historia, comentadas. Pensada para ratos sueltos en el móvil.',
     seeCurriculum: 'Ver el temario',
     offline: 'En el móvil o el ordenador, también sin conexión.',
     curriculumEyebrow: 'El temario',
     curriculumTitle: 'Qué vas a aprender',
     curriculumText:
       'Siete bloques en orden, de lo más básico a tu primer repertorio. Puedes seguirlos uno tras otro o saltar a lo que te interese.',
+    gamesEyebrow: 'Partidas famosas',
+    gamesTitle: 'Aprende de los grandes campeones',
+    gamesText:
+      'Sus partidas más célebres, comentadas jugada a jugada para quien está empezando, y la historia de cada jugador en el blog.',
+    gamesAll: 'Ver todas las partidas',
     howEyebrow: 'Cómo funciona',
     howTitle: 'Aprender jugando, no leyendo',
     howText: 'Cada concepto se practica en el tablero al momento, y la app te dice qué tal lo has hecho.',

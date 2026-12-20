@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { DownloadAll } from '@/components/SavedPages';
 import { Note } from '@/components/Trainer';
-import { articleForPlayer } from '@/lib/content/blog';
+import { articleForPlayer, thumbUrl } from '@/lib/content/blog';
 import { gamesByPlayerIn } from '@/lib/content/load';
 import { onDemandIn } from '@/lib/content/on-demand';
 import { getMessages, type Locale } from '@/lib/i18n';
@@ -25,9 +25,21 @@ export default function GamesPage({ locale }: { locale: Locale }) {
       <ul className="my-4 grid gap-6">
         {players.map(({ player, games, bio }) => (
           <li key={player.id} className="rounded-lg border-2 border-border bg-card px-4 py-3.5">
-            <h2>
-              {player.name} <span className="text-sm font-normal text-muted-foreground">{player.years}</span>
-            </h2>
+            <div className="flex items-center gap-3">
+              {bio?.foto && (
+                <img
+                  src={thumbUrl(bio)}
+                  alt=""
+                  loading="lazy"
+                  width={48}
+                  height={48}
+                  className="size-12 shrink-0 rounded-full object-cover object-top"
+                />
+              )}
+              <h2 className="m-0">
+                {player.name} <span className="text-sm font-normal text-muted-foreground">{player.years}</span>
+              </h2>
+            </div>
             <p className="my-3.5 text-sm text-muted-foreground">{player.summary}</p>
             {bio && (
               <p className="my-3.5 text-sm">

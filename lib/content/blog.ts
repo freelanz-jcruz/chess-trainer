@@ -90,6 +90,9 @@ export function articleForPlayer(player: string | undefined, locale: Locale): Ar
 
 export const photoUrl = (a: Article) => (a.foto ? withBase(`/blog/${a.foto}`) : undefined);
 
+/** Miniatura de la foto (96×96), que sí se instala con la app. Se crea con `npm run thumbs`. */
+export const thumbUrl = (a: Article) => (a.foto ? withBase(`/blog/miniaturas/${a.foto}`) : undefined);
+
 /** Enlaces internos del Markdown: `partida:<id>` y `articulo:<id>`. Llevan a la página en el idioma del artículo. */
 export function internalRoute(href: string, locale: Locale): Route | null {
   const m = /^(partida|articulo):(.+)$/.exec(href);
@@ -131,6 +134,8 @@ export function checkArticles(locales: readonly Locale[]): string[] {
         const a = getArticle(id, locale)!;
         if (a.jugador && !gamePlayers.some((p) => p.id === a.jugador)) problems.push(`${where}: el jugador ${a.jugador} no está en players.json`);
         if (a.foto && !existsSync(join(process.cwd(), 'public', 'blog', a.foto))) problems.push(`${where}: no existe public/blog/${a.foto}`);
+        if (a.foto && !existsSync(join(process.cwd(), 'public', 'blog', 'miniaturas', a.foto)))
+          problems.push(`${where}: falta la miniatura de la foto (npm run thumbs)`);
         if (a.foto && (!a.fotoAlt || !a.fotoPie)) problems.push(`${where}: la foto necesita fotoAlt y fotoPie (con su procedencia)`);
         articleHtml(a, locale);
       } catch (e) {

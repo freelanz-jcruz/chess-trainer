@@ -48,6 +48,19 @@ export default function Board({
   fenRef.current = fen;
   const tb = useT().board;
   const [promo, setPromo] = useState<{ from: string; to: string; color: Color } | null>(null);
+  const canMoveRef = useRef(false);
+
+  // Chessground bloquea el scroll al tocar una pieza, aunque el tablero no se pueda mover. Si el usuario no
+  // puede mover, el toque se detiene antes de llegar a Chessground (fase de captura) y la página hace scroll.
+  useEffect(() => {
+    const wrap = el.current;
+    if (!wrap) return;
+    const onTouch = (e: TouchEvent) => {
+      if (!canMoveRef.current) e.stopPropagation();
+    };
+    wrap.addEventListener('touchstart', onTouch, { capture: true, passive: true });
+    return () => wrap.removeEventListener('touchstart', onTouch, { capture: true });
+  }, []);
 
   useEffect(() => {
     if (!el.current) return;
@@ -78,6 +91,7 @@ export default function Board({
   useEffect(() => {
     const turn = turnColor(fen);
     const canMove = movable !== null && movable === turn && !promo;
+    canMoveRef.current = canMove;
     api.current?.set({
       fen,
       orientation,
