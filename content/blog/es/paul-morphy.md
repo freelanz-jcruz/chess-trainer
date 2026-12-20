@@ -28,7 +28,7 @@ En 1858 cruzó el Atlántico para medirse con los mejores de Europa. En Londres 
 
 Solo se le escapó el inglés Howard Staunton. Morphy intentó durante meses acordar un encuentro, pero nunca llegó a celebrarse.
 
-En diciembre, todavía débil por una enfermedad, se enfrentó en París a Adolf Anderssen, a quien muchos consideraban el mejor de Europa. Morphy ganó siete partidas, perdió dos y empató otras dos. Tenía 21 años.
+En diciembre, todavía débil por una enfermedad, se enfrentó en París a [Adolf Anderssen](articulo:adolf-anderssen), a quien muchos consideraban el mejor de Europa. Morphy ganó siete partidas, perdió dos y empató otras dos. Tenía 21 años.
 
 De aquella estancia en París es también su partida más famosa, [la de la Ópera](partida:morphy-opera), contra dos nobles que se consultaban las jugadas.
 

@@ -23,7 +23,7 @@ In 1858 he crossed the Atlantic to face the best players in Europe. In London he
 
 Only the Englishman Howard Staunton got away. Morphy tried for months to arrange a match, but it never took place.
 
-In December, still weak from an illness, he faced Adolf Anderssen in Paris, considered by many to be the best player in Europe. Morphy won seven games, lost two and drew two. He was 21.
+In December, still weak from an illness, he faced [Adolf Anderssen](articulo:adolf-anderssen) in Paris, considered by many to be the best player in Europe. Morphy won seven games, lost two and drew two. He was 21.
 
 His most famous game also comes from that stay in Paris: [the Opera Game](partida:morphy-opera), against two noblemen who discussed their moves together.
 
